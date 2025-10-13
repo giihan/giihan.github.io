@@ -1,0 +1,114 @@
+@charset "utf-8";
+@import url(http://fonts.googleapis.com/earlyaccess/nanumgothic.css);
+/* CSS Document */
+A:link    {color:#7f7f7f;text-decoration:none;} /* 아직 방문하지 않은경우 */ 
+A:visited {color:#7f7f7f; text-decoration:none; } /* 한번 이상 방문한 링크 처리 */ 
+A:hover  {color:#7f7f7f; text-decoration:underline; } 
+
+
+body {
+
+	-webkit-text-size-adjust : none;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+
+
+.title_001 {
+	font-size: 18px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #5c5c5c;
+}
+
+.text_001 {
+	line-height: 120%;
+	font-size: 24px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #5c5c5c;
+}
+
+.text_002 {
+	line-height: 120%;
+	font-size: 18px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #5c5c5c;
+}
+
+.text_003 {
+	line-height: 120%;
+	font-size: 18px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #1772B8;
+}
+
+.text_004 {
+	line-height: 120%;
+	font-size: 18px;
+	text-align: center;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #ffffff;
+}
+
+
+.portfolioTitleBox {
+	padding-left: 12px;
+}
+
+.portfolioTitle_001 {
+	line-height: 120%;
+	font-size: 24px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #5c5c5c;
+}
+
+
+.portfolioTitle_002 {
+	line-height: 120%;
+	font-size: 18px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #5c5c5c;
+}
+
+.btnText_001 {
+	line-height: 120%;
+	font-size: 18px;
+	text-align: center;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #ffffff;
+}
+
+
+.footer {
+	line-height: 120%;
+	font-size: 12px;
+	text-align: left;
+	font-family: 'Nanum Gothic', sans-serif;
+	font-smoothing: antialiased;
+	color: #7f7f7f;
+}
+
+
+.colorBlock_001 {
+	background-color: #1772B8;
+}
+
+.colorBlock_002 {
+	background-color: #747474;
+}
+

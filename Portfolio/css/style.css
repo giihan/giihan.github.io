@@ -1,0 +1,995 @@
+@charset "UTF-8";
+
+/*@import url(//fonts.googleapis.com/earlyaccess/nanumgothic.css);*/
+
+@import url(https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css);
+/* CSS Document */
+
+html {
+	padding: 0;
+	margin: 0;
+}
+body {
+	-webkit-text-size-adjust: none;
+	margin: 8px 0;
+	padding: 0;
+	font-family: 'NanumSquare';
+	font-weight: 300;
+}
+a {
+	color: #a59890;
+	text-decoration: none;
+}
+h1 {
+	margin: 0 8px;
+	padding: 0;
+	font-weight: 300;
+	font-size: 32px;
+	line-height: 140%;
+	color: #A59890;
+	letter-spacing: -1px;
+	word-wrap: break-word;
+	word-break: keep-all;
+}
+h2 {
+	margin: 0 8px;
+	padding: 0;
+	font-weight: 300;
+	font-size: 24px;
+	color: #a59890;
+	line-height: 160%;
+	letter-spacing: -1px;
+	word-break: keep-all;
+	
+	overflow: hidden;
+}
+h3 {
+	text-align: left;
+	margin: 0 8px 12px;
+	padding: 0;
+	font-weight: 300;
+	font-size: 22px;
+	color: #a59890;
+	line-height: 150%;
+	font-style: normal;
+	word-break: keep-all;
+}
+h4 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 160%;
+	color: #a59890;
+	word-break: keep-all;
+}
+h5 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 300;
+	line-height: 160%;
+	color: #a59890;
+	word-break: keep-all;
+}
+point_1 {
+	color: #82A1CC;
+}
+.page:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.page {
+	margin: 0 0 168px 0;
+	padding: 0 0 48px;
+}
+.contentsBox:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.contentsBox {
+	max-width: 1280px;
+	width: 100%;
+	/* max-width: 1334px; */
+	margin: 0 auto;
+}
+.titleBox:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.titleBox {
+	margin: 0 0 120px 0;
+}
+.innerContentsBox:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.innerContentsBox {
+	text-align: center;
+	margin: 0 0 32px;
+}
+.DPB:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.DPB {
+	text-align: center;
+}
+.category :after {
+	content: "";
+}
+.category {
+	margin: 0 0 80px;
+	display: block;
+	clear: both;
+	text-align: center;
+}
+.careerList:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+.careerList {
+	margin: 0 auto 80px;
+	text-align: center;
+}
+#cau {
+	margin: 0;
+}
+.careerName {
+	display: block;
+	clear: both;
+}
+.c_pic {
+	margin: 0 0 28px 0;
+	text-align: center;
+}
+#career_001 {
+	width: 100%;
+	max-width: 160px;
+}
+#career_002 {
+	width: 100%;
+	max-width: 120px;
+}
+#career_003 {
+	width: 100%;
+	max-width: 88px;
+}
+#career_004 {
+	width: 100%;
+	max-width: 232px;
+}
+#career_005 {
+	width: 100%;
+	max-width: 200px;
+}
+.toolList {
+	display: block;
+	clear: both;
+	margin: 0 0 80px 0;
+	text-align: center;
+}
+.t_pic {
+	margin: 0;
+	width: 40%;
+	max-width: 100px;
+}
+.toolName {
+	margin: 0;
+}
+#t_JS {
+	margin: 0;
+}
+.navList {
+	clear: both;
+	display: block;
+	margin: 0 0 80px 0;
+	text-align: center;
+}
+.nav_pic {
+	margin: 0 0 20px 0;
+	width: 60%;
+	max-width: 220px;
+	border-radius: 50%;
+	align-content: center;
+	text-align: center;
+}
+.navName {
+	display: block;
+}
+.navSubDec {
+	padding: 0 8px;
+	display: block;
+}
+.contentsHeader {
+	max-width: 1280px;
+	margin: 0 auto 20px;
+	padding: 40px 0;
+	height: auto;
+	display: block;
+	text-align: center;
+}
+.contentsID, .contentsName, .contentsDate {
+	margin: 0 0 0 20px;
+	padding: 0;
+	display: block;
+	text-align: left;
+}
+.contentsName_sub {
+	margin: -8px 0 8px 20px;
+	padding: 0;
+	display: block;
+	text-align: left;
+}
+.contentsDate {
+	margin: 0 0 40px 20px;
+}
+.contentsIntroImg {
+	display: block;
+	margin: 0 auto;
+	width: 90%;
+}
+.description {
+	display: block;
+	clear: both;
+	text-align: left;
+}
+.btn:after {
+	display: table-cell;
+	clear: both;
+	content: ""
+}
+.btn {
+	vertical-align: middle;
+	padding: 12px;
+	width: 90%;
+	background-color: #ffffff;
+	border-radius: 42px;
+	box-shadow: 0 0 8px 0 #eaeaea;
+	box-sizing: border-box;
+	margin: 20px auto;
+	max-width: 400px;
+	height: 84px;
+}
+.btn_img {
+	float: left;
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	margin: 0 12px 0 0;
+}
+.btn_img2 {
+	float: right;
+	width: 28px;
+	height: 28px;
+	margin: 16px 4px 0 8px;
+}
+.btn h5 {
+	padding: 2px 0 0 0;
+}
+/* -------------------- ProjectAT -------------------- */
+
+#ProjectATIntroImg {
+	margin: 0 auto;
+}
+
+.ProjectAT_concept1{
+	display: block;
+	clear: both;
+	margin: 40px auto 160px;
+	width: 100%;
+	max-width: 880px;
+}
+
+.ProjectAT_concept2{
+	display: block;
+	clear: both;
+	margin: 40px auto 160px;
+	width: 100%;
+}
+
+#ProjectAT_Concept_des{
+	margin : -120px 0 0;
+}
+
+.ProjectAT_icon{
+	
+	margin: 0 60px 120px;
+	width: 100px;
+	
+}
+
+.ProjectAT_icon1{
+	
+	margin: 0 60px 120px;
+	width: 200px;
+	
+}
+
+#ProjectAT_icon_des{
+	margin : -80px 0 0;
+}
+
+
+
+.ProjectAT_ui{
+	
+		display: block;
+	clear: both;
+	margin: 40px auto 160px;
+	width: 100%;
+	max-width: 880px;
+	
+}
+
+
+#ProjectAT_ui_des{
+	margin : -80px 0 0;
+}
+
+
+/* -------------------- ToyParty -------------------- */
+
+#ToypartIntroImg {
+	width: 80%;
+	max-width: 800px;
+	margin: 0 auto;
+}
+.ToyParty_appIcon {
+	align-content: center;
+	display: inline;
+	width: 192px;
+	margin: 0 80px 120px;
+}
+#toypaty_appicon_des {
+	margin : -60px 0 0;
+}
+/* -------------------- 아빠고 -------------------- */
+
+#pl_Abbago {
+	background-color: #fafafa;
+}
+.abbago_illustBox {
+	display: block;
+	clear: both;
+}
+.abbago_illust {
+	width: 60%;
+	max-width: 280px;
+	margin: 0 auto 80px;
+	box-shadow: 0 0 20px 0 #eaeaea;
+}
+
+#abbago_illust_001, #abbago_illust_003{
+	border-radius : 50%;
+}
+#ai_002 {
+	border-radius: 0%;
+}
+#ai_003 {
+	margin: 0;
+}
+.abbago_icon {
+	margin: 24px;
+	width: 76px;
+}
+.abbago_UI {
+	display: block;
+	clear: both;
+	width: 100%;
+	max-width: 400px;
+	margin: 0 auto 80px;
+}
+.keywords {
+	padding: 40px 0 80px;
+}
+.mov {
+	max-width: 520px;
+	width: 100%;
+}
+#AbbagoHeader {
+	background-color: #fafafa;
+}
+#AbbagoIntroImg {
+	width: 87%;
+	max-width: 480px;
+	margin: 0 auto;
+}
+/* --------------- AFFINITY HOMEPAGE --------------- */
+
+.AH_brand {
+	display: block;
+	clear: both;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 400px;
+	margin: 0 auto 80px;
+}
+#AH_Header {
+	background-color: #f3f3f3;
+}
+#AH_IntroImg {
+	margin: 0 auto;
+	width: 90%;
+	max-width: 800px;
+}
+#AH_web {
+	width: 100%;
+	margin: 0 0 80px 0;
+}
+/* --------------- HISTORIA --------------- */
+
+.Historia_brand {
+	display: block;
+	clear: both;
+	width: 90%;
+	max-width: 600px;
+	margin: 0 auto 80px;
+}
+.Historia_brand2 {
+	display: block;
+	clear: both;
+	width: 90%;
+	max-width: 600px;
+	margin: 0 auto 80px;
+}
+.Historia_s1 {
+	display: block;
+	clear: both;
+	max-width: 600px;
+	width: 90%;
+	margin: 0 auto 80px;
+}
+.Historia_s2 {
+	max-width: 48px;
+	width: 25%;
+	padding: 20px;
+}
+.Historia_s3 {
+	width: 29%;
+	max-width: 120px;
+	margin: 0 20px 40px;
+}
+.Historia_s4 {
+	width: 34%;
+	max-width: 100px;
+	margin: 0 20px 40px;
+}
+.Historia_s5 {
+	width: 20%;
+	max-width: 60px;
+	padding: 0 auto 40px;
+}
+.Historia_s6 {
+	width: 50%;
+	max-width: 160px;
+	padding: 0 auto 40px;
+}
+.Historia_s7 {
+	clear: both;
+	max-width: 200px;
+	width: 60%;
+	margin: 0 20px 40px;
+}
+.Historia_UI {
+	display: block;
+	clear: both;
+	max-width: 640px;
+	width: 100%;
+	margin: 0 auto 80px;
+}
+#HistoriaHeader {
+	background-color: #2b2824;
+}
+#HistoriaIntroImg {
+	width: 100%;
+	max-width: 800px;
+}
+/* --------------- TAP Friends --------------- */
+
+.TF_concept {
+	display: block;
+	clear: both;
+	margin: 0 auto 80px;
+	width: 100%;
+	max-width: 568px
+}
+.TF_brand {
+	display: block;
+	clear: both;
+	margin: 0 auto 80px;
+	max-width: 520px;
+	width: 90%;
+}
+.TF_interaction {
+	display: block;
+	clear: both;
+	margin: 0 auto 80px;
+	width: 100%;
+	max-width: 400px;
+}
+#TF_Header {
+	background-color: #8ba8e8;
+}
+#TF_Header h5, #TF_Header h2 {
+	color: #ffffff;
+}
+#TF_IntroImg {
+	width: 90%;
+	max-width: 600px;
+}
+/* --------------- 애니멀 플라이트 --------------- */
+
+#AF_Header {
+	background-color: #c3a986;
+}
+#AF_Header h2, #AF_Header h5 {
+	color: #ffffff;
+}
+.AF_concept {
+	max-width: 800px;
+	width: 100%;
+}
+.AF_motion {
+	display: block;
+	clear: both;
+	max-width: 800px;
+	width: 100%;
+	padding: 0;
+	margin: 0;
+}
+.AF_UI {
+	display: block;
+	clear: both;
+	max-width: 400px;
+	width: 100%;
+	margin: 0 auto 80px;
+}
+.AF_UI2 {
+	display: block;
+	clear: both;
+	max-width: 400px;
+	width: 100%;
+	margin: 0 auto 80px;
+}
+#AF_IntroImg {
+	width: 95%;
+	max-width: 880px;
+}
+/* --------------- 달과 그림자 --------------- */
+
+.MAS_UI {
+	max-width: 640px;
+	width: 100%;
+	padding: 0 0 80px;
+}
+#MAS_IntroImg {
+	max-width: 800px;
+}
+/* --------------- 룰더 스카이 --------------- */
+
+#RTS_IntroImg {
+	margin: 0;
+	width: 100%;
+	max-width: 800px;
+}
+/* --------------- FSM --------------- */
+
+#FSM_IntroImg {
+	margin: 0;
+	width: 100%;
+	max-width: 800px;/* 
+    height: 480px;
+    max-height: 400px; */
+}
+/* --------------- 승부차기 --------------- */
+
+#PS_IntroImg {
+	max-width: 800px;
+	padding: 0 0 80px;
+}
+/* --------------- 소소한 이야기 --------------- */
+
+#SS_IntroImg {
+	max-width: 800px;
+	padding: 0 0 100px;
+}
+#SS_Header {
+	background-color: #887354;
+}
+#SS_Header h5, #SS_Header h2 {
+	color: #ffffff;
+}
+/* --------------- End page --------------- */
+
+#download:after {
+	display: block;
+	clear: both;
+	content: ""
+}
+ .btn_CV:after:after, .btn_Portfolio:after {
+ display: block;
+ clear: both;
+ content: ""
+}
+.btn_CV, .btn_Portfolio {
+	text-align: center;
+	width: 60%;
+	max-width: 240px;
+	margin: 0 auto 40px;
+	padding: 0;
+	border: solid 0px #a59890;
+	box-sizing: border-box;
+}
+.icon_pdf {
+	display: block;
+	clear: both;
+	margin: auto;
+	width: 35%;
+	max-width: 140px;
+}
+.btn_name {
+	display: block;
+	clear: both;
+	margin: 12px 0 0 0;
+}
+.footer {
+	text-align: center;
+	padding: 0 0 40px;
+}
+#abbago_UI_last, #abbago_categoty_last, #nav_Brand, #nav_SimpleStory, #AH_brand_last, #Historia_brand_last, #Historya_category_last, #Historia_UI_last, #TF_concept_last, #TF_interaction_last, #TapFriends_category_last, #AF_category_last, #AF_UI_last, #MAS_UI_last, #MAS_category_last, #lowClass {
+	padding: 0;
+	margin: 0 auto;
+}
+#AbbagoHeader, #RTS_Header, #FSM_Header {
+	padding: 40px 0 0 0;
+}
+
+/* 
+@media(min-width: 320px){}
+
+@media(min-width: 360px){}
+ */
+
+@media(min-width: 375px) {
+h1 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 44px;
+	line-height: 140%;
+}
+h2 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 32px;
+}
+h3 {
+	text-align: left;
+	margin: 0 8px 20px;
+	padding: 0;
+	font-size: 28px;
+}
+h4 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 20px;
+}
+h5 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 16px;
+}
+}
+
+/* 
+@media(min-width: 414px){}
+ */
+
+@media(min-width: 568px) {
+h1 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 52px;
+	line-height: 140%;
+}
+h2 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 40px;
+}
+h3 {
+	text-align: left;
+	margin: 0 8px 20px;
+	padding: 0;
+	font-size: 28px;
+}
+h4 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 20px;
+}
+h5 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 16px;
+}
+.careerList {
+	margin: 0;
+	float: left;
+	width: 50%;
+	height: 200px;
+	padding: 0 0 40px 0;
+}
+#career_001 {
+	padding: 20px 0 0;
+	width: 140px;
+}
+#career_002 {
+	margin: 20px 0 16px;
+	width: 112px;
+}
+#career_003 {
+	width: 60px;
+	margin: 0;
+	padding: 0;
+}
+#career_004 {
+	width: 212px;
+}
+#career_005 {
+	padding: 6px 0 0;
+	width: 180px;
+}
+#career_006 {
+	padding: 6px 0 0;
+	width: 180px;
+}
+.toolList {
+	float: left;
+	width: 50%;
+	clear: none;
+}
+.navList {
+	float: left;
+	width: 50%;
+	clear: none;
+	height: 308px;
+}
+.btn_CV,  .btn_Portfolio {
+	margin: 0 10%;
+	padding: 0;
+	float: left;
+	clear: none;
+	width: 30%;
+}
+.btn_CV img,  .btn_Portfolio img {
+	float: left;
+	clear: none;
+}
+.btn_name {
+	float: left;
+	clear: none;
+}
+}
+
+/* 
+@media(min-width: 639px){}
+
+@media(min-width: 667px){}
+
+@media(min-width: 736px){}
+ */
+
+@media(min-width: 768px) {
+h1 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 52px;
+	line-height: 140%;
+}
+h2 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 40px;
+}
+h3 {
+	text-align: left;
+	margin: 0 8px 20px;
+	padding: 0;
+	font-size: 28px;
+}
+h4 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 20px;
+}
+h5 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 16px;
+}
+.careerList {
+	margin: 0;
+	float: left;
+	width: 50%;
+	height: 180px;
+}
+.toolList {
+	float: left;
+	width: 33.33%;
+	clear: none;
+}
+.navList {
+	float: left;
+	width: 50%;
+	clear: none;
+}
+.abbago_illustBox {
+	float: left;
+	clear: none;
+	width: 33.33%;
+}
+.abbago_illust {
+	margin: 0;
+	width: 220px;
+	;
+}
+.AF_motion {
+	padding: 0;
+	margin: 0;
+	float: left;
+	clear: none;
+	width: 50%;
+}
+}
+
+@media(min-width: 1024px) {
+h1 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 60px;
+	line-height: 140%;
+}
+h2 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 48px;
+}
+h3 {
+	text-align: left;
+	margin: 0 8px 20px;
+	padding: 0;
+	font-size: 28px;
+}
+h4 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 20px;
+}
+h5 {
+	margin: 0 8px;
+	padding: 0;
+	font-size: 16px;
+}
+.careerList {
+	margin: 0;
+	float: left;
+	width: 33.33%;
+	height: 240px;
+}
+.toolList {
+	float: left;
+	width: 33.33%;
+	clear: none;
+}
+.navList {
+	float: left;
+	width: 33.33%;
+	clear: none;
+}
+.abbago_UI {
+	display: inline-block;
+	clear: none;
+	margin: 0 40px 80px;
+}
+.AH_brand {
+	display: inline-block;
+	clear: none;
+	margin: 0 40px 200px;
+}
+.Historia_brand2,  #Historia_brand_last {
+	float: left;
+	clear: none;
+	width: 23.33%;
+	max-width: 600px;
+	margin: 0 5%;
+}
+#Historia_brand3 {
+	padding: 16px 0 0 0;
+}
+.TF_interaction,  #TF_interaction_last {
+	float: left;
+	clear: none;
+	padding: 0;
+	margin: 0 7%;
+	width: 36%;
+	max-width: none;
+}
+.AF_UI {
+	display: inline-block;
+	clear: none;
+	margin: 0 40px 80px;
+}
+.AF_UI2,  #AF_UI_last {
+	display: inline-block;
+	clear: none;
+	margin: 0 40px;
+}
+#career_001 {
+	padding: 20px 0 0;
+	width: 140px;
+}
+#career_002 {
+	margin: 20px 0 16px;
+	width: 112px;
+}
+#career_003 {
+	width: 60px;
+	margin: 0;
+	padding: 0;
+}
+#career_004 {
+	padding: 34px 0 4px;
+	width: 212px;
+}
+#career_005 {
+	padding: 40px 0 4px;
+	width: 180px;
+}
+#career_006 {
+	padding: 40px 0 4px;
+	width: 180px;
+}
+}
+
+@media(min-width: 1366px) {
+.toolList {
+	float: left;
+	width: 20%;
+	clear: none;
+}
+.navList {
+	float: left;
+	width: 25%;
+	clear: none;
+}
+#TF_concept2 img {
+	float: left;
+	padding: 0;
+	clear: none;
+	margin: 0 2% 80px;
+	width: 29.3333%;
+}
+#TF_concept4 img {
+	float: left;
+	clear: none;
+	padding: 0;
+	margin: 0 5% 80px;
+	width: 40%;
+}
+#TF_concept5 img {
+	float: left;
+	clear: none;
+	margin: 0 5%;
+	width: 40%;
+}
+#TF_concept_last {
+	padding: 60px 0 0;
+}
+}
