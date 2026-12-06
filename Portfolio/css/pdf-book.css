@@ -28,7 +28,7 @@ body {
   color: var(--text);
   font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
     system-ui, "Noto Sans KR", sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.72;
   letter-spacing: -0.012em;
   word-break: keep-all;
@@ -46,6 +46,13 @@ input,
 select,
 textarea {
   font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 img {
@@ -67,33 +74,39 @@ img {
 .top-nav-inner {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: 0 28px;
-  height: 54px;
-  display: flex;
+  padding: 16px 28px;
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
   gap: 16px;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
 }
 
 .top-brand {
-  font-weight: 600;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: 1rem;
+  font-weight: 700;
   color: var(--text-strong);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   white-space: nowrap;
-  flex-shrink: 0;
+  justify-self: start;
 }
 
 .top-brand span {
   color: var(--accent);
-  font-weight: 400;
+  font-weight: 600;
 }
 
 .top-links {
   display: flex;
   align-items: center;
-  gap: 15px;
-  font-size: 0.82rem;
+  justify-content: center;
+  gap: 16px;
+  font-size: 0.86rem;
+  font-weight: 500;
   overflow-x: auto;
   white-space: nowrap;
   scrollbar-width: none;
@@ -104,9 +117,24 @@ img {
 }
 
 .top-links a {
+  position: relative;
+  padding: 4px 0;
   color: var(--text);
   transition: color 0.15s ease;
   flex-shrink: 0;
+}
+
+.top-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.2s ease;
 }
 
 .top-links a:hover,
@@ -114,8 +142,8 @@ img {
   color: var(--accent);
 }
 
-.top-links a.active {
-  font-weight: 500;
+.top-links a.active::after {
+  transform: scaleX(1);
 }
 
 /* Slide Container — Faithful PDF Page Rhythm */
@@ -127,6 +155,10 @@ img {
   display: flex;
   align-items: center;
   background: #ffffff;
+}
+
+.slide[id] {
+  scroll-margin-top: 84px;
 }
 
 .slide.slide-sub {
@@ -185,36 +217,37 @@ img {
 
 /* Cover Slide */
 .cover-slide {
-  min-height: 86vh;
+  min-height: auto;
+  padding: 112px 32px 104px;
 }
 
 .cover-wrap {
-  min-height: 66vh;
+  min-height: auto;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 56px;
+  justify-content: center;
+  gap: 44px;
 }
 
 .cover-heading {
   font-size: clamp(2.15rem, 4.4vw, 3.6rem);
-  font-weight: 200;
+  font-weight: 500;
   line-height: 1.32;
   letter-spacing: -0.028em;
-  color: var(--text);
+  color: var(--text-strong);
   text-wrap: balance;
   margin: 0;
 }
 
 .accent {
   color: var(--accent);
-  font-weight: 300;
+  font-weight: 600;
 }
 
 .cover-sub {
-  font-size: clamp(1.08rem, 1.9vw, 1.56rem);
-  font-weight: 200;
-  line-height: 1.72;
+  font-size: clamp(1.08rem, 1.9vw, 1.52rem);
+  font-weight: 400;
+  line-height: 1.75;
   color: var(--text);
   text-wrap: pretty;
   margin: 0;
@@ -250,7 +283,7 @@ img {
 
 .slide-kicker {
   font-size: 0.88rem;
-  font-weight: 300;
+  font-weight: 500;
   letter-spacing: 0.02em;
   color: var(--text-soft);
   margin: 0 0 4px;
@@ -258,26 +291,26 @@ img {
 
 .slide-title {
   font-size: clamp(1.75rem, 3.2vw, 2.7rem);
-  font-weight: 200;
+  font-weight: 500;
   letter-spacing: -0.025em;
   line-height: 1.24;
-  color: var(--text);
+  color: var(--text-strong);
   text-wrap: balance;
   margin: 0;
 }
 
 .slide-sub-title {
   font-size: clamp(1.25rem, 2.1vw, 1.75rem);
-  font-weight: 200;
+  font-weight: 400;
   letter-spacing: -0.018em;
-  color: var(--text-soft);
+  color: var(--text);
   text-wrap: balance;
   margin: 0 0 24px;
 }
 
 .slide-date {
   font-size: 0.92rem;
-  font-weight: 300;
+  font-weight: 400;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.01em;
   color: var(--text-soft);
@@ -304,8 +337,8 @@ img {
 
 .slide-caption {
   font-size: 0.96rem;
-  font-weight: 300;
-  color: var(--text-soft);
+  font-weight: 400;
+  color: var(--text);
   max-width: 760px;
   margin: 0;
   line-height: 1.82;
@@ -314,14 +347,14 @@ img {
 
 .slide-caption .hl {
   color: var(--accent);
-  font-weight: 400;
+  font-weight: 600;
 }
 
 /* Career 3-Column Grid (PDF Page 2) */
 .career-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 44px 32px;
+  gap: 48px 32px;
   margin-top: 40px;
   text-align: center;
 }
@@ -333,23 +366,48 @@ img {
 }
 
 .career-logo-wrap {
-  height: 64px;
+  height: 92px;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 14px;
+  overflow: hidden;
 }
 
 .career-logo-wrap img {
-  max-height: 50px;
-  max-width: 170px;
+  max-height: 76px;
+  max-width: 210px;
+  width: auto;
   object-fit: contain;
+}
+
+.career-logo-wrap img.logo-wide {
+  max-height: 36px;
+  max-width: 185px;
+}
+
+.career-logo-wrap img.logo-compact {
+  max-height: 64px;
+  max-width: 145px;
+}
+
+.career-logo-wrap img.logo-padded {
+  height: 92px;
+  max-height: 92px;
+  max-width: 210px;
+}
+
+.career-logo-wrap img.logo-padded-wide {
+  height: 112px;
+  max-height: 112px;
+  max-width: 240px;
 }
 
 .wordmark {
   font-weight: 800;
   letter-spacing: 0.06em;
-  font-size: 1.55rem;
+  font-size: 2.05rem;
   color: #18181b;
 }
 
@@ -360,31 +418,35 @@ img {
 
 .career-name {
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--text-strong);
   margin: 0 0 4px;
 }
 
 .career-desc {
-  font-size: 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 400;
   color: var(--text-soft);
   margin: 0;
-  line-height: 1.55;
+  line-height: 1.58;
 }
 
 /* Tool Section (PDF Page 3) */
 .tool-group {
-  margin-top: 34px;
+  margin-top: 40px;
+}
+
+.tool-group + .tool-group {
+  padding-top: 36px;
+  border-top: 1px solid var(--line);
 }
 
 .tool-group-title {
-  font-size: 0.96rem;
-  font-weight: 300;
-  letter-spacing: 0.02em;
-  color: var(--text-soft);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--text-strong);
   margin: 0 0 22px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--line);
 }
 
 .tool-row {
@@ -424,7 +486,7 @@ img {
 
 .tool-name {
   font-size: 0.92rem;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--text-strong);
   margin: 0 0 2px;
 }
@@ -467,6 +529,11 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: border-color 0.2s ease;
+}
+
+.index-item:hover .index-circle {
+  border-color: var(--accent);
 }
 
 .index-circle img {
@@ -484,9 +551,14 @@ img {
 
 .index-title {
   font-size: 0.92rem;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--text-strong);
   margin: 0 0 4px;
+  transition: color 0.2s ease;
+}
+
+.index-item:hover .index-title {
+  color: var(--accent);
 }
 
 .index-desc {
@@ -561,7 +633,7 @@ img {
 
 .outro-link {
   font-size: clamp(1.3rem, 2.5vw, 2.1rem);
-  font-weight: 200;
+  font-weight: 300;
   color: var(--accent);
   word-break: break-all;
 }
@@ -574,7 +646,7 @@ img {
 .outro-thanks {
   text-align: right;
   font-size: clamp(1.5rem, 2.8vw, 2.4rem);
-  font-weight: 200;
+  font-weight: 300;
   color: var(--text-soft);
 }
 
@@ -714,6 +786,29 @@ img {
 }
 
 /* Responsive */
+@media (max-width: 1180px) {
+  .slide[id] {
+    scroll-margin-top: 116px;
+  }
+  .top-nav-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+  }
+  .top-brand {
+    justify-self: center;
+  }
+  .top-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+}
+
 @media (max-width: 960px) {
   .career-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -748,10 +843,21 @@ img {
     height: 112px;
   }
   .lightbox {
-    padding: 20px 16px;
+    padding: 20px 16px 76px;
   }
   .lightbox-nav {
-    display: none;
+    top: auto;
+    bottom: 20px;
+    transform: none;
+    width: 38px;
+    height: 38px;
+    font-size: 1.05rem;
+  }
+  .lightbox-nav.prev {
+    left: 20px;
+  }
+  .lightbox-nav.next {
+    right: 20px;
   }
 }
 
