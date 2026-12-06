@@ -568,33 +568,35 @@ img {
   line-height: 1.45;
 }
 
-/* iHAB & WAD Current Role Slide */
+/* iHAB Current Role Slide — Editorial Typography (No Boxes) */
 .ihab-showcase {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  margin: 28px 0 30px;
+  gap: 36px;
+  margin: 36px 0 48px;
 }
 
 .ihab-card {
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 24px;
-  background: #ffffff;
+  border: none;
+  border-top: 1px solid #dcd6d0;
+  border-radius: 0;
+  padding: 20px 0 0;
+  background: transparent;
 }
 
 .ihab-card h3 {
-  margin: 0 0 8px;
-  font-size: 1.05rem;
-  font-weight: 500;
+  margin: 0 0 10px;
+  font-size: 1.06rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   color: var(--text-strong);
 }
 
 .ihab-card p {
   margin: 0;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--text);
-  line-height: 1.65;
+  line-height: 1.72;
 }
 
 .live-btn {
@@ -602,59 +604,66 @@ img {
   align-items: center;
   gap: 6px;
   margin-top: 16px;
-  padding: 9px 18px;
-  border-radius: 999px;
-  border: 1px solid var(--accent);
+  padding: 0 0 2px;
+  border: none;
+  border-bottom: 1px solid var(--accent);
+  border-radius: 0;
   color: var(--accent);
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 500;
-  transition: all 0.16s ease;
+  transition: opacity 0.16s ease;
 }
 
 .live-btn:hover {
-  background: var(--accent);
-  color: #ffffff;
+  background: transparent;
+  color: var(--accent);
+  opacity: 0.72;
 }
 
 .ihab-intent-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  margin: 0 0 28px;
+  gap: 48px;
+  margin: 0 0 40px;
+  padding-top: 36px;
+  border-top: 1px solid #dcd6d0;
 }
 
 .ihab-intent-box {
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 24px 26px;
-  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
 }
 
 .ihab-intent-label {
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
-  margin: 0 0 6px;
+  margin: 0 0 8px;
 }
 
 .ihab-intent-box h3 {
-  margin: 0 0 12px;
-  font-size: 1.05rem;
+  margin: 0 0 16px;
+  font-size: 1.18rem;
   font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
   color: var(--text-strong);
 }
 
 .ihab-intent-list {
   margin: 0;
-  padding-left: 18px;
+  padding: 0;
+  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  font-size: 0.88rem;
+  gap: 14px;
+  font-size: 0.9rem;
   color: var(--text);
-  line-height: 1.68;
+  line-height: 1.74;
 }
 
 .ihab-intent-list strong {
@@ -664,45 +673,63 @@ img {
 
 .arch-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-  margin: 0 0 28px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 56px;
+  margin: 24px 0 36px;
+  border-top: 1px solid #dcd6d0;
 }
 
 .arch-card {
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 20px 22px;
-  background: #ffffff;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  border: none;
+  border-bottom: 1px solid #e3ddd7;
+  border-radius: 0;
+  padding: 20px 0;
+  background: transparent;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  align-items: baseline;
+  gap: 4px 16px;
 }
 
 .arch-card.is-manager {
-  border-color: rgba(108, 144, 191, 0.4);
+  border-color: #e3ddd7;
 }
 
 .arch-meta {
-  font-size: 0.75rem;
+  grid-row: 1 / span 2;
+  font-size: 0.84rem;
   font-weight: 600;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
 
 .arch-card h4 {
   margin: 0;
-  font-size: 0.98rem;
+  font-size: 1.02rem;
   font-weight: 600;
+  letter-spacing: -0.015em;
   color: var(--text-strong);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.arch-tag {
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--text-soft);
+}
+
+.arch-card.is-manager .arch-tag {
+  color: var(--accent);
 }
 
 .arch-card p {
-  margin: 2px 0 0;
-  font-size: 0.84rem;
+  margin: 4px 0 0;
+  font-size: 0.88rem;
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.66;
 }
 
 /* Outro Slide */
@@ -935,11 +962,9 @@ img {
     gap: 24px 20px;
   }
   .ihab-showcase,
-  .ihab-intent-grid {
-    grid-template-columns: 1fr;
-  }
+  .ihab-intent-grid,
   .arch-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1103,30 +1128,37 @@ img {
   .index-desc {
     font-size: 0.74rem;
   }
-  .ihab-showcase,
-  .ihab-intent-grid {
-    gap: 14px;
-    margin: 20px 0 22px;
+  .ihab-showcase {
+    gap: 24px;
+    margin: 24px 0 32px;
   }
-  .ihab-card,
+  .ihab-intent-grid {
+    gap: 28px;
+    margin: 0 0 28px;
+    padding-top: 24px;
+  }
+  .ihab-card {
+    padding: 16px 0 0;
+  }
   .ihab-intent-box {
-    padding: 18px;
+    padding: 0;
   }
   .ihab-card h3,
   .ihab-intent-box h3 {
-    font-size: 0.98rem;
+    font-size: 1rem;
   }
   .ihab-card p,
   .ihab-intent-list {
-    font-size: 0.84rem;
+    font-size: 0.86rem;
   }
   .arch-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin: 0 0 20px;
+    gap: 0;
+    margin: 16px 0 24px;
   }
   .arch-card {
-    padding: 16px 18px;
+    padding: 16px 0;
+    grid-template-columns: 40px 1fr;
+    gap: 2px 12px;
   }
   .outro-wrap {
     min-height: auto;
