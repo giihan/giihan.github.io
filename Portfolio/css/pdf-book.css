@@ -662,6 +662,49 @@ img {
   font-weight: 600;
 }
 
+.arch-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 28px;
+}
+
+.arch-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px 22px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.arch-card.is-manager {
+  border-color: rgba(108, 144, 191, 0.4);
+}
+
+.arch-meta {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.arch-card h4 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.arch-card p {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
 /* Outro Slide */
 .outro-wrap {
   min-height: 54vh;
@@ -895,6 +938,9 @@ img {
   .ihab-intent-grid {
     grid-template-columns: 1fr;
   }
+  .arch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
@@ -1073,6 +1119,14 @@ img {
   .ihab-card p,
   .ihab-intent-list {
     font-size: 0.84rem;
+  }
+  .arch-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 0 0 20px;
+  }
+  .arch-card {
+    padding: 16px 18px;
   }
   .outro-wrap {
     min-height: auto;
