@@ -298,14 +298,8 @@ img {
   max-width: 100%;
   object-fit: contain;
   cursor: zoom-in;
-  border-radius: 6px;
-  border: 1px solid rgba(95, 88, 83, 0.08);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.04);
-}
-
-.bg-historia .slide-art img,
-.bg-beige .slide-art img {
-  border-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  box-shadow: none;
 }
 
 .slide-caption {
