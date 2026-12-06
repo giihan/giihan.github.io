@@ -559,6 +559,20 @@
       if (e.key === "ArrowRight") showZoom(currentZoomIdx + 1);
     });
 
+    // Touch swipe navigation inside Lightbox for mobile/tablet
+    let touchStartX = 0;
+    lb.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    lb.addEventListener("touchend", (e) => {
+      if (!lb.classList.contains("open") || !touchStartX) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = 0;
+      if (Math.abs(dx) > 48) {
+        showZoom(dx < 0 ? currentZoomIdx + 1 : currentZoomIdx - 1);
+      }
+    }, { passive: true });
+
     // Top-nav scroll spy & Back-to-top button
     const navLinks = Array.from(document.querySelectorAll('.top-links a[href^="#"]'));
     const trackedSections = navLinks
@@ -572,6 +586,9 @@
           navLinks.forEach((a) => {
             const match = a.getAttribute("href") === `#${entry.target.id}`;
             a.classList.toggle("active", match);
+            if (match && window.innerWidth <= 768) {
+              a.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+            }
           });
         });
       },

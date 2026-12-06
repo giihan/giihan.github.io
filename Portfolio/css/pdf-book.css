@@ -756,7 +756,7 @@ img {
 .back-to-top {
   position: fixed;
   right: 24px;
-  bottom: 24px;
+  bottom: max(24px, env(safe-area-inset-bottom));
   z-index: 80;
   padding: 8px 14px;
   border-radius: 999px;
@@ -768,6 +768,7 @@ img {
   font-weight: 400;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
   cursor: pointer;
+  touch-action: manipulation;
   opacity: 0;
   pointer-events: none;
   transform: translateY(8px);
@@ -785,18 +786,19 @@ img {
   color: var(--accent);
 }
 
-/* Responsive */
+/* Responsive — Tablet & Mobile */
 @media (max-width: 1180px) {
   .slide[id] {
-    scroll-margin-top: 116px;
+    scroll-margin-top: 112px;
   }
   .top-nav-inner {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 14px 20px;
+    min-height: auto;
+    gap: 8px;
+    padding: 12px 20px 10px;
   }
   .top-brand {
     justify-self: center;
@@ -805,59 +807,275 @@ img {
     width: 100%;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px 16px;
+    gap: 8px 16px;
   }
 }
 
 @media (max-width: 960px) {
+  .cover-slide {
+    padding: 84px 28px 76px;
+  }
+  .cover-wrap {
+    gap: 32px;
+  }
+  .slide {
+    min-height: auto;
+    padding: 64px 28px;
+  }
+  .slide.slide-sub {
+    min-height: auto;
+    padding: 52px 28px;
+  }
+  .slide-art img {
+    max-height: 62vh;
+  }
   .career-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
   }
   .index-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+  .index-circle {
+    width: 124px;
+    height: 124px;
   }
   .tool-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
   }
   .ihab-showcase {
     grid-template-columns: 1fr;
   }
 }
 
+@media (max-width: 768px) {
+  .slide[id] {
+    scroll-margin-top: 96px;
+  }
+  .top-nav-inner {
+    align-items: stretch;
+    gap: 6px;
+    padding: 10px 16px 8px;
+  }
+  .top-brand {
+    font-size: 0.96rem;
+    justify-content: center;
+  }
+  .top-links {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 14px;
+    padding: 2px 4px 4px;
+    font-size: 0.82rem;
+    mask-image: linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 16px), transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 16px), transparent 100%);
+  }
+  .top-links a {
+    padding: 6px 2px;
+  }
+}
+
 @media (max-width: 600px) {
+  .cover-slide {
+    padding: 56px 20px 52px;
+  }
+  .cover-wrap {
+    gap: 24px;
+  }
+  .cover-heading {
+    font-size: clamp(1.72rem, 7vw, 2.2rem);
+    line-height: 1.36;
+  }
+  .cover-sub {
+    font-size: 0.98rem;
+    line-height: 1.72;
+  }
   .slide,
   .slide.slide-sub {
     min-height: auto;
-    padding: 44px 18px 52px;
+    padding: 44px 18px 48px;
+  }
+  .slide-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+  .slide-kicker {
+    font-size: 0.8rem;
+  }
+  .slide-title {
+    font-size: clamp(1.42rem, 6vw, 1.85rem);
+  }
+  .slide-sub-title {
+    font-size: 1.12rem;
+    margin-bottom: 16px;
+  }
+  .slide-date {
+    font-size: 0.82rem;
+  }
+  .slide-art {
+    margin: 12px auto 20px;
+  }
+  .slide-art img {
+    max-height: 56vh;
+  }
+  .slide-caption {
+    font-size: 0.9rem;
+    line-height: 1.75;
   }
   .career-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
+    margin-top: 28px;
+  }
+  .career-logo-wrap {
+    height: 64px;
+    margin-bottom: 10px;
+  }
+  .career-logo-wrap img {
+    max-height: 52px;
+    max-width: 140px;
+  }
+  .career-logo-wrap img.logo-wide {
+    max-height: 26px;
+    max-width: 132px;
+  }
+  .career-logo-wrap img.logo-compact {
+    max-height: 48px;
+    max-width: 112px;
+  }
+  .career-logo-wrap img.logo-padded {
+    height: 64px;
+    max-height: 64px;
+    max-width: 146px;
+  }
+  .career-logo-wrap img.logo-padded-wide {
+    height: 78px;
+    max-height: 78px;
+    max-width: 164px;
+  }
+  .wordmark {
+    font-size: 1.5rem;
+  }
+  .career-name {
+    font-size: 0.88rem;
+  }
+  .career-desc {
+    font-size: 0.76rem;
+    line-height: 1.5;
+  }
+  .tool-group {
+    margin-top: 28px;
+  }
+  .tool-group + .tool-group {
+    padding-top: 28px;
+  }
+  .tool-group-title {
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+  }
+  .tool-row {
+    gap: 22px 14px;
+  }
+  .tool-icon,
+  .tool-badge-ue {
+    width: 46px;
+    height: 46px;
+    font-size: 1rem;
+  }
+  .tool-name {
+    font-size: 0.86rem;
+  }
+  .tool-desc {
+    font-size: 0.75rem;
   }
   .index-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px 14px;
+    margin-top: 28px;
   }
   .index-circle {
-    width: 112px;
-    height: 112px;
+    width: 104px;
+    height: 104px;
+    margin-bottom: 10px;
+  }
+  .index-title {
+    font-size: 0.86rem;
+  }
+  .index-desc {
+    font-size: 0.74rem;
+  }
+  .ihab-showcase {
+    gap: 14px;
+    margin: 20px 0 22px;
+  }
+  .ihab-card {
+    padding: 18px;
+  }
+  .ihab-card h3 {
+    font-size: 0.98rem;
+  }
+  .ihab-card p {
+    font-size: 0.84rem;
+  }
+  .outro-wrap {
+    min-height: auto;
+    gap: 36px;
+  }
+  .outro-link {
+    font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+  }
+  .outro-thanks {
+    font-size: clamp(1.25rem, 5.5vw, 1.65rem);
   }
   .lightbox {
-    padding: 20px 16px 76px;
+    padding: 64px 14px 76px;
+  }
+  .lightbox img {
+    max-width: 94vw;
+    max-height: 66vh;
+  }
+  .lightbox-close {
+    top: max(14px, env(safe-area-inset-top));
+    right: 16px;
+  }
+  .lightbox-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.82rem;
+    margin-top: 12px;
   }
   .lightbox-nav {
     top: auto;
-    bottom: 20px;
+    bottom: max(18px, env(safe-area-inset-bottom));
     transform: none;
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
     font-size: 1.05rem;
   }
   .lightbox-nav.prev {
-    left: 20px;
+    left: 18px;
   }
   .lightbox-nav.next {
-    right: 20px;
+    right: 18px;
+  }
+  .back-to-top {
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    padding: 7px 12px;
+    font-size: 0.76rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .career-grid {
+    grid-template-columns: 1fr;
   }
 }
 
