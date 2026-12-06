@@ -37,6 +37,13 @@ a {
   text-decoration: none;
 }
 
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -364,7 +371,7 @@ img {
   align-items: center;
   justify-content: center;
   margin-bottom: 10px;
-  font-family: Georgia, serif;
+  font-family: inherit;
 }
 
 .tool-name {
