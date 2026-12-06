@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -35,22 +35,23 @@
   <section class="slide cover-slide" id="top">
     <div class="slide-inner cover-wrap">
       <div>
+        <div class="cover-eyebrow">Portfolio · 2007 – 2026</div>
         <h1 class="cover-heading">
           안녕하세요.<br />
           <span class="accent">UX/UI Designer</span> 한정수 입니다.
         </h1>
       </div>
-      <div>
+      <div class="cover-bottom">
         <p class="cover-sub">
           <span class="accent">Motion Graphic, Web</span> 디자이너로 <span class="accent">5년</span>,<br />
           <span class="accent">Game UX / UI</span> <span class="accent">13년+</span> 근무하고 있는 디자이너입니다.<br />
           현재 <span class="accent">(주)아이해브</span>에서 BX · UI/UX · <span class="accent">말귀</span> PM/프로그래머로 일하고 있습니다.
         </p>
         <div class="cover-meta-links">
-          <a href="#index">프로젝트 목차 바로가기 ↓</a>
-          <a href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">말귀 라이브 서비스 ↗</a>
-          <a href="../DOTDOT/">DOTDOT 공식 페이지 →</a>
-          <a href="mailto:giuliano0313@gmail.com">giuliano0313@gmail.com</a>
+          <a class="cover-pill primary" href="#index">프로젝트 목차 ↓</a>
+          <a class="cover-pill" href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">말귀 라이브 ↗</a>
+          <a class="cover-pill" href="../DOTDOT/">DOTDOT →</a>
+          <a class="cover-pill" href="mailto:giuliano0313@gmail.com">giuliano0313@gmail.com</a>
         </div>
       </div>
     </div>
@@ -259,8 +260,10 @@
   <section class="slide bg-light-gray" id="pf-ihab">
     <div class="slide-inner">
       <div class="slide-head">
-        <p class="slide-kicker">Current · 2026</p>
-        <h2 class="slide-title">iHAB · 말귀 (Speechear)</h2>
+        <div class="slide-head-main">
+          <p class="slide-kicker">Current · 2026</p>
+          <h2 class="slide-title">iHAB · 말귀 (Speechear)</h2>
+        </div>
         <p class="slide-date">2026.01.08 – 재직중</p>
       </div>
       <div class="ihab-showcase">
@@ -294,7 +297,7 @@
         <p class="slide-caption" style="margin-bottom:24px;">
           제가 준비한 포트폴리오는 여기까지 입니다. 더 많은 영상 및 작업물은 아래 링크에 정리되어 있습니다.
         </p>
-        <div style="display:flex; flex-direction:column; gap:12px;">
+        <div class="outro-links">
           <a class="outro-link" href="https://vimeo.com/user2259832" target="_blank" rel="noopener">https://vimeo.com/user2259832</a>
           <a class="outro-link" href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">https://speechear-v2.ihab.co.kr/</a>
           <a class="outro-link" href="mailto:giuliano0313@gmail.com">giuliano0313@gmail.com</a>
@@ -458,12 +461,15 @@
 
     const root = document.getElementById("pdf-slides-root");
     root.innerHTML = SLIDES.map((s) => {
-      const cls = ["slide", s.bg || ""].filter(Boolean).join(" ");
+      const isMain = Boolean(s.title);
+      const cls = ["slide", isMain ? "" : "slide-sub", s.bg || ""].filter(Boolean).join(" ");
       const idAttr = s.id ? ` id="${s.id}"` : "";
-      const head = s.title
+      const head = isMain
         ? `<div class="slide-head">
-             <p class="slide-kicker">${s.kicker || ""}</p>
-             <h2 class="slide-title">${s.title}</h2>
+             <div class="slide-head-main">
+               <p class="slide-kicker">${s.kicker || ""}</p>
+               <h2 class="slide-title">${s.title}</h2>
+             </div>
              ${s.date ? `<p class="slide-date">${s.date}</p>` : ""}
            </div>`
         : `<h3 class="slide-sub-title">${s.subTitle || ""}</h3>`;
