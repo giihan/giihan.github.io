@@ -1,306 +1,505 @@
 ﻿<!DOCTYPE html>
-<html lang="ko" data-theme="dark" data-lang="ko">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio | 한정수 (giihan) — Game UI/UX · BX · Product PM/Dev</title>
-  <meta name="description" content="한정수(giihan)의 2026 통합 포트폴리오 및 경력기술서 — iHAB(말귀), 크래프톤(inZOI·WAD), 라이징윙스(Defense Derby), 시나몬게임즈(maybe), 조이시티." />
+  <title>한정수 Portfolio | UX/UI Designer</title>
+  <meta name="description" content="한정수(giihan) UX/UI Designer 포트폴리오 — iHAB(말귀), inZOI, Defense Derby, DOTDOT, maybe, Project AT, ToyParty, HISTORIA, 애니멀 플라이트, 달과 그림자." />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="./css/pdf-book.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="../">
-        <span class="brand-dot"></span>
-        <span>giihan</span>
-        <span class="brand-sub">/Portfolio</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#projects" data-ko="프로젝트" data-en="Projects">프로젝트</a>
-        <a href="#experience" data-ko="경력기술서" data-en="Experience">경력기술서</a>
-        <a href="#skills" data-ko="역량 &amp; 학력" data-en="Skills &amp; Edu">역량 &amp; 학력</a>
-        <a href="../Games/" data-ko="게임즈" data-en="Games">게임즈</a>
-        <a href="../DOTDOT/">DOTDOT</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="chip-btn" type="button" onclick="window.print()" data-ko="이력서 인쇄" data-en="Print CV">이력서 인쇄</button>
-        <button class="chip-btn" type="button" data-lang-toggle>EN</button>
-        <button class="chip-btn" type="button" data-theme-toggle>Light</button>
+  <nav class="top-nav">
+    <div class="top-nav-inner">
+      <a class="top-brand" href="../">giihan <span>/ Portfolio</span></a>
+      <div class="top-links">
+        <a href="#career">경력</a>
+        <a href="#tools">Tool</a>
+        <a href="#index">목차</a>
+        <a href="#pf-ihab">iHAB</a>
+        <a href="#pf-inzoi">inZOI</a>
+        <a href="#pf-dd">Defense Derby</a>
+        <a href="#pf-dotdot">DOTDOT</a>
+        <a href="#pf-maybe">maybe</a>
+        <a href="#pf-at">ProjectAT</a>
+        <a href="#pf-tp">ToyParty</a>
+        <a href="#pf-his">HISTORIA</a>
+        <a href="#pf-af">애니멀 플라이트</a>
+        <a href="#pf-mas">달과 그림자</a>
+        <a href="https://drive.google.com/file/d/1UR6FqrUFYuTom6dHoVf8GTFin-46UR8D/view?usp=drivesdk" target="_blank" rel="noopener">PDF ↗</a>
       </div>
     </div>
-  </header>
+  </nav>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="eyebrow">
-          <span class="eyebrow-live"></span>
-          <span data-ko="2026 통합 마스터 포트폴리오 · 경력기술서" data-en="2026 Master Portfolio &amp; Career Resume">2026 통합 마스터 포트폴리오 · 경력기술서</span>
-        </div>
-        <h1 class="hero-title" data-html data-ko='한정수 <span class="grad">Portfolio &amp; Resume</span>' data-en='Jungsoo Han <span class="grad">Portfolio &amp; Resume</span>'>
-          한정수 <span class="grad">Portfolio &amp; Resume</span>
+  <!-- Slide 1: Cover -->
+  <section class="slide cover-slide" id="top">
+    <div class="slide-inner cover-wrap">
+      <div>
+        <h1 class="cover-heading">
+          안녕하세요.<br />
+          <span class="accent">UX/UI Designer</span> 한정수 입니다.
         </h1>
-        <p class="hero-desc" data-ko="웹·모션그래픽 5년, 모바일·PC Game UI/UX Designer 13년 이상(크래프톤·라이징윙스·시나몬게임즈·조이시티 등)을 거쳐 현재 (주)아이해브에서 BX·UI/UX 디자인 및 '말귀' PM·프로그래머로 일하고 있습니다. 각 카드를 클릭하면 상세 화면과 기획·구현 의도를 확인하실 수 있습니다." data-en="5 years in Web/Motion Graphics and 13+ years as a Game UI/UX Designer (KRAFTON, RisingWings, Cinamon Games, JOYCITY), now serving as BX · UI/UX Designer &amp; Speechear PM/Programmer at iHAB. Click any project card for full galleries and case notes.">
-          웹·모션그래픽 5년, 모바일·PC Game UI/UX Designer 13년 이상(크래프톤·라이징윙스·시나몬게임즈·조이시티 등)을 거쳐 현재 (주)아이해브에서 BX·UI/UX 디자인 및 '말귀' PM·프로그래머로 일하고 있습니다. 각 카드를 클릭하면 상세 화면과 기획·구현 의도를 확인하실 수 있습니다.
+      </div>
+      <div>
+        <p class="cover-sub">
+          <span class="accent">Motion Graphic, Web</span> 디자이너로 <span class="accent">5년</span>,<br />
+          <span class="accent">Game UX / UI</span> <span class="accent">13년+</span> 근무하고 있는 디자이너입니다.<br />
+          현재 <span class="accent">(주)아이해브</span>에서 BX · UI/UX · <span class="accent">말귀</span> PM/프로그래머로 일하고 있습니다.
         </p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#projects" data-ko="대표 프로젝트 11선 보기" data-en="View 11 Selected Works">대표 프로젝트 11선 보기</a>
-          <a class="btn btn-secondary" href="#experience" data-ko="전체 경력 타임라인" data-en="Career Timeline">전체 경력 타임라인</a>
-          <a class="btn btn-secondary" href="https://drive.google.com/file/d/1UR6FqrUFYuTom6dHoVf8GTFin-46UR8D/view?usp=drivesdk" target="_blank" rel="noopener" data-ko="2025 PDF 포트폴리오 ↗" data-en="2025 PDF Portfolio ↗">2025 PDF 포트폴리오 ↗</a>
-          <a class="btn btn-secondary" href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener" data-ko="말귀 라이브 ↗" data-en="Speechear Live ↗">말귀 라이브 ↗</a>
+        <div class="cover-meta-links">
+          <a href="#index">프로젝트 목차 바로가기 ↓</a>
+          <a href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">말귀 라이브 서비스 ↗</a>
+          <a href="../DOTDOT/">DOTDOT 공식 페이지 →</a>
+          <a href="mailto:giuliano0313@gmail.com">giuliano0313@gmail.com</a>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Selected Works</div>
-            <h2 class="section-title" data-ko="프로젝트 포트폴리오" data-en="Project Portfolio">프로젝트 포트폴리오</h2>
-            <p class="section-sub" data-ko="카드를 클릭하면 고해상도 UI 시안, 영상 및 핵심 성과를 확인하실 수 있습니다." data-en="Select any project to view high-res UI galleries, reels, and key contributions.">카드를 클릭하면 고해상도 UI 시안, 영상 및 핵심 성과를 확인하실 수 있습니다.</p>
-          </div>
-          <div class="filter-bar">
-            <button class="filter-pill active" type="button" data-filter="all" data-ko="전체 (11)" data-en="All (11)">전체 (11)</button>
-            <button class="filter-pill" type="button" data-filter="game" data-ko="게임 UI/UX (8)" data-en="Game UI/UX (8)">게임 UI/UX (8)</button>
-            <button class="filter-pill" type="button" data-filter="product" data-ko="BX · 프로덕트 (1)" data-en="BX &amp; Product (1)">BX · 프로덕트 (1)</button>
-            <button class="filter-pill" type="button" data-filter="indie" data-ko="1인개발 · 영상 (2)" data-en="Indie &amp; Motion (2)">1인개발 · 영상 (2)</button>
-          </div>
-        </div>
-
-        <div class="project-grid" id="project-grid"></div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Experience</div>
-            <h2 class="section-title" data-ko="경력 사항 (18년+)" data-en="Career History (18+ Years)">경력 사항 (18년+)</h2>
-            <p class="section-sub" data-ko="공식 경력증명서 및 재직 이력 기준으로 연월과 역할을 정확히 통일했습니다." data-en="Verified timeline unified across LinkedIn, Wanted, Remember, and GameJob.">공식 경력증명서 및 재직 이력 기준으로 연월과 역할을 정확히 통일했습니다.</p>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <div class="exp-card current">
-            <div>
-              <div class="exp-period">2026.01.08 – Present</div>
-              <h3 class="exp-company">(주)아이해브 (iHAB)</h3>
-              <div class="exp-role">BX · UI/UX Designer &amp; 말귀 PM / Programmer</div>
-              <span class="exp-now-pill" data-ko="재직중" data-en="Current">재직중</span>
-            </div>
-            <ul class="exp-points">
-              <li><strong>말귀 (<a href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">speechear-v2.ihab.co.kr</a>) PM &amp; 프로그래머</strong>: 청각 인지·듣기 훈련 웹/앱 서비스의 프로덕트 기획, 요구사항 정의, QA·로드맵 관리 및 프론트엔드(`speechear-v2`)·어드민 직접 개발</li>
-              <li><strong>전사 및 제품군 BX 리뉴얼</strong>: 기업(iHAB) 및 핵심 라인업(말귀·청력테스트 Pro·소리방향성 시스템)의 타깃별 브랜드 아키텍처·메시지·비주얼 아이덴티티 정립</li>
-              <li><strong>디지털 헬스케어 UI/UX</strong>: 병원·임상용 청력테스트 Pro 및 Sound Localization System V2 소프트웨어 UI/UX 설계 및 현장 적용 지원</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2023.03 – 2025.09</div>
-              <h3 class="exp-company">(주)크래프톤 (KRAFTON)</h3>
-              <div class="exp-role">Game UI/UX Designer (CL3 · 연합입사 2021.12)</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>Endurance Team — WAD (2024.02 – 2024.07)</strong>: 1인 아트/UI 담당으로 3개월 내 아트 방향성, UI/UX, 3D 리소스 및 Unity 프리팹 제작·관리를 수행해 사내 테스트 빌드 완성</li>
-              <li><strong>inZOI Team — inZOI (2023.03 – 2024.01)</strong>: 초기 2인 UI/UX 팀원으로 타이틀 BI 초안, 건축/오브젝트 배치, Stable Diffusion 기반 가구 커스터마이즈 UX, 타임머신, 고양이 오퍼레이터, 인게임 스마트폰 UX 설계 및 Unreal Engine UI Material/Shader 제작·프로토타이핑</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2021.12 – 2023.02</div>
-              <h3 class="exp-company">라이징윙스 (RisingWings)</h3>
-              <div class="exp-role">Game UI/UX Designer · Defense Derby 팀</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>Defense Derby : Rule the Kingdom</strong>: 개발 중반 1인 Game UI/UX Designer로 합류해 4개월 내 전체 UI 컨셉 및 핵심 기능 디자인 완료, 소프트런칭 및 글로벌 정식 출시 기여</li>
-              <li>실시간 인게임 경매 배팅 인터랙션을 직접 프로토타이핑해 개발팀 구현 리드, 이벤트 프리팹 모듈화·컬러 클래스화로 라이브 최적화 정책 수립</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2018.08 – 2021.04</div>
-              <h3 class="exp-company">시나몬게임즈 (Cinamon Games / VONVON)</h3>
-              <div class="exp-role">Game UI/UX Designer · maybe 프로젝트</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>maybe: 내가 만드는 이야기</strong>: 1인 Game UI/UX Designer로 초기 개발부터 국내·글로벌 런칭 및 라이브 서비스 전담</li>
-              <li>글로벌 다국어 대응 텍스트 분리형 배너·Unity RichText 정책 수립, 자이로센서 이벤트 씬 기획 제안, 20종+ 소설 타이틀 BI 디자인 및 Unity Prefab·Atlas·Animation 직접 제작</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2017.12 – 2018.07</div>
-              <h3 class="exp-company">쿡앱스플레이 (CookApps Play)</h3>
-              <div class="exp-role">Game UI/UX Designer</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>Project AT (2018.02 – 2018.07)</strong>: 북미 타깃 운송 시뮬레이션 초기 아트 컨셉, 와이어프레임, 아이콘 및 UI/UX 리소스 제작</li>
-              <li><strong>ToyParty Facebook Instant Games (2017.12 – 2018.02)</strong>: HTML5 3초 로딩 제약을 만족하는 UI 경량화·압축 최적화 및 UI 모션그래픽·글로벌 런칭</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2014.12 – 2016.10</div>
-              <h3 class="exp-company">어피니티 (AFFINITY)</h3>
-              <div class="exp-role">Game UI/UX Designer (AD 겸임)</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>HISTORIA &amp; HISTORIA for Kakao</strong>: 개발 중반 합류해 다국어(한·일·중) BI 리뉴얼, 게임 아이콘·UI 전면 개편, 팀원 및 외주 아트 관리, 양대 마켓 출시</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2008.03 – 2014.10</div>
-              <h3 class="exp-company">(주)조이시티 (JOYCITY)</h3>
-              <div class="exp-role">Game UI/UX Designer / Motion Graphic &amp; Web Designer</div>
-            </div>
-            <ul class="exp-points">
-              <li><strong>애니멀 플라이트(현 쥬쥬히어로, 2014.01 – 2014.10)</strong>: 3인 개발팀 내 Game UI/UX, BI, 프로토타입, 외주 관리 및 구글플레이 출시</li>
-              <li><strong>달과 그림자 for Kakao (2013.04 – 2013.09)</strong>: 동양화 컨셉 UI/UX 디자인 및 다중 화면비(3:2·16:9 등) 대응 Unity C# 스크립트 직접 구현, 양대 마켓 출시</li>
-              <li><strong>게임 프로모션 영상·모션그래픽 (2008.03 – 2012.12)</strong>: 룰더스카이, FreeStyle Manager, FreeStyle2 공식 프로모션·바이럴 영상 기획·촬영·편집·모션그래픽 총괄</li>
-            </ul>
-          </div>
-
-          <div class="exp-card">
-            <div>
-              <div class="exp-period">2007.01 – 2008.02</div>
-              <h3 class="exp-company">Studio Brazil / The UBER Creative</h3>
-              <div class="exp-role">Web &amp; Motion Graphic Designer</div>
-            </div>
-            <ul class="exp-points">
-              <li>디지털 에이전시 소속으로 브랜드 웹 디자인 및 영상 모션그래픽 프로젝트 수행</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Capabilities</div>
-            <h2 class="section-title" data-ko="핵심 역량 · 학력 · 개인 프로젝트" data-en="Skills, Education &amp; Indie Work">핵심 역량 · 학력 · 개인 프로젝트</h2>
-          </div>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-box">
-            <h3>Game Engine &amp; Technical UI</h3>
-            <p data-ko="시안에서 끝내지 않고 엔진 안에서 바로 동작하고 최적화된 UI 구조를 설계합니다." data-en="Building production-ready, optimized UI directly inside Unity and Unreal Engine.">시안에서 끝내지 않고 엔진 안에서 바로 동작하고 최적화된 UI 구조를 설계합니다.</p>
-            <div class="tag-row">
-              <span class="tag">Unity 3D (상급)</span>
-              <span class="tag">UGUI / NGUI</span>
-              <span class="tag">Prefab &amp; Atlas 정책</span>
-              <span class="tag">Unreal Engine (UMG)</span>
-              <span class="tag">UI Material / Shader</span>
-              <span class="tag">C# Scripting</span>
-            </div>
-          </div>
-
-          <div class="skill-box">
-            <h3>BX · UI/UX · Motion &amp; Dev</h3>
-            <p data-ko="브랜드 아이덴티티부터 모션 연출, 웹 프론트엔드와 PM 리딩까지 경계 없이 다룹니다." data-en="Spanning brand architecture, motion design, product management, and frontend engineering.">브랜드 아이덴티티부터 모션 연출, 웹 프론트엔드와 PM 리딩까지 경계 없이 다룹니다.</p>
-            <div class="tag-row">
-              <span class="tag">After Effects (상급)</span>
-              <span class="tag">Photoshop / Illustrator</span>
-              <span class="tag">BX / BI Design</span>
-              <span class="tag">Product PM</span>
-              <span class="tag">HTML5 / CSS3 / JS</span>
-              <span class="tag">Framer / Sketch / C4D</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="two-col">
-          <div class="info-card">
-            <h3 data-ko="학력 (Education)" data-en="Education">학력 (Education)</h3>
-            <ul class="clean-list">
-              <li>
-                <strong>중앙대학교 일반대학원</strong> 산업디자인학과 시각디자인전공 수료
-                <span class="sub">2008.03 – 2010.02</span>
-              </li>
-              <li>
-                <strong>중앙대학교 예술대학</strong> 산업디자인학과 시각디자인전공 졸업
-                <span class="sub">2001.03 – 2008.02</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="info-card">
-            <h3 data-ko="개인 인디 &amp; 사이드 프로젝트" data-en="Indie &amp; Side Projects">개인 인디 &amp; 사이드 프로젝트</h3>
-            <ul class="clean-list">
-              <li>
-                <strong><a href="../DOTDOT/" style="color:var(--accent);">DOTDOT : Stop the germs! →</a></strong>
-                <span class="sub">1인 개발 모바일 디펜스 출시 (App Store / Google Play, Lion Studios 1단계) · 현재 Steam 버전 개발 중</span>
-              </li>
-              <li>
-                <strong>TRPG Table · Nyatro · CardGame · BrandBook</strong>
-                <span class="sub">웹 애플리케이션 및 인디 게임 프로토타입 지속 제작 (2025 – 2026)</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 giihan (한정수) · giuliano0313@gmail.com</div>
-      <div class="footer-links">
-        <a href="../">Home</a>
-        <a href="../Games/">Games</a>
-        <a href="../DOTDOT/">DOTDOT</a>
-        <a href="https://vimeo.com/user2259832" target="_blank" rel="noopener">Vimeo</a>
-        <a href="../Personal%20InformationUseTermsAndConditions.html">Privacy Policy</a>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- Case Study Modal -->
-  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <div>
-          <div style="font-size:0.78rem; color:var(--accent); font-weight:700;" id="modal-subtitle"></div>
-          <h2 style="margin:2px 0 0; font-size:1.3rem;" id="modal-title"></h2>
-        </div>
-        <button class="modal-close" type="button" id="modal-close-btn" aria-label="Close">✕</button>
+  <!-- Slide 2: Career -->
+  <section class="slide" id="career">
+    <div class="slide-inner">
+      <div class="slide-head">
+        <h2 class="slide-title">경력사항 입니다.</h2>
       </div>
-      <div class="modal-body">
-        <div class="modal-meta-grid">
-          <div class="meta-cell">
-            <span data-ko="역할" data-en="Role">역할</span>
-            <strong id="modal-role"></strong>
-          </div>
-          <div class="meta-cell">
-            <span data-ko="기간" data-en="Period">기간</span>
-            <strong id="modal-period"></strong>
-          </div>
-          <div class="meta-cell">
-            <span data-ko="엔진 / 스택" data-en="Engine / Stack">엔진 / 스택</span>
-            <strong id="modal-engine"></strong>
-          </div>
+      <div class="career-grid">
+        <div class="career-item">
+          <div class="career-logo-wrap"><span class="wordmark ihab">iHAB</span></div>
+          <h3 class="career-name">(주)아이해브</h3>
+          <p class="career-desc">BX · UI/UX 디자이너 / 말귀 PM·프로그래머<br />2026.01.08 – 재직중</p>
         </div>
-        <p class="modal-desc" id="modal-desc"></p>
-        <ul class="modal-highlights" id="modal-highlights"></ul>
-        <div id="modal-link-slot"></div>
-        <div class="modal-gallery" id="modal-gallery"></div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><span class="wordmark">KRAFTON</span></div>
+          <h3 class="career-name">KRAFTON</h3>
+          <p class="career-desc">게임 / Game UI/UX 디자이너<br />2023.03 – 2025.09 [연합입사 2021.12]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><span class="wordmark rw">RISINGWINGS</span></div>
+          <h3 class="career-name">RISINGWINGS</h3>
+          <p class="career-desc">게임, 모바일 / Game UI/UX 디자이너<br />2021.12 – 2023.02 [1년 3개월]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_007.png" alt="VONVON / CINAMON GAMES" /></div>
+          <h3 class="career-name">VONVON / CINAMON GAMES</h3>
+          <p class="career-desc">게임, 모바일 / Game UI/UX 디자이너<br />2018.08 – 2021.04 [2년 8개월]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_006.png" alt="COOKAPPS PLAY" /></div>
+          <h3 class="career-name">COOKAPPS PLAY</h3>
+          <p class="career-desc">게임, 모바일 / Game UI/UX 디자이너<br />2017.12 – 2018.07 [8개월]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_005.png" alt="AFFINITY" /></div>
+          <h3 class="career-name">AFFINITY</h3>
+          <p class="career-desc">게임, 모바일 / Game UI/UX 디자이너 (AD 겸임)<br />2014.12 – 2016.10 [1년 11개월]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_004.png" alt="JOYCITY" /></div>
+          <h3 class="career-name">JOYCITY</h3>
+          <p class="career-desc">게임, 모바일, 웹, 영상 / Game UI/UX · 모션 디자이너<br />2008.03 – 2014.10 [6년 8개월]</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_003.png" alt="studio brazil" /></div>
+          <h3 class="career-name">studio brazil</h3>
+          <p class="career-desc">에이전시, 영상 / 모션그래픽 디자이너<br />2007.10 – 2008.02</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_002.png" alt="The UBER Creative" /></div>
+          <h3 class="career-name">The UBER Creative</h3>
+          <p class="career-desc">에이전시 / 웹, 모션그래픽 디자이너<br />2007.01 – 2007.08</p>
+        </div>
+        <div class="career-item">
+          <div class="career-logo-wrap"><img src="./Images/career_001.png" alt="중앙대학교" /></div>
+          <h3 class="career-name">중앙대학교</h3>
+          <p class="career-desc">예술대학 산업디자인학과 01학번 졸업<br />일반대학원 산업디자인학과 08학번 수료<br />2001.03 – 2010.02</p>
+        </div>
       </div>
     </div>
+  </section>
+
+  <!-- Slide 3: Tools -->
+  <section class="slide" id="tools">
+    <div class="slide-inner">
+      <div class="slide-head">
+        <h2 class="slide-title">제가 사용하는 <span class="accent">Tool</span> 입니다.</h2>
+      </div>
+
+      <div class="tool-group">
+        <h3 class="tool-group-title">Higher / 상급</h3>
+        <div class="tool-row">
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_unity.png" alt="Unity 3D" />
+            <p class="tool-name">Unity 3D</p>
+            <p class="tool-desc">UI/UX, Prefab, 최적화, 프로토타이핑</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_ae.png" alt="Adobe AfterEffect" />
+            <p class="tool-name">Adobe AfterEffect</p>
+            <p class="tool-desc">모션그래픽, 이펙트, 프로토타이핑</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_ps.png" alt="Adobe PhotoShop" />
+            <p class="tool-name">Adobe PhotoShop</p>
+            <p class="tool-desc">브랜딩, UI 리소스, 콘텐츠, 시안</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_ai.png" alt="Adobe Illustrator" />
+            <p class="tool-name">Adobe Illustrator</p>
+            <p class="tool-desc">BI, 아이콘, 벡터 아트워크</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3 class="tool-group-title">Middle Class / 중급</h3>
+        <div class="tool-row">
+          <div class="tool-item">
+            <div class="tool-badge-ue">U</div>
+            <p class="tool-name">Unreal Engine</p>
+            <p class="tool-desc">UMG UI 구성, Material / Shader</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_csharp.png" alt="C#" />
+            <p class="tool-name">C#</p>
+            <p class="tool-desc">Unity UI 연출, 프로토타입·1인 개발</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_html.png" alt="HTML" />
+            <p class="tool-name">HTML</p>
+            <p class="tool-desc">웹 페이지, 구조 설계</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_css.png" alt="CSS" />
+            <p class="tool-name">CSS</p>
+            <p class="tool-desc">레이아웃, 반응형, 모션</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3 class="tool-group-title">Product &amp; Prototyping</h3>
+        <div class="tool-row">
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_framer.png" alt="Framer" />
+            <p class="tool-name">Framer</p>
+            <p class="tool-desc">인터랙션 프로토타이핑</p>
+          </div>
+          <div class="tool-item">
+            <img class="tool-icon" src="./Images/t_js.png" alt="JavaScript" />
+            <p class="tool-name">JavaScript / TypeScript</p>
+            <p class="tool-desc">웹 서비스 프론트엔드 개발</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 4: Circular Project Index -->
+  <section class="slide" id="index">
+    <div class="slide-inner">
+      <div class="slide-head">
+        <h2 class="slide-title">최근 참여했던 <span class="accent">Project 10</span>을 <span class="accent">Portfolio</span>로 정리하였습니다.</h2>
+      </div>
+      <div class="index-grid">
+        <a class="index-item" href="#pf-ihab">
+          <div class="index-circle ihab-circle">말귀</div>
+          <p class="index-title">말귀 &amp; iHAB BX</p>
+          <p class="index-desc">BX·UI/UX 및 청각 훈련 웹/앱 PM·프로그래머</p>
+        </a>
+        <a class="index-item" href="#pf-inzoi">
+          <div class="index-circle"><img src="./slides/inzoi_01_hero.jpg" alt="inZOI" /></div>
+          <p class="index-title">inZOI</p>
+          <p class="index-desc">크래프톤 인생 시뮬레이션 PC 게임</p>
+        </a>
+        <a class="index-item" href="#pf-dd">
+          <div class="index-circle"><img src="./slides/dd_01_hero.jpg" alt="Defense Derby" /></div>
+          <p class="index-title">Defense Derby</p>
+          <p class="index-desc">경매 심리전 4인 멀티 모바일 디펜스</p>
+        </a>
+        <a class="index-item" href="#pf-dotdot">
+          <div class="index-circle"><img src="./slides/dotdot_01_hero.jpg" alt="DOTDOT" /></div>
+          <p class="index-title">DOTDOT : Stop the germs!</p>
+          <p class="index-desc">1인 개발 모바일·Steam 디펜스 게임</p>
+        </a>
+        <a class="index-item" href="#pf-maybe">
+          <div class="index-circle"><img src="./slides/maybe_01_hero.jpg" alt="maybe" /></div>
+          <p class="index-title">maybe: 내가 만드는 이야기</p>
+          <p class="index-desc">비주얼 노벨 시뮬레이션 모바일 플랫폼</p>
+        </a>
+        <a class="index-item" href="#pf-at">
+          <div class="index-circle"><img src="./slides/at_01_hero.jpg" alt="Project AT" /></div>
+          <p class="index-title">Project AT</p>
+          <p class="index-desc">운송 시뮬레이션 프로토타입 개발</p>
+        </a>
+        <a class="index-item" href="#pf-tp">
+          <div class="index-circle"><img src="./Images/nav_toyparty.jpg" alt="ToyParty" /></div>
+          <p class="index-title">ToyParty</p>
+          <p class="index-desc">Facebook Instant Games(HTML5) 출시</p>
+        </a>
+        <a class="index-item" href="#pf-his">
+          <div class="index-circle"><img src="./Images/nav_historia.jpg" alt="HISTORIA" /></div>
+          <p class="index-title">HISTORIA</p>
+          <p class="index-desc">전략 시뮬레이션 턴제 모바일 RPG</p>
+        </a>
+        <a class="index-item" href="#pf-af">
+          <div class="index-circle"><img src="./Images/nav_af.jpg" alt="애니멀 플라이트" /></div>
+          <p class="index-title">애니멀 플라이트</p>
+          <p class="index-desc">동물·외계인 컨셉 모바일 비행슈팅</p>
+        </a>
+        <a class="index-item" href="#pf-mas">
+          <div class="index-circle"><img src="./Images/nav_mas.jpg" alt="달과 그림자" /></div>
+          <p class="index-title">달과 그림자 for Kakao</p>
+          <p class="index-desc">한국 동양화 컨셉 스와이프 액션</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Project: iHAB & 말귀 -->
+  <section class="slide bg-light-gray" id="pf-ihab">
+    <div class="slide-inner">
+      <div class="slide-head">
+        <p class="slide-kicker">Current · 2026</p>
+        <h2 class="slide-title">iHAB · 말귀 (Speechear)</h2>
+        <p class="slide-date">2026.01.08 – 재직중</p>
+      </div>
+      <div class="ihab-showcase">
+        <div class="ihab-card">
+          <h3>말귀 (Speechear) PM · Programmer</h3>
+          <p>청각 인지·듣기 훈련 웹/앱 서비스의 프로덕트 기획, 요구사항 정의, QA 관리(PM) 및 프론트엔드(speechear-v2)·어드민 화면 직접 개발을 담당하고 있습니다.</p>
+          <a class="live-btn" href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">말귀 서비스 바로가기 ↗</a>
+        </div>
+        <div class="ihab-card">
+          <h3>전사 및 제품군 BX 리뉴얼</h3>
+          <p>기업 브랜드(iHAB)와 3대 핵심 제품(말귀 · 청력테스트 Pro · 소리방향성 시스템)의 타깃별 브랜드 메시지와 시각 아이덴티티를 분리·정립했습니다.</p>
+        </div>
+        <div class="ihab-card">
+          <h3>의료·청각 소프트웨어 UI/UX</h3>
+          <p>병원·전문가 대상 청력테스트 Pro 및 소리방향성 시스템 V2 소프트웨어의 UI/UX 설계 및 현장 도입을 지원하고 있습니다.</p>
+        </div>
+      </div>
+      <p class="slide-caption">
+        크래프톤까지의 <span class="hl">Game UI/UX Designer</span> 경력을 바탕으로, 현재는 디지털 헬스케어 프로덕트의 <span class="hl">BX · UI/UX · PM · 프론트엔드 개발</span> 전 과정을 주도하고 있습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- Dynamic PDF Slides Container -->
+  <div id="pdf-slides-root"></div>
+
+  <!-- Outro Slide (PDF Final Page) -->
+  <section class="slide" id="outro">
+    <div class="slide-inner outro-wrap">
+      <div>
+        <p class="slide-caption" style="margin-bottom:24px;">
+          제가 준비한 포트폴리오는 여기까지 입니다. 더 많은 영상 및 작업물은 아래 링크에 정리되어 있습니다.
+        </p>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <a class="outro-link" href="https://vimeo.com/user2259832" target="_blank" rel="noopener">https://vimeo.com/user2259832</a>
+          <a class="outro-link" href="https://speechear-v2.ihab.co.kr/" target="_blank" rel="noopener">https://speechear-v2.ihab.co.kr/</a>
+          <a class="outro-link" href="mailto:giuliano0313@gmail.com">giuliano0313@gmail.com</a>
+        </div>
+      </div>
+      <div class="outro-thanks">감사합니다.</div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="확대 보기" />
   </div>
 
-  <script src="../assets/js/site.js"></script>
-  <script src="../assets/js/portfolio.js"></script>
+  <script>
+    const SLIDES = [
+      // #1 inZOI
+      {
+        id: "pf-inzoi",
+        kicker: "Portfolio #1.",
+        title: "INZOI",
+        date: "2023.03 – 2024.01",
+        img: "./slides/inzoi_01_hero.jpg",
+        caption: "INZOI는 신의 조력자가 되어 세상의 모든 것을 원하는 대로 변화시키면서 다양한 삶의 새로운 이야기들을 경험할 수 있는 인생 시뮬레이션 게임입니다. <span class='hl'>초기 2인 UI/UX 팀원</span>으로 시안, 개발 가이드 문서, 개발 스펙 문서화, Unreal UI 리소스 및 프로토타이핑을 진행하였습니다."
+      },
+      { subTitle: "Project Title", img: "./slides/inzoi_02_title.jpg", caption: "UI/UX 업무를 진행하면서 프로젝트의 방향성을 파악했을 때 타이틀 시안 작업을 진행하였습니다. 고양이, 201호, 신의 조력자 등의 키워드 방향으로 작업하였습니다." },
+      { subTitle: "건축 / 오브젝트 배치", img: "./slides/inzoi_03_build.jpg", caption: "건축과 오브젝트 배치에 대한 UX 기획 제안과 시안을 함께 진행하였습니다. 가변적으로 사용할 수 있는 카테고리 영역과 다양한 카테고리를 빠르게 표현할 수 있는 아이콘으로 개발 중에도 완성된 형태를 바로 확인할 수 있도록 제작하였습니다." },
+      { subTitle: "가구 커스터마이즈", img: "./slides/inzoi_04_custom.jpg", caption: "유저가 가구 오브젝트를 조립하듯이 만들고 배치·편집까지 할 수 있도록 구성하였습니다. 주위 환경을 확인하면서 어울리는 디자인을 할 수 있도록 하고, <span class='hl'>Stable Diffusion을 활용하여 Material을 생성·관리</span>할 수 있도록 설계하였습니다." },
+      { subTitle: "타임머신", img: "./slides/inzoi_05_timemachine.jpg", caption: "타임머신은 게임의 시간을 되돌려 원하는 시점에서 다시 플레이할 수 있는 기능입니다. 이벤트 자동 저장 시점에 대한 기준과 항목을 역제안하고, 시간을 되돌렸을 때 유저가 변화를 명확히 인지할 수 있도록 디자인하였습니다." },
+      { subTitle: "고양이 오퍼레이터 / 기대 상점", img: "./slides/inzoi_06_cat.jpg", caption: "고양이 오퍼레이터는 플레이 캐릭터의 정신 영역 콘텐츠를 표현하고 유저가 편집할 수 있는 콘텐츠입니다. 정보 전달과 편집 기능을 기준으로 뎁스를 정리하고 폰트·아이콘 가이드의 최소 단위를 유지하여 디자인 일관성을 확보하였습니다." },
+      { subTitle: "대화 선택지 / 이모지", img: "./slides/inzoi_07_dialog.jpg", caption: "기존 리스트 형태 선택지의 답답함을 개선해 직관적인 인터랙션으로 재구성하고, 감정 표현 이모지 디자인과 기본 애니메이션을 함께 제작·개발 요청하였습니다." },
+      { subTitle: "스마트폰 UX", img: "./slides/inzoi_08_phone.jpg", caption: "스마트폰과 직업, 메시지, 연락처 등의 콘텐츠를 함께 디자인하였습니다. 실제 스마트폰에서 앱을 사용하는 UX를 느낄 수 있도록 제작하고, 각 콘텐츠의 뎁스를 확인할 수 있도록 프로토타이핑을 함께 진행하였습니다." },
+
+      // #2 Defense Derby
+      {
+        id: "pf-dd",
+        kicker: "Portfolio #2.",
+        title: "Defense Derby : Rule The Kingdom",
+        date: "2021.12 – 2023.02",
+        img: "./slides/dd_01_hero.jpg",
+        caption: "‘Defense Derby : Rule the Kingdom’(이하 DD)은 <span class='hl'>경매 시스템을 통해 유저 서로 간의 심리전과 디펜스 특유의 보는 맛이 있는 4인 멀티 플레이 모바일 디펜스 게임</span>입니다. 개발 8개월 차에 합류하여 <span class='hl'>1인 UI/UX 디자이너</span>로 게임 컨셉에 맞는 디자인과 머티리얼, UX Flow, 프로젝트 최적화 및 리소스 관리를 진행하였습니다."
+      },
+      { subTitle: "Lobby", img: "./slides/dd_02_lobby.jpg", caption: "로비에서는 콘텐츠를 모두 확인하고 바로 접근할 수 있는 UX와 세계관을 느낄 수 있는 최소한의 디자인에 집중했습니다. 10개 정도의 재화를 동적으로 표현할 수 있도록 구성하고, 더비·돌파 각 게임 모드에 맞는 정보를 최소한의 뎁스로 이용할 수 있도록 디자인하였습니다." },
+      { subTitle: "Castle Page", img: "./slides/dd_03_castle.jpg", caption: "캐슬 페이지는 유저 자산을 확인하고 관리할 수 있는 페이지로 <span class='hl'>밝고 쉽게 접근</span>할 수 있도록 디자인하였습니다. 개발 중 끊임없이 수정되는 콘텐츠 뎁스와 추가·삭제 이슈에 즉시 대응하고 추후 업데이트 확장성까지 고려하였습니다." },
+      { subTitle: "Dungeon", img: "./slides/dd_04_dungeon.jpg", caption: "이벤트·던전 모드에서는 자원 수급, 일일 리텐션용 콘텐츠와 더불어 높은 난이도의 단발성 이벤트들을 자연스럽게 노출하고 확장 사용할 수 있는 디자인을 제시하였습니다." },
+      { subTitle: "Event", img: "./slides/dd_05_event.jpg", caption: "유저 참여형과 상품 패키지 2가지 성격에 따라 프리팹을 제작하고 배너·로비 버튼·공지 이미지를 개별 관리하여 유연하게 매칭할 수 있도록 디자인하였습니다. 각 이벤트의 컬러값을 클래스로 지정해 인스펙터에서 쉽게 교체할 수 있도록 구축하였습니다." },
+      { subTitle: "Castle / Tower 관리", img: "./slides/dd_06_tower.jpg", caption: "캐슬·타워 관리의 독특한 기획 구조에 맞춰 세부 항목과 정보에 명확한 뎁스를 두고, 유저가 레벨업을 쉽고 빠르게 진행할 수 있도록 구분하여 디자인하였습니다." },
+      { subTitle: "Card / Slot", img: "./slides/dd_07_cards.jpg", caption: "카드와 유닛 슬롯은 6단계와 일반·정예를 표현하였습니다. 큰 카드 프레임에서는 역동적인 이미지를 강조하기 위해 <span class='hl'>프레임 밖 공간을 활용하는 디자인</span>을 제시하고, 축소 사용 대신 작은 사이즈 전용 슬롯으로 대체하도록 설계하였습니다." },
+      { subTitle: "뽑기 연출", img: "./slides/dd_08_gacha.jpg", caption: "뽑기 연출은 영웅과 디펜더 두 종류의 유닛을 정보창 디자인과 연계해 <span class='hl'>검정과 흰색 배경으로 즉각 구분</span>되도록 하였으며, 영웅은 별도 연출 시퀀스를 추가해 풍성한 경험을 제공하였습니다." },
+      { subTitle: "Unit Information", img: "./slides/dd_09_unit.jpg", caption: "유닛 정보 팝업은 전체를 덮는 풀스크린 팝업으로 디자인하고 불필요한 뎁스를 제거해 쉽고 편하게 정보를 확인할 수 있도록 구성하였습니다." },
+      { subTitle: "Slot List", img: "./slides/dd_10_slot.jpg", caption: "유닛 슬롯은 영웅, 디펜더, 유물의 상하 관계를 크기에서 자연스럽게 느낄 수 있도록 디자인하고, 앱 내에서 일관된 여백과 비율을 유지하도록 크기 가이드를 지정하였습니다." },
+      { subTitle: "Deck 관리", img: "./slides/dd_11_deck.jpg", caption: "덱 관리에서는 하단 좁은 영역만 스크롤하는 대신 <span class='hl'>전체 화면이 스크롤되도록 설계</span>하고 드래그 이벤트 관리 방식을 제시하였습니다. 유닛 카테고리 선택 시 배치 대상 유닛을 더 명확히 볼 수 있도록 개선하였습니다." },
+      { subTitle: "User Match", img: "./slides/dd_12_match.jpg", caption: "유저 매칭 시 더비 버튼에서 리그 아이콘이 화면 중앙으로 연결되도록 연출하고, 경매에 큰 영향을 미치는 각 영웅·종족·타입을 한눈에 확인할 수 있도록 디자인하였습니다." },
+      { subTitle: "Ingame", img: "./slides/dd_13_ingame.jpg", caption: "인게임에서는 다른 유저의 상황을 파악할 수 있는 요약 화면을 추가하되 나의 게임 화면을 시각적으로 방해하지 않도록 배치하고, 배치된 유닛의 능력치·버프를 별도 정보창으로 분리하였습니다." },
+      { subTitle: "Ingame 경매", img: "./slides/dd_14_auction.jpg", caption: "인게임 경매 UI는 경매 시간의 흐름을 늘 인지할 수 있도록 디자인하고, 배팅 버튼 인터랙션과 코인 소비·지급 연출에 공을 들였습니다. 해당 연출을 설득하기 위해 <span class='hl'>직접 프로토타입을 제작해 프로그램 팀에 전달</span>하여 구현하였습니다." },
+      { subTitle: "Ingame 결과창", img: "./slides/dd_15_result.jpg", caption: "결과창에서는 더비 순위와 보상, 리그 현황을 순차적으로 확인할 수 있도록 연출·디자인하였습니다." },
+
+      // #3 DOTDOT
+      {
+        id: "pf-dotdot",
+        bg: "bg-light-gray",
+        kicker: "Portfolio #3.",
+        title: "DOTDOT : Stop the germs!",
+        date: "2021.04 – 현재 (Mobile 출시 · Steam 버전 개발중)",
+        img: "./slides/dotdot_01_hero.jpg",
+        caption: "‘DOTDOT : Stop the germs!’는 <span class='hl'>1인 개발 프로젝트</span>로 모바일 디펜스 게임입니다. 깔끔하고 인지성이 높으며 쉬운 게임을 만드는 것이 목표였습니다. 런칭 후 <span class='hl'>Lion Studios와 퍼블리싱 1단계</span>를 진행하며 SDK 연동 경험까지 얻었고, 현재 Steam 버전으로 확장 개발 중입니다. (<a href='../DOTDOT/' style='color:var(--accent);text-decoration:underline;'>DOTDOT 공식 페이지 →</a>)"
+      },
+      { bg: "bg-light-gray", subTitle: "Character", img: "./slides/dotdot_02_chars.jpg", caption: "6종의 캐릭터(JI · Sang · E · Ha · Ddo · Yooo)는 각각 역할이 명확하게 다르고 쉽게 인지할 수 있도록 기획·디자인하였습니다. 이동하거나 공격 시 타깃을 바라보도록 직접 개발하였습니다." },
+      { bg: "bg-light-gray", subTitle: "Lobby", img: "./slides/dotdot_03_lobby.jpg", caption: "로비에서는 깔끔한 사운드와 각 캐릭터의 성장 상황을 한눈에 확인하고 시작 버튼만 누르면 바로 게임을 즐길 수 있도록 디자인하였습니다." },
+      { bg: "bg-light-gray", subTitle: "Ingame", img: "./slides/dotdot_04_ingame.jpg", caption: "인게임에서는 직관적인 드래그 머지 튜토리얼을 개발했으며, 팝업 시 후면 블러와 각 기능의 퀵 버튼 등 UX를 위한 기능들도 직접 구현하였습니다." },
+
+      // #4 maybe
+      {
+        id: "pf-maybe",
+        kicker: "Portfolio #4.",
+        title: "maybe: 내가 만드는 이야기",
+        date: "2018.08 – 2021.04",
+        img: "./slides/maybe_01_hero.jpg",
+        caption: "‘maybe-메이비: 내가 만드는 이야기’는 플랫폼 기능과 콘텐츠를 함께 개발·서비스하는 비주얼 노벨 시뮬레이션 모바일 게임입니다. <span class='hl'>1인 팀으로 Product, UI/UX 컨셉과 실무, Unity 리소스 제작 및 글로벌 라이브 서비스</span>를 총괄하였습니다."
+      },
+      { subTitle: "Design Process", img: "./slides/maybe_02_process.jpg", caption: "Study(선행 서비스·여성 유저 리서치) → Concept(플랫폼 역할 정의·시안) → Communication(정책 수립·개발 리딩) → Output(Unity Atlas/Prefab·이펙트·라이브 배너·영상) 전 과정을 체계화하였습니다." },
+      { subTitle: "Concept", img: "./slides/maybe_03_concept.jpg", caption: "플랫폼 브랜딩보다 각 소설의 개성과 재미가 돋보이도록, 새로운 소설이 나올 때마다 maybe가 새로운 ‘옷’을 입는 듯한 <span class='hl'>콘텐츠가 돋보이는 플랫폼</span> 컨셉을 정립하였습니다." },
+      { subTitle: "Intro Page", img: "./slides/maybe_04_intro.jpg", caption: "앱 첫 화면에서 신규·추천 소설이 돋보이도록 maybe BI는 흰색으로 절제하고, 3:2 비율 기준 다양한 디스플레이에서 정상 노출되도록 설계하였습니다." },
+      { subTitle: "Main Page", img: "./slides/maybe_05_main.jpg", caption: "[메인 배너, 이어하기, 추천 카테고리]로 홈 화면을 구성하고, 사업팀에서 자유롭게 카테고리를 편집·추천할 수 있도록 리소스 구조를 관리하였습니다." },
+      { subTitle: "Contents Page", img: "./slides/maybe_06_contents.jpg", caption: "비주얼 노벨은 좌측 카테고리·우측 2단 리스트로 구성해 작품 컬러로 포인트를 주었으며, 메인 페이지와 동일 리소스를 재활용해 중복 리소스를 최소화하였습니다." },
+      { subTitle: "Event & Mission", img: "./slides/maybe_07_eventmission.jpg", caption: "글로벌 서비스를 염두에 두고 <span class='hl'>이미지가 텍스트를 포함하지 않도록 설계</span>하고, Unity RichText를 활용해 기획팀에서 직접 다국어 텍스트와 의도된 디자인을 등록할 수 있도록 구축하였습니다." },
+      { subTitle: "Shop", img: "./slides/maybe_08_shop.jpg", caption: "상점은 4단·3단·2단 가변 레이아웃으로 매주 새 이벤트 상품을 유연하게 노출할 수 있도록 구성하고, 구매 완료 시 캐릭터 대사 연출로 만족감을 높였습니다." },
+      { subTitle: "Novel Lobby", img: "./slides/maybe_09_novellobby.jpg", caption: "자주 재활용되는 소설 메인 UI가 각 작품의 개성을 해치지 않도록 텍스트·컬러·캐릭터 이미지를 유동적으로 바인딩하는 구조로 제작·개발하였습니다." },
+      { subTitle: "Popup", img: "./slides/maybe_10_popup.jpg", caption: "팝업은 전달해야 하는 정보의 우선순위대로 위계를 정리하고 편집 디자인의 기본을 충실히 유지하여 디자인하였습니다." },
+      { subTitle: "Event", img: "./slides/maybe_11_event.jpg", caption: "이벤트 팝업은 Prefab과 Texture 리소스를 분리해 새로운 이벤트가 열려도 Prefab을 재활용하여 중복 리소스가 쌓이지 않도록 설계하였습니다." },
+      { subTitle: "Ingame UI / UX 대화유형", img: "./slides/maybe_12_dialog.jpg", caption: "인게임 대화 UI는 여러 장르의 소설에 이질감이 없도록 중립적으로 설계하고, 가변 텍스트 길이와 인물 클로즈업·동적 배치를 모두 고려해 높은 유저 만족도를 얻었습니다." },
+      { subTitle: "Ingame UI / UX 선택지", img: "./slides/maybe_13_choice.jpg", caption: "선택지 UI는 중요도와 선택 항목을 빠르게 인지하고 즉시 피드백하되 오동작을 줄이도록 인터랙션과 이펙트를 세밀하게 설계하였습니다." },
+      { subTitle: "Ingame UI / UX 이벤트 씬", img: "./slides/maybe_14_scene.jpg", caption: "세로형 화면에서 더 넓은 일러스트 정보를 전달하기 위해 <span class='hl'>모바일 자이로센서로 좌우 이미지를 더 보여주는 기획을 제안</span>해 실제 기능으로 구현하였습니다." },
+      { subTitle: "Title", img: "./slides/maybe_15_titles.jpg", caption: "첫 화면 커버에서 소설의 개성을 즉각 전달할 수 있도록 국내외 주요 연재작 20여 종의 타이틀 BI를 직접 디자인하였습니다." },
+
+      // #5 Project AT
+      {
+        id: "pf-at",
+        kicker: "Portfolio #5.",
+        title: "Project AT",
+        date: "2018.02 – 2018.07",
+        img: "./slides/at_01_hero.jpg",
+        caption: "‘Project AT’는 북미 타깃 운송 시뮬레이션 게임으로 UX/UI 디자이너로 초기 컨셉, 아트워크, 리소스, UX/UI 업무를 진행하였습니다."
+      },
+      { subTitle: "Concept", img: "./slides/at_02_concept.jpg", caption: "도시, 해안, 사막, 산악, 평원 키워드로 배경 컨셉 시안을 진행하고, 추후 3D 리소스 제작 방향에 맞춘 최종 컨셉 시안을 완성하였습니다." },
+      { subTitle: "UI / UX — HUD & Map", img: "./slides/at_03_ui1.jpg", caption: "빠르게 기획과 개발 이슈를 확인하기 위해 하이라키·리소스·연출 구조를 즉시 대응하고, 일관성 가이드를 위한 와이어프레임을 병행하였습니다." },
+      { subTitle: "UI / UX — Shop & Truck Center", img: "./slides/at_04_ui2.jpg", caption: "상점과 트럭 센터 등 인게임 경제·성장 화면을 캐주얼하면서도 명확한 시각 위계로 구성하였습니다." },
+      { subTitle: "Icon", img: "./slides/at_05_icon.jpg", caption: "북미 타깃 캐주얼 게임 레퍼런스를 바탕으로 유저가 빠르게 학습하고 인지할 수 있는 아이콘 세트를 제작하였습니다." },
+
+      // #6 ToyParty
+      {
+        id: "pf-tp",
+        kicker: "Portfolio #6.",
+        title: "ToyParty (ver. Facebook Instant Games)",
+        date: "2017.12 – 2018.02",
+        img: "./slides/tp_01_hero.jpg",
+        caption: "‘ToyParty Facebook Instant Games’ 버전은 App Store, Google Play에 서비스 중인 ToyParty를 Web(HTML5) 버전으로 최적화해 글로벌 서비스한 프로젝트입니다."
+      },
+      { subTitle: "UI / UX — Optimization", img: "./slides/tp_02_ui1.jpg", caption: "<span class='hl'>3초 이내에 모든 리소스를 다운로드하고 실행</span>해야 하는 인스턴트 게임 환경에 맞춰 적절한 디자인과 압축 방식 협의를 통해 경량화된 리소스를 제공하였습니다." },
+      { subTitle: "UI / UX — Guide & Popup", img: "./slides/tp_03_ui2.jpg", caption: "스페셜 블록 가이드, 미션, 일시정지 등 인게임 팝업을 경쾌하고 명확하게 재구성하였습니다." },
+      { subTitle: "Market Image", img: "./slides/tp_04_market.jpg", caption: "세로 방향 퍼즐 게임을 가로 마켓 이미지로도 어색하지 않게 재구성하여 아기자기하고 즐거운 게임성을 전달하였습니다." },
+
+      // #7 HISTORIA
+      {
+        id: "pf-his",
+        bg: "bg-historia",
+        kicker: "Portfolio #7.",
+        title: "HISTORIA",
+        date: "2014.12 – 2016.10",
+        img: "./slides/his_01_hero.jpg",
+        caption: "AFFINITY에서 개발한 전략 시뮬레이션 턴방식 RPG입니다. 1년 반 정도 진행된 프로젝트에 <span class='hl'>UX/UI 디자이너 겸 AD(아트디렉터)</span>로 합류하여 런칭까지 이끌었습니다."
+      },
+      { subTitle: "Title Image", img: "./slides/his_02_title.jpg", caption: "가장 먼저 HISTORIA의 B.I.를 개편하여 기존 가독성과 조형성을 타이포그래피 단계부터 보완하고, 한국·일본·중화권 각 서비스 지역에 대응할 수 있도록 제작하였습니다." },
+      { subTitle: "UI / UX", img: "./slides/his_03_ui.jpg", caption: "고대 신화를 기반으로 한 고밀도 RPG 프로젝트로, 고딕스럽고 금장 장식 포인트를 컨셉으로 로비·투기장·영웅 정보 화면을 디자인하였습니다." },
+      { subTitle: "Icon", img: "./slides/his_04_icon.jpg", caption: "이미 진행이 많이 된 프로젝트에서 기존 리소스와의 조화를 유지하면서도 각 UI 요소가 쉽게 인지되도록 아이콘과 장식 밸런스에 집중하였습니다." },
+
+      // #8 Animal Flight
+      {
+        id: "pf-af",
+        bg: "bg-beige",
+        kicker: "Portfolio #8.",
+        title: "애니멀 플라이트 for Kakao",
+        date: "2014.01 – 2014.10",
+        img: "./slides/af_01_hero.jpg",
+        caption: "3인 개발팀에서 디자이너로 참여해 과일·동물·외계인 요소를 컨셉에 맞게 재구성하고, B.I., UX/UI, Unity 리소스 제작 및 외주 관리를 거쳐 플레이스토어에 출시하였습니다."
+      },
+      { subTitle: "UI / UX — Lobby & Ingame", img: "./slides/af_02_ui1.jpg", caption: "귀엽고 팬시한 아트풍을 살려 주간 순위, 출동 준비, 인게임 비행 슈팅 HUD를 직관적으로 디자인하였습니다." },
+      { subTitle: "UI / UX — Character & Result", img: "./slides/af_03_ui2.jpg", caption: "캐릭터 성장 정보, 과일 상점, 결과 화면까지 밝고 경쾌한 톤앤매너로 일관되게 구성하였습니다." },
+
+      // #9 Moon and Shadow
+      {
+        id: "pf-mas",
+        kicker: "Portfolio #9.",
+        title: "달과 그림자 for Kakao",
+        date: "2013.04 – 2013.09",
+        img: "./slides/mas_01_hero.jpg",
+        caption: "한국의 동양화 컨셉으로 터치 스크린의 장점을 잘 살린 스와이프 액션 게임입니다. 다양한 화면비(3:2, 16:9 등)에서 UI가 찌그러지지 않도록 <span class='hl'>Unity C# 코딩을 직접 진행</span>하여 양대 마켓에 출시하였습니다."
+      },
+      { subTitle: "UI / UX", img: "./slides/mas_02_ui.jpg", caption: "동양화 컨셉에 맞춰 화면을 정보로 가득 채우기보다 여백과 여유가 느껴지도록 구성하고, 원화가의 배경 일러스트를 배치해 캐릭터 이동 시 3D 공간감이 느껴지도록 제작하였습니다." }
+    ];
+
+    const root = document.getElementById("pdf-slides-root");
+    root.innerHTML = SLIDES.map((s) => {
+      const cls = ["slide", s.bg || ""].filter(Boolean).join(" ");
+      const idAttr = s.id ? ` id="${s.id}"` : "";
+      const head = s.title
+        ? `<div class="slide-head">
+             <p class="slide-kicker">${s.kicker || ""}</p>
+             <h2 class="slide-title">${s.title}</h2>
+             ${s.date ? `<p class="slide-date">${s.date}</p>` : ""}
+           </div>`
+        : `<h3 class="slide-sub-title">${s.subTitle || ""}</h3>`;
+      return `
+        <section class="${cls}"${idAttr}>
+          <div class="slide-inner">
+            ${head}
+            <div class="slide-art">
+              <img src="${s.img}" alt="${s.title || s.subTitle || "Portfolio Slide"}" loading="lazy" data-zoom />
+            </div>
+            ${s.caption ? `<p class="slide-caption">${s.caption}</p>` : ""}
+          </div>
+        </section>`;
+    }).join("");
+
+    // Lightbox zoom on any slide image
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lightbox-img");
+    document.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lb.classList.add("open");
+        lb.setAttribute("aria-hidden", "false");
+      });
+    });
+    lb.addEventListener("click", () => {
+      lb.classList.remove("open");
+      lb.setAttribute("aria-hidden", "true");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        lb.classList.remove("open");
+        lb.setAttribute("aria-hidden", "true");
+      }
+    });
+  </script>
 </body>
 </html>
