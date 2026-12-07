@@ -732,6 +732,92 @@ img {
   line-height: 1.66;
 }
 
+/* Brand Identity Editorial Block */
+.brand-statement {
+  margin: 12px 0 40px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #dcd6d0;
+}
+
+.brand-slogan {
+  margin: 0 0 12px;
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.24;
+  color: var(--text-strong);
+  text-wrap: balance;
+}
+
+.brand-slogan-sub {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--text);
+  max-width: 720px;
+  line-height: 1.76;
+}
+
+.brand-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin: 0 0 36px;
+}
+
+.brand-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand-swatch-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.brand-dot.blue {
+  background: #4791db;
+}
+
+.brand-dot.mint {
+  background: #36b9a6;
+}
+
+.brand-dot.navy {
+  background: #1e3a8a;
+}
+
+.brand-code {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-soft);
+  text-transform: uppercase;
+}
+
+.brand-pillar h4 {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.brand-pillar p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
 /* Outro Slide */
 .outro-wrap {
   min-height: 54vh;
@@ -963,7 +1049,8 @@ img {
   }
   .ihab-showcase,
   .ihab-intent-grid,
-  .arch-grid {
+  .arch-grid,
+  .brand-pillars {
     grid-template-columns: 1fr;
   }
 }
@@ -1159,6 +1246,17 @@ img {
     padding: 16px 0;
     grid-template-columns: 40px 1fr;
     gap: 2px 12px;
+  }
+  .brand-statement {
+    margin: 8px 0 28px;
+    padding-bottom: 24px;
+  }
+  .brand-slogan {
+    font-size: clamp(1.5rem, 6.5vw, 2rem);
+  }
+  .brand-pillars {
+    gap: 24px;
+    margin: 0 0 24px;
   }
   .outro-wrap {
     min-height: auto;
