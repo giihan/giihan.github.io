@@ -1,0 +1,21 @@
+name: Sync blog feed and sitemap to site root
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/sync-feeds.sh
+      - name: Commit if changed
+        run: |
+          git add feed.xml sitemap.xml
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync blog feed and sitemap"
+          git push

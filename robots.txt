@@ -4,4 +4,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://giihan.github.io/ai-dev-notes/sitemap.xml
+Sitemap: https://giihan.github.io/sitemap.xml
