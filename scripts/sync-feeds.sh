@@ -5,9 +5,8 @@ set -euo pipefail
 BLOG="https://giihan.github.io/ai-dev-notes"
 ROOT="https://giihan.github.io"
 
-feed="$(curl -fsSL "$BLOG/feed.xml")"
-# Point the self link at the root copy; entry links stay on the blog.
-printf '%s\n' "$feed" | sed "s#<link href=\"$BLOG/feed.xml\" rel=\"self\" />#<link href=\"$ROOT/feed.xml\" rel=\"self\" />#" > feed.xml
+# Naver Search Advisor wants RSS 2.0, so convert the blog's Atom feed.
+curl -fsSL "$BLOG/feed.xml" | python3 "$(dirname "$0")/atom-to-rss.py" > feed.xml
 
 locs="$(curl -fsSL "$BLOG/sitemap.xml" | grep -o '<loc>[^<]*</loc>' || true)"
 {

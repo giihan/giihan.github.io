@@ -1,170 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
   <title>AI &amp; Dev Notes</title>
-  <subtitle>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</subtitle>
-  <link href="https://giihan.github.io/feed.xml" rel="self" />
-  <link href="https://giihan.github.io/ai-dev-notes/" />
-  <updated>2026-12-17T21:19:32+09:00</updated>
-  <id>https://giihan.github.io/ai-dev-notes/</id>
-  
-  <entry>
+  <link>https://giihan.github.io/</link>
+  <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
+  <language>ko</language>
+  <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
+  <lastBuildDate>Thu, 17 Dec 2026 21:19:32 +0900</lastBuildDate>
+  <item>
     <title>2027년 macOS 개발 환경 30분 자동화 가이드: Dotfiles + Mise 전략</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/" />
-    <updated>2026-12-17T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</id>
-    <summary type="html">M4 Pro/Max 맥북 초기화부터 런타임 버전 관리까지, 2027년 표준 스택을 활용한 개발 환경 자동 구축 및 유지보수 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</guid>
+    <description>M4 Pro/Max 맥북 초기화부터 런타임 버전 관리까지, 2027년 표준 스택을 활용한 개발 환경 자동 구축 및 유지보수 가이드</description>
+    <pubDate>Thu, 17 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>2월 이직 시즌 대비: 합격을 결정짓는 GitHub README 및 트러블슈팅 문서화 전략</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/" />
-    <updated>2026-12-17T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/</id>
-    <summary type="html">수많은 이력서 사이에서 엔지니어링 역량을 증명하는 README 작성법, 아키텍처 다이어그램 설계, 그리고 수치 중심의 트러블슈팅 기록 전략을 공유합니다.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/</guid>
+    <description>수많은 이력서 사이에서 엔지니어링 역량을 증명하는 README 작성법, 아키텍처 다이어그램 설계, 그리고 수치 중심의 트러블슈팅 기록 전략을 공유합니다.</description>
+    <pubDate>Thu, 17 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>별도 DB 서버 없이 Git 저장소를 멀티 PC 자동화 원장으로 쓰는 설계 패턴</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/" />
-    <updated>2026-12-16T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</id>
-    <summary type="html">서버 비용 0원, 데이터 가시성 100%. GitHub 저장소를 분산 자동화 노드의 상태 저장소(State Store)로 활용하는 &apos;Git-as-a-DB&apos; 패턴의 실무 구현 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</guid>
+    <description>서버 비용 0원, 데이터 가시성 100%. GitHub 저장소를 분산 자동화 노드의 상태 저장소(State Store)로 활용하는 'Git-as-a-DB' 패턴의 실무 구현 가이드</description>
+    <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>2026 연말 클라우드·AI API 비용 결산 가이드: AWS·GCP·LLM 토큰 낭비 40% 줄이는 인프라 감사 체크리스트</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/" />
-    <updated>2026-12-16T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</id>
-    <summary type="html">2026년 한 해 동안 급증한 AI API 및 클라우드 인프라 비용을 체계적으로 진단하고, 토큰 캐싱과 예약 인스턴스 최적화를 통해 비용을 절감하는 실무 지침서입니다.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</guid>
+    <description>2026년 한 해 동안 급증한 AI API 및 클라우드 인프라 비용을 체계적으로 진단하고, 토큰 캐싱과 예약 인스턴스 최적화를 통해 비용을 절감하는 실무 지침서입니다.</description>
+    <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>WebAssembly(WASM)와 Rust로 브라우저 내 대용량 이미지·PDF 처리 속도를 10배 개선하는 실전 패턴</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/</id>
-    <summary type="html">브라우저 메인 스레드 병목을 해결하는 Rust와 WASM 조합의 실전 아키텍처와 성능 최적화 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/</guid>
+    <description>브라우저 메인 스레드 병목을 해결하는 Rust와 WASM 조합의 실전 아키텍처와 성능 최적화 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>TypeScript 5.x strict 모드와 Zod 런타임 스키마 검증으로 API 계약 버그 제로(Zero)화</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/</id>
-    <summary type="html">TypeScript 5.x의 엄격한 타입 설정과 Zod를 결합하여 프론트엔드와 백엔드 간의 API 계약 위반을 런타임에서 완벽히 방어하는 아키텍처 설계기</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/</guid>
+    <description>TypeScript 5.x의 엄격한 타입 설정과 Zod를 결합하여 프론트엔드와 백엔드 간의 API 계약 위반을 런타임에서 완벽히 방어하는 아키텍처 설계기</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>SQLite WAL 모드와 Litestream으로 소규모 SaaS를 단일 서버에서 무중단 운영하는 실전 가이드</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</id>
-    <summary type="html">고가의 클라우드 DB 없이 SQLite와 Litestream을 조합해 비용 효율적인 무중단 백업 및 복구 아키텍처를 구축하는 방법</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</guid>
+    <description>고가의 클라우드 DB 없이 SQLite와 Litestream을 조합해 비용 효율적인 무중단 백업 및 복구 아키텍처를 구축하는 방법</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Redis 캐시 전략 완전 정리: Cache-Aside·Write-Through·스탬피드 방지와 TTL 지터 설계</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</id>
-    <summary type="html">고성능 분산 시스템을 위한 Redis 캐시 전략 총망라. Cache-Aside부터 스탬피드 방지 TTL 지터 설계까지 실무 아키텍처를 상세히 다룹니다.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</guid>
+    <description>고성능 분산 시스템을 위한 Redis 캐시 전략 총망라. Cache-Aside부터 스탬피드 방지 TTL 지터 설계까지 실무 아키텍처를 상세히 다룹니다.</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>PostgreSQL 인덱스 설계와 EXPLAIN ANALYZE 실행 계획 읽는 법: 복합 인덱스·커버링 인덱스 실전 튜닝</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</id>
-    <summary type="html">PostgreSQL 인덱스 전략의 핵심인 복합 인덱스 설계 원리와 EXPLAIN ANALYZE를 통한 쿼리 튜닝 실전 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</guid>
+    <description>PostgreSQL 인덱스 전략의 핵심인 복합 인덱스 설계 원리와 EXPLAIN ANALYZE를 통한 쿼리 튜닝 실전 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Playwright 병렬 샤딩과 네트워크 모킹(HAR)으로 E2E 테스트 10배 가속화하기</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/</id>
-    <summary type="html">테스트 스위트 실행 시간을 20분에서 2분으로 단축하는 샤딩 전략과 HAR 모킹을 활용한 네트워크 I/O 병목 제거 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/</guid>
+    <description>테스트 스위트 실행 시간을 20분에서 2분으로 단축하는 샤딩 전략과 HAR 모킹을 활용한 네트워크 I/O 병목 제거 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Playwright 영구 프로필로 2차 인증(2FA) 장벽을 넘는 브라우저 자동화 설계</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/</id>
-    <summary type="html">매번 수동으로 로그인을 요구하는 2차 인증 웹 서비스를 Playwright의 Persistent Context를 활용해 안정적으로 자동화하는 엔지니어링 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/</guid>
+    <description>매번 수동으로 로그인을 요구하는 2차 인증 웹 서비스를 Playwright의 Persistent Context를 활용해 안정적으로 자동화하는 엔지니어링 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>OpenTelemetry와 구조화 로그로 마이크로서비스 장애 원인을 5분 만에 찾는 법</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/</id>
-    <summary type="html">분산 트레이싱과 JSON 로그를 결합하여 MSA 환경의 복잡한 장애를 5분 이내로 추적하는 실전 아키텍처와 구현 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/</guid>
+    <description>분산 트레이싱과 JSON 로그를 결합하여 MSA 환경의 복잡한 장애를 5분 이내로 추적하는 실전 아키텍처와 구현 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Nginx 리버스 프록시와 HTTP/3(QUIC)·Brotli 압축으로 웹 응답 속도 2배 높이는 실전 설정</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/</id>
-    <summary type="html">Nginx에서 HTTP/3(QUIC)와 Brotli 압축을 적용하여 웹 응답 속도를 2배 개선하는 아키텍처 설계와 실전 설정 가이드.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/</guid>
+    <description>Nginx에서 HTTP/3(QUIC)와 Brotli 압축을 적용하여 웹 응답 속도를 2배 개선하는 아키텍처 설계와 실전 설정 가이드.</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>LLM 프롬프트 캐싱과 구조화 출력(JSON Schema)으로 AI 서비스 API 비용을 60% 절감하는 실전 설계</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</id>
-    <summary type="html">프롬프트 캐싱과 JSON 구조화 출력을 결합하여 API 토큰 비용을 60% 이상 절감하고 응답 일관성을 확보하는 프로덕션 아키텍처 설계 가이드.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</guid>
+    <description>프롬프트 캐싱과 JSON 구조화 출력을 결합하여 API 토큰 비용을 60% 이상 절감하고 응답 일관성을 확보하는 프로덕션 아키텍처 설계 가이드.</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>LLM 생성 글의 환각 링크·AI 상투어를 자동 차단하는 2-Pass 품질 게이트 구축기</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/</id>
-    <summary type="html">LLM 콘텐츠 제작 파이프라인에서 발생하는 환각 URL과 상투적 AI 말투를 정규식과 임베딩 모델로 자동 검증하고 차단하는 2-Pass 품질 게이트 아키텍처 구현기</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/</guid>
+    <description>LLM 콘텐츠 제작 파이프라인에서 발생하는 환각 URL과 상투적 AI 말투를 정규식과 임베딩 모델로 자동 검증하고 차단하는 2-Pass 품질 게이트 아키텍처 구현기</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Kubernetes HPA·VPA·KEDA 오토스케일링 비교와 트래픽 급증 시 콜드스타트 튜닝</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/</id>
-    <summary type="html">Kubernetes 오토스케일링 3대 도구 비교와 트래픽 급증 시 발생하는 콜드스타트 문제를 해결하기 위한 프로덕션 환경의 실전 튜닝 전략.</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/</guid>
+    <description>Kubernetes 오토스케일링 3대 도구 비교와 트래픽 급증 시 발생하는 콜드스타트 문제를 해결하기 위한 프로덕션 환경의 실전 튜닝 전략.</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Kafka 컨슈머 그룹 리밸런싱·멱등성 프로듀서·DLQ 설계로 이벤트 유실 0% 파이프라인 구축하기</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</id>
-    <summary type="html">Kafka에서 이벤트 유실을 막기 위한 멱등성 프로듀서, 정확한 리밸런싱 전략, DLQ 설계 및 운영 트레이드오프 분석</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</guid>
+    <description>Kafka에서 이벤트 유실을 막기 위한 멱등성 프로듀서, 정확한 리밸런싱 전략, DLQ 설계 및 운영 트레이드오프 분석</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>GraphQL vs gRPC vs tRPC 실전 선택 기준: BFF 아키텍처와 타입 안전성·지연시간 벤치마크</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</id>
-    <summary type="html">BFF 아키텍처에서 API 기술 스택을 결정할 때 고려해야 할 타입 안전성, 지연시간, 운영 복잡도 벤치마크와 실전 선택 가이드</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</guid>
+    <description>BFF 아키텍처에서 API 기술 스택을 결정할 때 고려해야 할 타입 안전성, 지연시간, 운영 복잡도 벤치마크와 실전 선택 가이드</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>GitHub Actions와 Docker 멀티스테이지 빌드로 CI 배포 시간을 70% 단축하는 실전 최적화 가이드</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</id>
-    <summary type="html">빌드 캐시 전략과 멀티스테이지 도커파일을 활용해 CI 파이프라인 시간을 70% 이상 단축하는 실무 최적화 방법론</summary>
-  </entry>
-  
-  <entry>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</guid>
+    <description>빌드 캐시 전략과 멀티스테이지 도커파일을 활용해 CI 파이프라인 시간을 70% 이상 단축하는 실무 최적화 방법론</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
     <title>Cloudflare Workers + R2 + D1으로 서버 비용 월 0달러에 가까운 글로벌 엣지 API 구축하기</title>
-    <link href="https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/" />
-    <updated>2026-12-15T07:30:00+09:00</updated>
-    <id>https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/</id>
-    <summary type="html">서버리스 아키텍처의 꽃, Cloudflare Workers와 R2, D1 조합으로 월 0달러 운영이 가능한 글로벌 API 인프라 설계와 실전 구현 방법론을 다룹니다.</summary>
-  </entry>
-  
-</feed>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/</guid>
+    <description>서버리스 아키텍처의 꽃, Cloudflare Workers와 R2, D1 조합으로 월 0달러 운영이 가능한 글로벌 API 인프라 설계와 실전 구현 방법론을 다룹니다.</description>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+</channel>
+</rss>
