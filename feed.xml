@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Fri, 18 Dec 2026 10:28:07 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 15:53:04 +0900</lastBuildDate>
+  <item>
+    <title>로컬 LLM 한국어 생성 시 섞이는 외국어 차단 자동화 게이트 구축기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/18/llm/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/18/llm/</guid>
+    <description>로컬 LLM이 한국어 답변 도중 중국어·영어를 섞는 현상을 정규식과 임베딩 기반으로 실시간 필터링하는 2-Pass 게이트 설계와 코드.</description>
+    <pubDate>Fri, 18 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>Apple Silicon 로컬 LLM과 클라우드 API를 혼합한 3단계 쿼터 폴백 라우터 설계</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/18/apple-silicon-llm-api-3/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</guid>
     <description>BFF 아키텍처에서 API 기술 스택을 결정할 때 고려해야 할 타입 안전성, 지연시간, 운영 복잡도 벤치마크와 실전 선택 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>GitHub Actions와 Docker 멀티스테이지 빌드로 CI 배포 시간을 70% 단축하는 실전 최적화 가이드</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</guid>
-    <description>빌드 캐시 전략과 멀티스테이지 도커파일을 활용해 CI 파이프라인 시간을 70% 이상 단축하는 실무 최적화 방법론</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
