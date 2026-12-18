@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Thu, 17 Dec 2026 21:19:32 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 10:28:07 +0900</lastBuildDate>
+  <item>
+    <title>Apple Silicon 로컬 LLM과 클라우드 API를 혼합한 3단계 쿼터 폴백 라우터 설계</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/18/apple-silicon-llm-api-3/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/18/apple-silicon-llm-api-3/</guid>
+    <description>API 비용 절감과 서비스 가용성 확보를 위해 Apple Silicon 로컬 자원과 클라우드 API를 유연하게 전환하는 하이브리드 라우팅 아키텍처 설계 가이드</description>
+    <pubDate>Fri, 18 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>2027년 macOS 개발 환경 30분 자동화 가이드: Dotfiles + Mise 전략</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/github-actions-docker-ci-70/</guid>
     <description>빌드 캐시 전략과 멀티스테이지 도커파일을 활용해 CI 파이프라인 시간을 70% 이상 단축하는 실무 최적화 방법론</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Cloudflare Workers + R2 + D1으로 서버 비용 월 0달러에 가까운 글로벌 엣지 API 구축하기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/cloudflare-workers-r2-d1-0-api/</guid>
-    <description>서버리스 아키텍처의 꽃, Cloudflare Workers와 R2, D1 조합으로 월 0달러 운영이 가능한 글로벌 API 인프라 설계와 실전 구현 방법론을 다룹니다.</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
