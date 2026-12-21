@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Fri, 18 Dec 2026 15:53:04 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:41:08 +0900</lastBuildDate>
+  <item>
+    <title>네이버 서치어드바이저 RSS 오류 해결: Jekyll Atom을 RSS 2.0으로 교체하기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/21/rss-jekyll-atom-rss-20/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/21/rss-jekyll-atom-rss-20/</guid>
+    <description>네이버 서치어드바이저의 '사이트맵/RSS 형식이 올바르지 않습니다' 에러를 해결하기 위해 Jekyll 기본 Atom 피드를 RSS 2.0 규격으로 수동 전환하는 상세 가이드입니다.</description>
+    <pubDate>Mon, 21 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>로컬 LLM 한국어 생성 시 섞이는 외국어 차단 자동화 게이트 구축기</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/18/llm/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</guid>
     <description>Kafka에서 이벤트 유실을 막기 위한 멱등성 프로듀서, 정확한 리밸런싱 전략, DLQ 설계 및 운영 트레이드오프 분석</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>GraphQL vs gRPC vs tRPC 실전 선택 기준: BFF 아키텍처와 타입 안전성·지연시간 벤치마크</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/graphql-vs-grpc-vs-trpc-bff/</guid>
-    <description>BFF 아키텍처에서 API 기술 스택을 결정할 때 고려해야 할 타입 안전성, 지연시간, 운영 복잡도 벤치마크와 실전 선택 가이드</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
