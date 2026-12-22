@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Mon, 21 Dec 2026 13:41:08 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 10:23:17 +0900</lastBuildDate>
+  <item>
+    <title>Blogger 테마 저장 오류 AdSense1 위젯 설정 문제 해결 가이드</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/22/blogger-adsense1/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/22/blogger-adsense1/</guid>
+    <description>구글 블로거 테마 편집 시 발생하는 AdSense1 위젯 설정 오류의 근본 원인을 분석하고 XML 코드 수동 수정 및 데이터 스키마 일치 방법을 상세히 설명합니다.</description>
+    <pubDate>Tue, 22 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>네이버 서치어드바이저 RSS 오류 해결: Jekyll Atom을 RSS 2.0으로 교체하기</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/21/rss-jekyll-atom-rss-20/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/kubernetes-hpavpakeda/</guid>
     <description>Kubernetes 오토스케일링 3대 도구 비교와 트래픽 급증 시 발생하는 콜드스타트 문제를 해결하기 위한 프로덕션 환경의 실전 튜닝 전략.</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Kafka 컨슈머 그룹 리밸런싱·멱등성 프로듀서·DLQ 설계로 이벤트 유실 0% 파이프라인 구축하기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/kafka-dlq-0/</guid>
-    <description>Kafka에서 이벤트 유실을 막기 위한 멱등성 프로듀서, 정확한 리밸런싱 전략, DLQ 설계 및 운영 트레이드오프 분석</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
