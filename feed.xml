@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Tue, 22 Dec 2026 18:20:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 14:18:43 +0900</lastBuildDate>
+  <item>
+    <title>메타 Muse로 본 개인 AI 에이전트 설계 3원칙: 클라우드 샌드박스, 커넥터 권한, 승인 게이트</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/23/muse-ai-3/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/23/muse-ai-3/</guid>
+    <description>2026년 12월 한국에 출시된 메타 Muse의 공개 구조를 바탕으로 개인 AI 에이전트의 실행 환경, 권한 모델, 승인 게이트, 토큰 경제를 개발자 관점에서 정리하고 추천 코드 혜택까지 안내합니다.</description>
+    <pubDate>Wed, 23 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>Blogger 테마 저장 오류 AdSense1 위젯 설정 문제 해결 가이드</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/22/blogger-adsense1/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</guid>
     <description>프롬프트 캐싱과 JSON 구조화 출력을 결합하여 API 토큰 비용을 60% 이상 절감하고 응답 일관성을 확보하는 프로덕션 아키텍처 설계 가이드.</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>LLM 생성 글의 환각 링크·AI 상투어를 자동 차단하는 2-Pass 품질 게이트 구축기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/llm-ai-2-pass/</guid>
-    <description>LLM 콘텐츠 제작 파이프라인에서 발생하는 환각 URL과 상투적 AI 말투를 정규식과 임베딩 모델로 자동 검증하고 차단하는 2-Pass 품질 게이트 아키텍처 구현기</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
