@@ -6,7 +6,42 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Wed, 23 Dec 2026 14:18:43 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 01:00:07 +0900</lastBuildDate>
+  <item>
+    <title>네이버 버드 vs 피클 에이전트: API 연동과 브라우저 조작의 구조적 차이</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/vs-api/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/vs-api/</guid>
+    <description>자사 서비스를 API로 직접 연결한 네이버 버드와, 클라우드 가상 브라우저로 웹을 조작하는 피클. 두 AI 에이전트의 구조를 공개 정보 기준으로 비교하고, 에이전트를 설계할 때 따져 볼 트레이드오프를 정리합니다.</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>챗지피티 동물상 프롬프트 결과가 매번 다른 이유와 재현 가능하게 만드는 방법</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</guid>
+    <description>같은 사진, 같은 동물상 프롬프트인데 챗지피티 답이 매번 바뀌는 이유를 샘플링 원리로 설명하고, temperature·seed의 한계와 결과를 재현 가능하게 만드는 설계 방법을 정리합니다.</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>하트 특수기호 깨짐 방지: 블로그 자동 발행에서 유니코드·HTML 엔티티 다루기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/html/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/html/</guid>
+    <description>블로그 자동 발행 파이프라인에서 하트(♥) 같은 특수기호가 깨지는 원인을 유니코드와 바이트 인코딩 관점에서 정리하고, HTML 엔티티 변환 코드와 점검 목록을 제공합니다.</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>피클 AI는 어떻게 일하나: 클라우드 브라우저·전화 대행 에이전트의 작동 방식과 플랫폼 차단 이슈</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ai/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ai/</guid>
+    <description>개인 AI 에이전트 앱 피클(Pickle)이 웹 작업과 전화 대행을 처리하는 방식을 공개 보도 기준으로 정리하고, 음성 통화 에이전트의 기술 구조와 네이버·쿠팡의 접근 제한이 의미하는 바를 개발자 관점에서 살펴봅니다.</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>나랑 닮은 동물 AI 프롬프트, 사진을 밖으로 안 보내고 로컬 비전 모델로 돌리기 (Ollama)</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ai-ollama/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ai-ollama/</guid>
+    <description>얼굴 사진을 외부 서버에 올리지 않고 Ollama 로컬 비전 모델로 '나랑 닮은 동물' 프롬프트를 실행하는 방법. 모델 고르기, CLI·Python 코드, 프라이버시 체크포인트까지 정리합니다.</description>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>메타 Muse로 본 개인 AI 에이전트 설계 3원칙: 클라우드 샌드박스, 커넥터 권한, 승인 게이트</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/23/muse-ai-3/</link>
@@ -110,41 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</guid>
     <description>PostgreSQL 인덱스 전략의 핵심인 복합 인덱스 설계 원리와 EXPLAIN ANALYZE를 통한 쿼리 튜닝 실전 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Playwright 병렬 샤딩과 네트워크 모킹(HAR)으로 E2E 테스트 10배 가속화하기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-har-e2e-10/</guid>
-    <description>테스트 스위트 실행 시간을 20분에서 2분으로 단축하는 샤딩 전략과 HAR 모킹을 활용한 네트워크 I/O 병목 제거 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Playwright 영구 프로필로 2차 인증(2FA) 장벽을 넘는 브라우저 자동화 설계</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/playwright-2-2fa/</guid>
-    <description>매번 수동으로 로그인을 요구하는 2차 인증 웹 서비스를 Playwright의 Persistent Context를 활용해 안정적으로 자동화하는 엔지니어링 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>OpenTelemetry와 구조화 로그로 마이크로서비스 장애 원인을 5분 만에 찾는 법</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/opentelemetry-5/</guid>
-    <description>분산 트레이싱과 JSON 로그를 결합하여 MSA 환경의 복잡한 장애를 5분 이내로 추적하는 실전 아키텍처와 구현 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Nginx 리버스 프록시와 HTTP/3(QUIC)·Brotli 압축으로 웹 응답 속도 2배 높이는 실전 설정</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/nginx-http3quicbrotli-2/</guid>
-    <description>Nginx에서 HTTP/3(QUIC)와 Brotli 압축을 적용하여 웹 응답 속도를 2배 개선하는 아키텍처 설계와 실전 설정 가이드.</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>LLM 프롬프트 캐싱과 구조화 출력(JSON Schema)으로 AI 서비스 API 비용을 60% 절감하는 실전 설계</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/llm-json-schema-ai-api-60/</guid>
-    <description>프롬프트 캐싱과 JSON 구조화 출력을 결합하여 API 토큰 비용을 60% 이상 절감하고 응답 일관성을 확보하는 프로덕션 아키텍처 설계 가이드.</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
