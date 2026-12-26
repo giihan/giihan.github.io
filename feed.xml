@@ -6,12 +6,19 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sat, 26 Dec 2026 13:02:29 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 00:35:58 +0900</lastBuildDate>
   <item>
     <title>특수 이모티콘: 블로그 제목 CTR을 높이는 유니코드 자동화 및 오류 해결 가이드</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ctr/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ctr/</guid>
     <description>블로그 제목에 특수 이모티콘을 삽입하여 클릭률(CTR)을 높이는 방법과 구글 서치콘솔의 인코딩 오류를 해결하는 기술적 워크플로우</description>
+    <pubDate>Sat, 26 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>나랑 닮은 동물 ai: 로컬 Vision LLM(Ollama)으로 사진 유출 없는 분석 프롬프트 만들기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ai-vision-llmollama/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ai-vision-llmollama/</guid>
+    <description>개인정보 유출 걱정 없이 로컬 환경에서 실행하는 나랑 닮은 동물 ai 분석 가이드. LLaVA 모델과 최적화된 닮은 동물 프롬프트 구성법을 공개합니다.</description>
     <pubDate>Sat, 26 Dec 2026 07:30:00 +0900</pubDate>
   </item>
   <item>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</guid>
     <description>고가의 클라우드 DB 없이 SQLite와 Litestream을 조합해 비용 효율적인 무중단 백업 및 복구 아키텍처를 구축하는 방법</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Redis 캐시 전략 완전 정리: Cache-Aside·Write-Through·스탬피드 방지와 TTL 지터 설계</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</guid>
-    <description>고성능 분산 시스템을 위한 Redis 캐시 전략 총망라. Cache-Aside부터 스탬피드 방지 TTL 지터 설계까지 실무 아키텍처를 상세히 다룹니다.</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
