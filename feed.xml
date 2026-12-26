@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sat, 26 Dec 2026 01:00:07 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:48:09 +0900</lastBuildDate>
+  <item>
+    <title>특수 이모티콘: 블로그 제목 CTR을 높이는 유니코드 자동화 및 오류 해결 가이드</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ctr/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ctr/</guid>
+    <description>블로그 제목에 특수 이모티콘을 삽입하여 클릭률(CTR)을 높이는 방법과 구글 서치콘솔의 인코딩 오류를 해결하는 기술적 워크플로우</description>
+    <pubDate>Sat, 26 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>네이버 버드 vs 피클 에이전트: API 연동과 브라우저 조작의 구조적 차이</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/vs-api/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/redis-cache-asidewrite-through-ttl/</guid>
     <description>고성능 분산 시스템을 위한 Redis 캐시 전략 총망라. Cache-Aside부터 스탬피드 방지 TTL 지터 설계까지 실무 아키텍처를 상세히 다룹니다.</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>PostgreSQL 인덱스 설계와 EXPLAIN ANALYZE 실행 계획 읽는 법: 복합 인덱스·커버링 인덱스 실전 튜닝</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/postgresql-explain-analyze/</guid>
-    <description>PostgreSQL 인덱스 전략의 핵심인 복합 인덱스 설계 원리와 EXPLAIN ANALYZE를 통한 쿼리 튜닝 실전 가이드</description>
     <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
