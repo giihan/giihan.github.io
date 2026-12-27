@@ -6,12 +6,19 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sun, 27 Dec 2026 16:14:03 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 19:31:32 +0900</lastBuildDate>
   <item>
     <title>네이버 서치어드바이저 웹 페이지 최적화 X 표시 해결 (Jekyll·티스토리)</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/27/x-jekyll/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/27/x-jekyll/</guid>
     <description>네이버 서치어드바이저 웹 페이지 최적화 진단에서 X 표시가 발생하는 HTML·메타 태그 원인을 분석하고, Jekyll Liquid 템플릿과 티스토리 스킨 치환자 및 CI 검증 스크립트로 자동화하는 기술 가이드</description>
+    <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>구글 서치콘솔 robots.txt에 의해 차단됨 Next.js·Jekyll 해결</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/27/robotstxt-nextjsjekyll/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/27/robotstxt-nextjsjekyll/</guid>
+    <description>구글 서치콘솔 robots.txt에 의해 차단됨 오류의 구조적 원인을 분석하고 Next.js와 Jekyll 환경에서 동적 robots.txt 생성 및 CI 검증으로 재발을 막는 실전 가이드입니다.</description>
     <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
   </item>
   <item>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</guid>
     <description>서버 비용 0원, 데이터 가시성 100%. GitHub 저장소를 분산 자동화 노드의 상태 저장소(State Store)로 활용하는 'Git-as-a-DB' 패턴의 실무 구현 가이드</description>
-    <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>2026 연말 클라우드·AI API 비용 결산 가이드: AWS·GCP·LLM 토큰 낭비 40% 줄이는 인프라 감사 체크리스트</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</guid>
-    <description>2026년 한 해 동안 급증한 AI API 및 클라우드 인프라 비용을 체계적으로 진단하고, 토큰 캐싱과 예약 인스턴스 최적화를 통해 비용을 절감하는 실무 지침서입니다.</description>
     <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
