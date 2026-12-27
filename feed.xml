@@ -6,7 +6,28 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sun, 27 Dec 2026 09:18:47 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 16:14:03 +0900</lastBuildDate>
+  <item>
+    <title>네이버 서치어드바이저 웹 페이지 최적화 X 표시 해결 (Jekyll·티스토리)</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/27/x-jekyll/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/27/x-jekyll/</guid>
+    <description>네이버 서치어드바이저 웹 페이지 최적화 진단에서 X 표시가 발생하는 HTML·메타 태그 원인을 분석하고, Jekyll Liquid 템플릿과 티스토리 스킨 치환자 및 CI 검증 스크립트로 자동화하는 기술 가이드</description>
+    <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>Ollama WSL2 GPU 가속 불가 해결 및 CUDA 설정 가이드</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/27/ollama-wsl2-gpu-cuda/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/27/ollama-wsl2-gpu-cuda/</guid>
+    <description>Windows WSL2 환경에서 Ollama가 NVIDIA GPU를 인식하지 못하고 CPU로 폴백하는 원인을 분석하고, 드라이버 충돌 제거부터 systemd·KV 캐시 튜닝까지 실전 해결 절차를 정리합니다.</description>
+    <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>Notion API와 MCP로 2027 새해 일정 수정 권한 설계하기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/27/notion-api-mcp-2027/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/27/notion-api-mcp-2027/</guid>
+    <description>LLM에게 Notion 새해 일정 수정 권한을 안전하게 위임하는 Python MCP 서버 설계, 2단계 승인 패턴, 낙관적 락 구현 가이드</description>
+    <pubDate>Sun, 27 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>특수 이모티콘: 블로그 제목 CTR을 높이는 유니코드 자동화 및 오류 해결 가이드</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ctr/</link>
@@ -125,27 +146,6 @@
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/2026-ai-api-awsgcpllm-40/</guid>
     <description>2026년 한 해 동안 급증한 AI API 및 클라우드 인프라 비용을 체계적으로 진단하고, 토큰 캐싱과 예약 인스턴스 최적화를 통해 비용을 절감하는 실무 지침서입니다.</description>
     <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>WebAssembly(WASM)와 Rust로 브라우저 내 대용량 이미지·PDF 처리 속도를 10배 개선하는 실전 패턴</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/webassemblywasm-rust-pdf-10/</guid>
-    <description>브라우저 메인 스레드 병목을 해결하는 Rust와 WASM 조합의 실전 아키텍처와 성능 최적화 가이드</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>TypeScript 5.x strict 모드와 Zod 런타임 스키마 검증으로 API 계약 버그 제로(Zero)화</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/typescript-5x-strict-zod-api-zero/</guid>
-    <description>TypeScript 5.x의 엄격한 타입 설정과 Zod를 결합하여 프론트엔드와 백엔드 간의 API 계약 위반을 런타임에서 완벽히 방어하는 아키텍처 설계기</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>SQLite WAL 모드와 Litestream으로 소규모 SaaS를 단일 서버에서 무중단 운영하는 실전 가이드</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/15/sqlite-wal-litestream-saas/</guid>
-    <description>고가의 클라우드 DB 없이 SQLite와 Litestream을 조합해 비용 효율적인 무중단 백업 및 복구 아키텍처를 구축하는 방법</description>
-    <pubDate>Tue, 15 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
 </rss>
