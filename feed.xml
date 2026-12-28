@@ -6,7 +6,49 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Sun, 27 Dec 2026 19:31:32 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 15:31:02 +0900</lastBuildDate>
+  <item>
+    <title>유튜브 프리미엄 가격 부담된다면? YouTube Data API로 블로그 자동화 시스템 구축하기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/youtube-data-api/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/youtube-data-api/</guid>
+    <description>계속 오르는 유튜브 프리미엄 가격 대신 API를 활용해 영상 데이터를 수집하고 블로그 포스팅을 자동화하는 엔지니어링 가이드</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>Redis 캐시 스탬피드 분산 락·PER (Warriors vs Timberwolves)</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/redis-per-warriors-vs-timberwolves/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/redis-per-warriors-vs-timberwolves/</guid>
+    <description>인기 핫키 트래픽이 몰릴 때 DB 장애를 막는 Redis 분산 락과 확률적 조기 만료(PER)의 구조적 비교, 부하 계산 모델, 실전 실행 코드 가이드</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>PostgreSQL 복합 인덱스 컬럼 순서와 EXPLAIN ANALYZE 읽기</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/postgresql-explain-analyze/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/postgresql-explain-analyze/</guid>
+    <description>복합 인덱스 컬럼 순서 결정 공식(ESR), HOT Update 쓰기 증폭 트레이드오프, EXPLAIN (ANALYZE, BUFFERS)와 JOIN 실행 계획 정밀 판독법</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>케이뱅크 산타·돈나무 링크 자동화: Playwright와 MCP 서버 구현 가이드</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/playwright-mcp/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/playwright-mcp/</guid>
+    <description>케이뱅크 산타선물 및 돈나무 이벤트 링크 클릭을 자동화하는 웹 에이전트 설계와 MCP 서버 연동 기술 노하우</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>GitHub Actions CI 시간 절반으로 줄이는 캐싱·매트릭스·경로 필터 설정</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/github-actions-ci/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/github-actions-ci/</guid>
+    <description>캐싱, 매트릭스 샤딩, 경로 필터, 동시성 제어를 조합해 GitHub Actions CI 대기 시간과 러너 비용을 줄이는 실전 워크플로우 설계 가이드</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>Docker 멀티스테이지로 Node.js 이미지 80% 감량·보안 취약점 차단</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/28/docker-nodejs-80/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/28/docker-nodejs-80/</guid>
+    <description>Node.js 도커 이미지를 멀티스테이지 빌드와 Distroless·Non-root hardening으로 약 80% 경량화하고 V8·OS 보안 취약점 공격면을 차단하는 실전 아키텍처 가이드</description>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>네이버 서치어드바이저 웹 페이지 최적화 X 표시 해결 (Jekyll·티스토리)</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/27/x-jekyll/</link>
@@ -104,48 +146,6 @@
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/22/5/</guid>
     <description>백석대학교 쪽문 도보 5분, 관리비 0원·10평대 풀옵션 자취방 한샘빌리지의 옵션·교통·이중 중문 구조·무료 주차장 정보를 정리했습니다.</description>
     <pubDate>Tue, 22 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>네이버 서치어드바이저 RSS 오류 해결: Jekyll Atom을 RSS 2.0으로 교체하기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/21/rss-jekyll-atom-rss-20/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/21/rss-jekyll-atom-rss-20/</guid>
-    <description>네이버 서치어드바이저의 '사이트맵/RSS 형식이 올바르지 않습니다' 에러를 해결하기 위해 Jekyll 기본 Atom 피드를 RSS 2.0 규격으로 수동 전환하는 상세 가이드입니다.</description>
-    <pubDate>Mon, 21 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>로컬 LLM 한국어 생성 시 섞이는 외국어 차단 자동화 게이트 구축기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/18/llm/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/18/llm/</guid>
-    <description>로컬 LLM이 한국어 답변 도중 중국어·영어를 섞는 현상을 정규식과 임베딩 기반으로 실시간 필터링하는 2-Pass 게이트 설계와 코드.</description>
-    <pubDate>Fri, 18 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>Apple Silicon 로컬 LLM과 클라우드 API를 혼합한 3단계 쿼터 폴백 라우터 설계</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/18/apple-silicon-llm-api-3/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/18/apple-silicon-llm-api-3/</guid>
-    <description>API 비용 절감과 서비스 가용성 확보를 위해 Apple Silicon 로컬 자원과 클라우드 API를 유연하게 전환하는 하이브리드 라우팅 아키텍처 설계 가이드</description>
-    <pubDate>Fri, 18 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>2027년 macOS 개발 환경 30분 자동화 가이드: Dotfiles + Mise 전략</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/17/2027-macos-30-dotfiles-mise/</guid>
-    <description>M4 Pro/Max 맥북 초기화부터 런타임 버전 관리까지, 2027년 표준 스택을 활용한 개발 환경 자동 구축 및 유지보수 가이드</description>
-    <pubDate>Thu, 17 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>2월 이직 시즌 대비: 합격을 결정짓는 GitHub README 및 트러블슈팅 문서화 전략</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/17/2-github-readme/</guid>
-    <description>수많은 이력서 사이에서 엔지니어링 역량을 증명하는 README 작성법, 아키텍처 다이어그램 설계, 그리고 수치 중심의 트러블슈팅 기록 전략을 공유합니다.</description>
-    <pubDate>Thu, 17 Dec 2026 07:30:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>별도 DB 서버 없이 Git 저장소를 멀티 PC 자동화 원장으로 쓰는 설계 패턴</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/16/db-git-pc/</guid>
-    <description>서버 비용 0원, 데이터 가시성 100%. GitHub 저장소를 분산 자동화 노드의 상태 저장소(State Store)로 활용하는 'Git-as-a-DB' 패턴의 실무 구현 가이드</description>
-    <pubDate>Wed, 16 Dec 2026 07:30:00 +0900</pubDate>
   </item>
 </channel>
 </rss>
