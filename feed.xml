@@ -6,7 +6,21 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Mon, 28 Dec 2026 23:00:45 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 08:59:41 +0900</lastBuildDate>
+  <item>
+    <title>네이버·티스토리 크로스포스팅 자동화 시 유사 문서 방지 전략</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/29/note-ff59aa710a/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/29/note-ff59aa710a/</guid>
+    <description>네이버와 티스토리에 동일 콘텐츠를 발행할 때 발생하는 '유사 문서' 페널티를 회피하는 캐노니컬 태그 설정과 시간 차 발행 기법을 공학적 관점에서 분석합니다.</description>
+    <pubDate>Tue, 29 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>구글 서치콘솔 발견됨 색인 생성되지 않음 해결 가이드</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/29/note-97900f9a64/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/29/note-97900f9a64/</guid>
+    <description>구글 서치콘솔의 '발견됨 - 현재 색인이 생성되지 않음' 오류의 원인 분석과 사이트맵 분할 및 API 자동화를 통한 2026년형 해결 전략</description>
+    <pubDate>Tue, 29 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>유튜브 프리미엄 가격 부담된다면? YouTube Data API로 블로그 자동화 시스템 구축하기</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/28/youtube-data-api/</link>
@@ -131,20 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/html/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/html/</guid>
     <description>블로그 자동 발행 파이프라인에서 하트(♥) 같은 특수기호가 깨지는 원인을 유니코드와 바이트 인코딩 관점에서 정리하고, HTML 엔티티 변환 코드와 점검 목록을 제공합니다.</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>피클 AI는 어떻게 일하나: 클라우드 브라우저·전화 대행 에이전트의 작동 방식과 플랫폼 차단 이슈</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ai/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ai/</guid>
-    <description>개인 AI 에이전트 앱 피클(Pickle)이 웹 작업과 전화 대행을 처리하는 방식을 공개 보도 기준으로 정리하고, 음성 통화 에이전트의 기술 구조와 네이버·쿠팡의 접근 제한이 의미하는 바를 개발자 관점에서 살펴봅니다.</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>나랑 닮은 동물 AI 프롬프트, 사진을 밖으로 안 보내고 로컬 비전 모델로 돌리기 (Ollama)</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/ai-ollama/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/ai-ollama/</guid>
-    <description>얼굴 사진을 외부 서버에 올리지 않고 Ollama 로컬 비전 모델로 '나랑 닮은 동물' 프롬프트를 실행하는 방법. 모델 고르기, CLI·Python 코드, 프라이버시 체크포인트까지 정리합니다.</description>
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
   </item>
 </channel>
