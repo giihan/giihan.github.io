@@ -6,7 +6,14 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Thu, 31 Dec 2026 11:03:37 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:06:02 +0900</lastBuildDate>
+  <item>
+    <title>TRPG Table: D100 TRPG 오프라인 캐릭터 시트·3D 주사위 앱 소개</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/31/trpg-table-d100-character-sheet-app/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/31/trpg-table-d100-character-sheet-app/</guid>
+    <description>D100 TRPG 캐릭터 생성 자동 계산, 3D 주사위 판정, 인물 그림 56종, 오프라인 로컬 저장과 JSON 백업을 한곳에 담은 Android 앱 TRPG Table의 핵심 기능을 정리했습니다.</description>
+    <pubDate>Thu, 31 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
   <item>
     <title>네이버·티스토리 크로스포스팅 자동화 시 유사 문서 방지 전략</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/29/note-ff59aa710a/</link>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</guid>
     <description>같은 사진, 같은 동물상 프롬프트인데 챗지피티 답이 매번 바뀌는 이유를 샘플링 원리로 설명하고, temperature·seed의 한계와 결과를 재현 가능하게 만드는 설계 방법을 정리합니다.</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>하트 특수기호 깨짐 방지: 블로그 자동 발행에서 유니코드·HTML 엔티티 다루기</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/html/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/html/</guid>
-    <description>블로그 자동 발행 파이프라인에서 하트(♥) 같은 특수기호가 깨지는 원인을 유니코드와 바이트 인코딩 관점에서 정리하고, HTML 엔티티 변환 코드와 점검 목록을 제공합니다.</description>
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
   </item>
 </channel>
