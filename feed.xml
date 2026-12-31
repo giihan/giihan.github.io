@@ -6,12 +6,19 @@
   <description>개발·자동화·AI 기술 노트 — 매일 업데이트되는 실전 테크 가이드</description>
   <language>ko</language>
   <atom:link href="https://giihan.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <lastBuildDate>Thu, 31 Dec 2026 13:06:02 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 22:15:40 +0900</lastBuildDate>
   <item>
     <title>TRPG Table: D100 TRPG 오프라인 캐릭터 시트·3D 주사위 앱 소개</title>
     <link>https://giihan.github.io/ai-dev-notes/2026/12/31/trpg-table-d100-character-sheet-app/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/31/trpg-table-d100-character-sheet-app/</guid>
     <description>D100 TRPG 캐릭터 생성 자동 계산, 3D 주사위 판정, 인물 그림 56종, 오프라인 로컬 저장과 JSON 백업을 한곳에 담은 Android 앱 TRPG Table의 핵심 기능을 정리했습니다.</description>
+    <pubDate>Thu, 31 Dec 2026 07:30:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>2026년 마지막 날 기술 결산: 에이전틱 AI·추론 전환·MCP와 2027 준비</title>
+    <link>https://giihan.github.io/ai-dev-notes/2026/12/31/2026-year-end-ai-agent-dev-recap/</link>
+    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/31/2026-year-end-ai-agent-dev-recap/</guid>
+    <description>2026년 한 해 동안 개발 현장과 AI 산업을 바꾼 에이전틱 AI, 추론·로컬 LLM 전환, AI 레디 데이터, 에이전트 보안 거버넌스를 정리하고 2027년 1분기 실행 체크리스트를 담았습니다.</description>
     <pubDate>Thu, 31 Dec 2026 07:30:00 +0900</pubDate>
   </item>
   <item>
@@ -138,13 +145,6 @@
     <link>https://giihan.github.io/ai-dev-notes/2026/12/26/vs-api/</link>
     <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/vs-api/</guid>
     <description>자사 서비스를 API로 직접 연결한 네이버 버드와, 클라우드 가상 브라우저로 웹을 조작하는 피클. 두 AI 에이전트의 구조를 공개 정보 기준으로 비교하고, 에이전트를 설계할 때 따져 볼 트레이드오프를 정리합니다.</description>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>챗지피티 동물상 프롬프트 결과가 매번 다른 이유와 재현 가능하게 만드는 방법</title>
-    <link>https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</link>
-    <guid isPermaLink="true">https://giihan.github.io/ai-dev-notes/2026/12/26/note-30aa15e949/</guid>
-    <description>같은 사진, 같은 동물상 프롬프트인데 챗지피티 답이 매번 바뀌는 이유를 샘플링 원리로 설명하고, temperature·seed의 한계와 결과를 재현 가능하게 만드는 설계 방법을 정리합니다.</description>
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
   </item>
 </channel>
