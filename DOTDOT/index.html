@@ -1,148 +1,492 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="dark" data-lang="ko">
+<html lang="ko" data-lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DOTDOT : Stop the germs! | giihan Games</title>
-  <meta name="description" content="DOTDOT : Stop the germs! — 1인 개발 머지 디펜스 게임 공식 페이지 (iOS · Android · Steam Edition 개발중)." />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>DOTDOT — 점을 놓고, 길을 지키다 | Steam Strategy Defense</title>
+  <meta name="description" content="DOTDOT — 삼각 격자 위에 14종의 Dot을 놓고, 합치고, 영역 주문으로 길을 지키는 전략 머지 디펜스. 56개 무한 확장 스테이지, 광고·인앱결제 없는 Steam 패키지 게임." />
+  <link rel="icon" href="./assets/dot-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="./css/dotdot.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="../">
-        <span class="brand-dot"></span>
-        <span>giihan</span>
-        <span class="brand-sub">/DOTDOT</span>
-      </a>
-      <nav class="nav-links">
-        <a href="../" data-ko="홈" data-en="Home">홈</a>
+      <div class="brand">
+        <a href="#top" aria-label="DOTDOT 맨 위로">
+          <img class="brand-logo" src="./assets/logo.png" alt="DOTDOT" />
+        </a>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <a class="brand-parent" href="../" data-ko="giihan 홈" data-en="giihan Home">giihan 홈</a>
+      </div>
+
+      <nav class="nav-links" aria-label="DOTDOT 섹션 메뉴">
+        <a href="#loop" data-ko="플레이 규칙" data-en="How to Play">플레이 규칙</a>
+        <a href="#dots" data-ko="14종 Dot" data-en="14 Dots">14종 Dot</a>
+        <a href="#waves" data-ko="웨이브 상성" data-en="Wave Counters">웨이브 상성</a>
+        <a href="#spells" data-ko="영역 주문" data-en="Spells">영역 주문</a>
+        <a href="#stages" data-ko="56 스테이지" data-en="56 Stages">56 스테이지</a>
+        <a href="#youtube" data-ko="공식 영상" data-en="YouTube">공식 영상</a>
         <a href="../Portfolio/" data-ko="포트폴리오" data-en="Portfolio">포트폴리오</a>
-        <a href="../Games/" data-ko="전체 게임" data-en="All Games">전체 게임</a>
       </nav>
+
       <div class="nav-actions">
-        <button class="chip-btn" type="button" data-lang-toggle>EN</button>
-        <button class="chip-btn" type="button" data-theme-toggle>Light</button>
+        <span class="steam-pill">
+          <span class="steam-pill-dot" aria-hidden="true"></span>
+          <span data-ko="Steam 출시 예정" data-en="Steam Coming Soon">Steam 출시 예정</span>
+        </span>
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="언어 전환">EN</button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+    <!-- 1. Hero -->
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">
-          <span class="eyebrow-live"></span>
-          <span data-ko="Solo Indie Defense · Mobile 출시 &amp; Steam Edition 개발중" data-en="Solo Indie Defense · Mobile Launched &amp; Steam Edition In Dev">Solo Indie Defense · Mobile 출시 &amp; Steam Edition 개발중</span>
-        </div>
-        <h1 class="hero-title">
-          DOTDOT : <span class="grad">Stop the germs!</span>
-        </h1>
-        <p class="hero-desc" data-ko="깔끔하고 직관적인 비주얼, 드래그로 합치고 막아내는 중독성 있는 1인 개발 머지 디펜스 게임입니다. App Store·Google Play 출시 및 Lion Studios 퍼블리싱 1단계 테스트를 거쳐, 현재 PC Steam 버전으로 새롭게 확장 개발 중입니다." data-en="A crisp, approachable solo-developed merge defense game. Drag, merge, and stop the incoming germs with six unique heroes. Launched on iOS &amp; Android (Lion Studios Phase 1) and now expanding to Steam PC.">
-          깔끔하고 직관적인 비주얼, 드래그로 합치고 막아내는 중독성 있는 1인 개발 머지 디펜스 게임입니다. App Store·Google Play 출시 및 Lion Studios 퍼블리싱 1단계 테스트를 거쳐, 현재 PC Steam 버전으로 새롭게 확장 개발 중입니다.
-        </p>
+        <div class="hero-top">
+          <div class="eyebrow-row">
+            <span class="badge badge-primary" data-ko="Steam PC Edition · 개발중" data-en="Steam PC Edition · In Development">Steam PC Edition · 개발중</span>
+            <span class="badge badge-neutral" data-ko="광고 없음 · 인앱결제 없음" data-en="No Ads · No In-App Purchases">광고 없음 · 인앱결제 없음</span>
+          </div>
 
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://apps.apple.com/kr/app/dotdot-stop-the-germs/id1557466200" target="_blank" rel="noopener">App Store ↗</a>
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.giihan.DotDot" target="_blank" rel="noopener">Google Play ↗</a>
-          <a class="btn btn-secondary" href="#trailer" data-ko="플레이 영상 보기" data-en="Watch Gameplay">플레이 영상 보기</a>
-          <span class="btn btn-secondary" style="cursor:default; opacity:0.85;" data-ko="Steam Edition · 개발중" data-en="Steam Edition · Coming Soon">Steam Edition · 개발중</span>
+          <img class="hero-logo" src="./assets/logo.png" alt="DOTDOT 공식 로고" />
+
+          <h1 class="hero-title" data-html
+              data-ko="점을 놓고, 합치고,<br><span class='accent'>자라나는 길을 지키다.</span>"
+              data-en="Place, merge, and<br><span class='accent'>defend an ever-growing map.</span>">
+            점을 놓고, 합치고,<br><span class="accent">자라나는 길을 지키다.</span>
+          </h1>
+
+          <p class="hero-desc"
+             data-ko="삼각 격자 위에 개성 있는 14종의 Dot을 배치하고 같은 레벨끼리 합쳐 화력을 키우세요. 매 순간 제시되는 3장의 카드와 영역 주문, 보스 돌파마다 넓어지는 56개의 전장에서 매 웨이브 새로운 해답을 찾는 전략 디펜스 게임입니다."
+             data-en="Place 14 distinct Dots across a triangle grid and merge matching levels to scale your firepower. Read incoming wave threats, drag 3-card offers and area spells onto the field, and adapt as 56 maps expand after every boss.">
+            삼각 격자 위에 개성 있는 14종의 Dot을 배치하고 같은 레벨끼리 합쳐 화력을 키우세요. 매 순간 제시되는 3장의 카드와 영역 주문, 보스 돌파마다 넓어지는 56개의 전장에서 매 웨이브 새로운 해답을 찾는 전략 디펜스 게임입니다.
+          </p>
+
+          <div class="hero-ctas">
+            <span class="btn btn-primary" style="cursor: default;"
+                  data-ko="Steam · Coming Soon (위시리스트 오픈 준비중)"
+                  data-en="Steam · Coming Soon (Wishlist Preparing)">Steam · Coming Soon (위시리스트 오픈 준비중)</span>
+            <a class="btn btn-soft" href="https://www.youtube.com/@dotdot4728" target="_blank" rel="noopener"
+               data-ko="공식 YouTube 채널 ↗" data-en="Official YouTube ↗">공식 YouTube 채널 ↗</a>
+            <a class="btn btn-outline" href="#dots"
+               data-ko="14종 Dot 도감 보기 ↓" data-en="Meet the 14 Dots ↓">14종 Dot 도감 보기 ↓</a>
+          </div>
         </div>
 
-        <div class="gallery-item" style="max-width:860px;">
-          <img src="../assets/img/dotdot_hero.jpg" alt="DOTDOT : Stop the germs! Key Visual" />
+        <!-- Interactive Hero Screen Preview -->
+        <div class="hero-stage">
+          <div class="stage-tabs" role="tablist" aria-label="인게임 주요 장면">
+            <button class="stage-tab active" type="button"
+                    data-shot="./assets/screens/ingame_battle.jpg"
+                    data-cap-ko="<strong>삼각 격자 전장 &amp; 웨이브 예고</strong> — 상단 배너로 다음 적의 약점을 읽고 우측 제시 카드로 방어선을 구축합니다."
+                    data-cap-en="<strong>Triangle Grid &amp; Threat Forecast</strong> — Read the next wave counter banner and build your line from the right-hand card rail."
+                    data-ko="01 · 전장 &amp; 웨이브 예고" data-en="01 · Field &amp; Wave Forecast">01 · 전장 &amp; 웨이브 예고</button>
+            <button class="stage-tab" type="button"
+                    data-shot="./assets/screens/ingame_combo.jpg"
+                    data-cap-ko="<strong>Dot 머지 &amp; 조합 시너지</strong> — 같은 종류·레벨의 Dot을 합치고 ‘교차 화력’ 등 조합 시너지를 발동합니다."
+                    data-cap-en="<strong>Dot Merge &amp; Combo Synergy</strong> — Merge matching Dots to boost speed and range while triggering tactical combos."
+                    data-ko="02 · 조합 시너지" data-en="02 · Combo Synergy">02 · 조합 시너지</button>
+            <button class="stage-tab" type="button"
+                    data-shot="./assets/screens/ingame_spell.jpg"
+                    data-cap-ko="<strong>영역 주문 드래그 발동</strong> — 메테오·얼리기·레벨업 카드를 전장 위 원하는 지점에 직접 끌어 놓아 발동합니다."
+                    data-cap-en="<strong>Drag-to-Cast Area Spells</strong> — Drag Meteor, Freeze, or Level-Up cards directly onto enemy clusters."
+                    data-ko="03 · 영역 주문 발동" data-en="03 · Area Spell Cast">03 · 영역 주문 발동</button>
+            <button class="stage-tab" type="button"
+                    data-shot="./assets/screens/boss_growth.jpg"
+                    data-cap-ko="<strong>보스 돌파 &amp; Dot 성장 선택</strong> — 보스 웨이브를 넘기면 이번 판의 주력 Dot을 강화하고 지도가 다음 단계로 확장됩니다."
+                    data-cap-en="<strong>Boss Reward &amp; Map Growth</strong> — Survive boss waves to pick run-long Dot upgrades before the map expands."
+                    data-ko="04 · 보스 성장 선택" data-en="04 · Boss Growth Choice">04 · 보스 성장 선택</button>
+          </div>
+
+          <div class="screen-frame">
+            <img id="hero-shot" src="./assets/screens/ingame_battle.jpg" alt="DOTDOT 인게임 전투 화면" data-zoom />
+            <div class="screen-caption-bar">
+              <span id="hero-shot-caption"><strong>삼각 격자 전장 &amp; 웨이브 예고</strong> — 상단 배너로 다음 적의 약점을 읽고 우측 제시 카드로 방어선을 구축합니다.</span>
+              <span data-ko="이미지를 클릭하면 크게 볼 수 있습니다" data-en="Click image to zoom">이미지를 클릭하면 크게 볼 수 있습니다</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Open Editorial Metrics Band -->
+        <div class="metrics-band">
+          <div class="metric-item">
+            <div class="metric-num">14 <span>Dots</span></div>
+            <div class="metric-label" data-ko="단일·범위·관통·저격·둔화·빙결·사슬·버프 14종 유닛" data-en="14 distinct units across Strike, Splash, Pierce, Control &amp; Buff">단일·범위·관통·저격·둔화·빙결·사슬·버프 14종 유닛</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-num">56 <span>Stages</span></div>
+            <div class="metric-label" data-ko="5단계로 확장되는 지도와 체력이 다할 때까지 이어지는 무한 웨이브" data-en="5-stage growing maps with endless lap scaling after goal waves">5단계로 확장되는 지도와 체력이 다할 때까지 이어지는 무한 웨이브</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-num">10 <span>+</span> 10</div>
+            <div class="metric-label" data-ko="탱·힐·장갑·둔화저항 적 10종 &amp; 돌진·보호막·재생 보스 10종" data-en="10 enemy archetypes &amp; 10 pattern bosses blocking single-meta builds">탱·힐·장갑·둔화저항 적 10종 &amp; 돌진·보호막·재생 보스 10종</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-num">0 <span>Ads</span></div>
+            <div class="metric-label" data-ko="광고와 인앱결제를 완전히 덜어낸 순수 싱글 전략 패키지" data-en="Zero ads, zero microtransactions — pure premium tactical defense">광고와 인앱결제를 완전히 덜어낸 순수 싱글 전략 패키지</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="trailer">
+    <!-- 2. How to Play / Core Loop -->
+    <section class="section" id="loop">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="section-kicker">Gameplay</div>
-            <h2 class="section-title" data-ko="공식 플레이 영상" data-en="Official Gameplay Video">공식 플레이 영상</h2>
-          </div>
+          <span class="kicker">01 · CORE LOOP</span>
+          <h2 class="section-title" data-ko="간단한 규칙, 매 판 달라지는 선택" data-en="Simple rules, new decisions every wave">간단한 규칙, 매 판 달라지는 선택</h2>
+          <p class="section-desc" data-ko="놓는 자리 하나와 합치는 타이밍 하나가 다음 웨이브의 흐름을 바꿉니다. 화면을 덮는 복잡한 이펙트 대신 적의 몸 색 변화만으로 둔화·빙결·중독 상태를 한눈에 읽을 수 있도록 설계했습니다." data-en="Every slot placement and merge timing reshapes the next wave. Status effects tint enemy bodies directly instead of cluttering the screen, keeping dense waves readable at a glance.">놓는 자리 하나와 합치는 타이밍 하나가 다음 웨이브의 흐름을 바꿉니다. 화면을 덮는 복잡한 이펙트 대신 적의 몸 색 변화만으로 둔화·빙결·중독 상태를 한눈에 읽을 수 있도록 설계했습니다.</p>
         </div>
-        <div class="video-wrap" style="max-width:900px;">
-          <iframe src="https://www.youtube.com/embed/SHS8Ldtrna4" title="DOTDOT : Stop the germs! Gameplay" allowfullscreen loading="lazy"></iframe>
+
+        <div class="loop-grid">
+          <article class="loop-card">
+            <div class="loop-step">
+              <span class="loop-num">STEP 01</span>
+              <div class="loop-mini-dots">
+                <img src="./assets/dots/dot_00.png" alt="Ji" loading="lazy" />
+                <img src="./assets/dots/dot_06.png" alt="Ttul" loading="lazy" />
+              </div>
+            </div>
+            <h3 data-ko="제시 카드 3장 &amp; 드래그 배치" data-en="3-Card Offer &amp; Direct Drag">제시 카드 3장 &amp; 드래그 배치</h3>
+            <p data-ko="우측 레일에 제시되는 Dot과 주문 카드를 끌어 원하는 빈 슬롯이나 적 무리 위에 바로 놓으세요. 카드를 사용할 때마다 다음 선택지가 열리며 코인 운영의 묘미를 만듭니다." data-en="Drag Dot and Spell cards from the offer rail straight onto empty slots or enemy clusters. Spending a card deals fresh tactical choices.">우측 레일에 제시되는 Dot과 주문 카드를 끌어 원하는 빈 슬롯이나 적 무리 위에 바로 놓으세요. 카드를 사용할 때마다 다음 선택지가 열리며 코인 운영의 묘미를 만듭니다.</p>
+          </article>
+
+          <article class="loop-card">
+            <div class="loop-step">
+              <span class="loop-num">STEP 02</span>
+              <div class="loop-mini-dots">
+                <img src="./assets/dots/dot_04.png" alt="Ddo" loading="lazy" />
+                <img src="./assets/dots/dot_05.png" alt="Yooo" loading="lazy" />
+              </div>
+            </div>
+            <h3 data-ko="머지 성장 &amp; 역할 조합" data-en="Merge Scaling &amp; Role Synergy">머지 성장 &amp; 역할 조합</h3>
+            <p data-ko="같은 종류·같은 레벨의 Dot을 겹치면 레벨이 오르며 공격 속도와 사거리가 강해지고 시전 지연이 줄어듭니다. 증폭형(Ddo·Sa)과 주변 레벨 버프형(Yooo·Seong)의 위치 선정이 핵심입니다." data-en="Merge identical Dots of the same level to increase attack speed and range. Pair link-amplifiers (Ddo, Sa) with aura buffers (Yooo, Seong) around key chokepoints.">같은 종류·같은 레벨의 Dot을 겹치면 레벨이 오르며 공격 속도와 사거리가 강해지고 시전 지연이 줄어듭니다. 증폭형(Ddo·Sa)과 주변 레벨 버프형(Yooo·Seong)의 위치 선정이 핵심입니다.</p>
+          </article>
+
+          <article class="loop-card">
+            <div class="loop-step">
+              <span class="loop-num">STEP 03</span>
+              <div class="loop-mini-dots">
+                <img src="./assets/dots/dot_10.png" alt="Gyeok" loading="lazy" />
+                <img src="./assets/dots/dot_13.png" alt="Seong" loading="lazy" />
+              </div>
+            </div>
+            <h3 data-ko="보스 돌파 &amp; 5단계 지도 확장" data-en="Boss Clear &amp; 5-Phase Map Growth">보스 돌파 &amp; 5단계 지도 확장</h3>
+            <p data-ko="작은 마름모에서 시작해 보스 웨이브를 넘길 때마다 Dot 성장 카드를 고르고 길과 배치 슬롯이 확장됩니다. 넓어진 길목에 맞춰 방어선을 새롭게 재편하세요." data-en="Start on a compact diamond board; each boss wave grants a Dot growth card and expands roads and slots across 5 phases, demanding fresh positioning.">작은 마름모에서 시작해 보스 웨이브를 넘길 때마다 Dot 성장 카드를 고르고 길과 배치 슬롯이 확장됩니다. 넓어진 길목에 맞춰 방어선을 새롭게 재편하세요.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="characters">
+    <!-- 3. 14 Dots Roster (Spacious 3-Column Layout) -->
+    <section class="section section-white" id="dots">
+      <div class="container">
+        <div class="roster-head-wrap">
+          <div class="section-head">
+            <span class="kicker">02 · MEET THE 14 DOTS</span>
+            <h2 class="section-title" data-ko="실루엣과 색만으로 역할이 읽히는 14종 Dot" data-en="14 Dots whose shapes and colors speak their roles">실루엣과 색만으로 역할이 읽히는 14종 Dot</h2>
+            <p class="section-desc" data-ko="4가지 탄환 원형(발사 · 연결 · 지속 장판 · 범위 버프) 위에 각기 다른 사거리와 상성을 얹어, 조합할수록 깊은 전술이 만들어집니다." data-en="Built on four projectile archetypes — Projectile, Link, Continuous Zone, and Aura Buff — each Dot fills a distinct tactical niche.">4가지 탄환 원형(발사 · 연결 · 지속 장판 · 범위 버프) 위에 각기 다른 사거리와 상성을 얹어, 조합할수록 깊은 전술이 만들어집니다.</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Dot 역할 필터">
+            <button class="filter-btn active" type="button" data-filter="all" data-ko="전체 (14)" data-en="All (14)">전체 (14)</button>
+            <button class="filter-btn" type="button" data-filter="single" data-ko="단일 · 관통 · 저격" data-en="Strike &amp; Pierce">단일 · 관통 · 저격</button>
+            <button class="filter-btn" type="button" data-filter="splash" data-ko="범위 · 폭탄 · 장판" data-en="Splash &amp; Zone">범위 · 폭탄 · 장판</button>
+            <button class="filter-btn" type="button" data-filter="control" data-ko="둔화 · 빙결 제어" data-en="Slow &amp; Freeze">둔화 · 빙결 제어</button>
+            <button class="filter-btn" type="button" data-filter="support" data-ko="증폭 · 아군 버프" data-en="Link &amp; Buff">증폭 · 아군 버프</button>
+          </div>
+        </div>
+
+        <div class="dots-grid" id="dots-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Dedicated Section: Wave Threats & Counters -->
+    <section class="section" id="waves">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="section-kicker">Characters</div>
-            <h2 class="section-title" data-ko="개성 넘치는 6명의 DOT 친구들" data-en="Meet the 6 DOT Heroes">개성 넘치는 6명의 DOT 친구들</h2>
-            <p class="section-sub" data-ko="형태와 색감만으로 역할을 바로 인지할 수 있도록 설계한 6종의 캐릭터입니다." data-en="Each hero is designed so its silhouette and color immediately communicate its combat role.">형태와 색감만으로 역할을 바로 인지할 수 있도록 설계한 6종의 캐릭터입니다.</p>
-          </div>
+          <span class="kicker">03 · READ THE WAVE</span>
+          <h2 class="section-title" data-ko="다음 적을 읽으면 다음 수가 보입니다" data-en="Read the next threat, prepare the exact counter">다음 적을 읽으면 다음 수가 보입니다</h2>
+          <p class="section-desc" data-ko="하나의 만능 조합으로 모든 판을 밀 수 없도록 적 10종과 보스 10종이 서로 다른 약점을 요구합니다. 웨이브 시작 전 상단 예고 배너가 적의 핵심 위협과 필요한 대응 수단을 먼저 알려 줍니다." data-en="Ten enemy roles and ten boss patterns actively punish one-dimensional builds. Before each wave spawns, the top forecast banner announces the incoming threat and its recommended counter.">하나의 만능 조합으로 모든 판을 밀 수 없도록 적 10종과 보스 10종이 서로 다른 약점을 요구합니다. 웨이브 시작 전 상단 예고 배너가 적의 핵심 위협과 필요한 대응 수단을 먼저 알려 줍니다.</p>
         </div>
 
-        <div class="gallery-item" style="margin-bottom:24px;">
-          <img src="../assets/img/dotdot_chars.jpg" alt="DOTDOT 6 Characters" loading="lazy" />
+        <div class="threat-banner-wrap">
+          <div class="threat-banner-demo" data-ko="예고 배너 예시  ·  다음 웨이브 · 단단한 적 · 장갑: 관통으로 장갑 무시" data-en="Forecast Example  ·  Next Wave · Tanky · Armor: Ignore armor with Pierce">예고 배너 예시  ·  다음 웨이브 · 단단한 적 · 장갑: 관통으로 장갑 무시</div>
         </div>
 
-        <div class="project-grid">
-          <div class="skill-box">
-            <h3>JI · 단일 미사일 딜러</h3>
-            <p data-ko="똑똑하고 야무진 공격수. 미사일을 발사해 적을 한 마리씩 정확하게 타격합니다." data-en="Precision single-target missile striker.">똑똑하고 야무진 공격수. 미사일을 발사해 적을 한 마리씩 정확하게 타격합니다.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Sang · 단일 빙결 제어</h3>
-            <p data-ko="공격력은 없지만 타깃 하나를 강하게 얼려 전선을 지켜내는 반전 매력의 제어형 캐릭터입니다." data-en="Freeze specialist locking down key threats.">공격력은 없지만 타깃 하나를 강하게 얼려 전선을 지켜내는 반전 매력의 제어형 캐릭터입니다.</p>
-          </div>
-          <div class="skill-box">
-            <h3>E · 광역 폭발 딜러</h3>
-            <p data-ko="느리지만 강력한 대형 미사일로 범위 안의 모든 적을 한 번에 공격합니다." data-en="Heavy splash-damage artillery unit.">느리지만 강력한 대형 미사일로 범위 안의 모든 적을 한 번에 공격합니다.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Ha · 범위 끌어당김 &amp; 슬로우</h3>
-            <p data-ko="주위의 모든 적을 끌어당기고 이동 속도를 늦춰 아군의 화력을 집중시킵니다." data-en="Area pull and slow crowd-controller.">주위의 모든 적을 끌어당기고 이동 속도를 늦춰 아군의 화력을 집중시킵니다.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Ddo · 집중 단일 폭딜</h3>
-            <p data-ko="하나의 적에게 꽂히면 끝까지 엄청난 집중 화력을 쏟아붓는 보스 킬러입니다." data-en="High-focus single-target boss melter.">하나의 적에게 꽂히면 끝까지 엄청난 집중 화력을 쏟아붓는 보스 킬러입니다.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Yooo · 주변 레벨업 서포터</h3>
-            <p data-ko="직접 공격은 하지 않지만 주변 동료들의 레벨을 자신의 레벨만큼 끌어올려 줍니다." data-en="Support unit boosting nearby allies' levels.">직접 공격은 하지 않지만 주변 동료들의 레벨을 자신의 레벨만큼 끌어올려 줍니다.</p>
-          </div>
+        <div class="counter-grid">
+          <article class="counter-card">
+            <div class="counter-card-head">
+              <span class="counter-foe"><span class="foe-dot" style="background:#3182f6;"></span><span data-ko="빠른 적 (질주 · 섬광)" data-en="Fast Runners (Sprint · Flash)">빠른 적 (질주 · 섬광)</span></span>
+              <div class="counter-dots-preview">
+                <img src="./assets/dots/dot_01.png" alt="Sang" loading="lazy" />
+                <img src="./assets/dots/dot_11.png" alt="Bing" loading="lazy" />
+              </div>
+            </div>
+            <p class="counter-body" data-ko="이동 속도가 매우 빨라 짧은 사거리의 공격 Dot만 배치하면 타격하기 전에 길목을 빠져나갑니다. 길 앞쪽에서 발을 묶어 아군 화력망 안에 오래 머물게 해야 합니다." data-en="High-speed runners slip past short-range strikers before taking full damage. Anchor the front of the road with slow and freeze units.">이동 속도가 매우 빨라 짧은 사거리의 공격 Dot만 배치하면 타격하기 전에 길목을 빠져나갑니다. 길 앞쪽에서 발을 묶어 아군 화력망 안에 오래 머물게 해야 합니다.</p>
+            <div class="counter-solution" data-ko="추천 해법 → 둔화·빙결(Sang · Ha · Bing) + 장거리 저격" data-en="Counter → Slow/Freeze (Sang, Ha, Bing) + Long Range">추천 해법 → 둔화·빙결(Sang · Ha · Bing) + 장거리 저격</div>
+          </article>
+
+          <article class="counter-card">
+            <div class="counter-card-head">
+              <span class="counter-foe"><span class="foe-dot" style="background:#03b26c;"></span><span data-ko="치유형 (치유 · 성소)" data-en="Healers (Mend · Shrine)">치유형 (치유 · 성소)</span></span>
+              <div class="counter-dots-preview">
+                <img src="./assets/dots/dot_10.png" alt="Gyeok" loading="lazy" />
+                <img src="./assets/dots/dot_04.png" alt="Ddo" loading="lazy" />
+              </div>
+            </div>
+            <p class="counter-body" data-ko="주기적으로 주변 적들의 체력을 회복시켜 어중간한 단일 화력을 무력화합니다. 대열 뒤쪽에서 접근할 때 초장거리 저격이나 집중 증폭으로 먼저 끊어내야 전선이 밀리지 않습니다." data-en="Periodically restores nearby enemies, stalling moderate DPS lines. Pick them off early from afar or lock high-amplification beams onto them.">주기적으로 주변 적들의 체력을 회복시켜 어중간한 단일 화력을 무력화합니다. 대열 뒤쪽에서 접근할 때 초장거리 저격이나 집중 증폭으로 먼저 끊어내야 전선이 밀리지 않습니다.</p>
+            <div class="counter-solution" data-ko="추천 해법 → 초장거리 저격(Gyeok) · 단일 증폭(Ddo)" data-en="Counter → Long Sniper (Gyeok) &amp; Focus Link (Ddo)">추천 해법 → 초장거리 저격(Gyeok) · 단일 증폭(Ddo)</div>
+          </article>
+
+          <article class="counter-card">
+            <div class="counter-card-head">
+              <span class="counter-foe"><span class="foe-dot" style="background:#fe9800;"></span><span data-ko="장갑 &amp; 둔화 저항 (방패 · 바람)" data-en="Armored &amp; Slow-Resistant">장갑 &amp; 둔화 저항 (방패 · 바람)</span></span>
+              <div class="counter-dots-preview">
+                <img src="./assets/dots/dot_06.png" alt="Ttul" loading="lazy" />
+                <img src="./assets/dots/dot_07.png" alt="Ta" loading="lazy" />
+              </div>
+            </div>
+            <p class="counter-body" data-ko="둔화 효과를 빠르게 털어내거나 피해량을 경감시키는 장갑을 두르고 등장합니다. 제어에만 의존하는 방어선을 뚫고 지나가므로 장갑을 무시하는 관통 탄환과 연사 화력이 필수입니다." data-en="Shrugs off slow effects or reduces flat hit damage with armor. Bypass mitigation directly with armor-piercing shots and sustained rapid fire.">둔화 효과를 빠르게 털어내거나 피해량을 경감시키는 장갑을 두르고 등장합니다. 제어에만 의존하는 방어선을 뚫고 지나가므로 장갑을 무시하는 관통 탄환과 연사 화력이 필수입니다.</p>
+            <div class="counter-solution" data-ko="추천 해법 → 장갑 무시 관통(Ttul) &amp; 초고속 연사(Ta)" data-en="Counter → Armor-Piercing (Ttul) &amp; Rapid Fire (Ta)">추천 해법 → 장갑 무시 관통(Ttul) &amp; 초고속 연사(Ta)</div>
+          </article>
+
+          <article class="counter-card">
+            <div class="counter-card-head">
+              <span class="counter-foe"><span class="foe-dot" style="background:#f04452;"></span><span data-ko="패턴 보스 10종 (돌진 · 보호막 · 재생)" data-en="10 Pattern Bosses (Charge · Shield · Regen)">패턴 보스 10종 (돌진 · 보호막 · 재생)</span></span>
+              <div class="counter-dots-preview">
+                <img src="./assets/dots/dot_09.png" alt="Dok" loading="lazy" />
+                <img src="./assets/dots/dot_08.png" alt="Kwang" loading="lazy" />
+              </div>
+            </div>
+            <p class="counter-body" data-ko="주기적으로 가속 돌진하거나 무적 보호막·자가 재생을 발동해 한 가지 극단적 전략을 막아섭니다. 한 방 화력이 헛도는 보호막 보스에게는 지속 독 장판이, 돌진 타이밍에는 얼리기 주문이 빛을 발합니다." data-en="Bosses cycle through speed charges, invulnerability shields, or heavy regeneration. Wear down shields with poison zones and halt charges with timed spells.">주기적으로 가속 돌진하거나 무적 보호막·자가 재생을 발동해 한 가지 극단적 전략을 막아섭니다. 한 방 화력이 헛도는 보호막 보스에게는 지속 독 장판이, 돌진 타이밍에는 얼리기 주문이 빛을 발합니다.</p>
+            <div class="counter-solution" data-ko="추천 해법 → 보호막엔 지속 독(Dok), 돌진엔 범위 얼리기 주문" data-en="Counter → Poison Zone (Dok) vs Shield · Area Freeze vs Charge">추천 해법 → 보호막엔 지속 독(Dok), 돌진엔 범위 얼리기 주문</div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 5. Dedicated Section: 6 Tactical Spells & Boss Rewards -->
+    <section class="section section-white" id="spells">
       <div class="container">
         <div class="section-head">
-          <div>
-            <div class="section-kicker">Screenshots</div>
-            <h2 class="section-title" data-ko="인게임 &amp; 로비 화면" data-en="In-Game &amp; Lobby Screens">인게임 &amp; 로비 화면</h2>
+          <span class="kicker">04 · SPELLS &amp; BOSS GROWTH</span>
+          <h2 class="section-title" data-ko="원하는 자리에 끌어 놓는 6종 영역 주문" data-en="6 drag-to-cast spells that turn critical waves">원하는 자리에 끌어 놓는 6종 영역 주문</h2>
+          <p class="section-desc" data-ko="전투 전 3종의 주문을 장착해 출전하며, 우측 제시 카드에 등장한 주문을 전장 위로 드래그하면 실시간 범위 원과 함께 원하는 위치에 즉시 발동됩니다." data-en="Equip a 3-spell loadout before battle. When a spell card appears in your offer rail, drag it directly onto the board with a live radius preview.">전투 전 3종의 주문을 장착해 출전하며, 우측 제시 카드에 등장한 주문을 전장 위로 드래그하면 실시간 범위 원과 함께 원하는 위치에 즉시 발동됩니다.</p>
+        </div>
+
+        <div class="spells-grid">
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="메테오" data-en="Meteor">메테오</span>
+              <span class="spell-cost">3 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="지정한 범위 원 안의 밀집한 적 무리에게 강력한 광역 폭발 피해를 입힙니다." data-en="Drops a heavy explosive strike onto enemies clustered inside the target circle.">지정한 범위 원 안의 밀집한 적 무리에게 강력한 광역 폭발 피해를 입힙니다.</p>
+          </div>
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="범위 얼리기" data-en="Area Freeze">범위 얼리기</span>
+              <span class="spell-cost">5 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="범위 안의 적과 가속 돌진 중인 보스를 4초 동안 그 자리에 완전히 정지시킵니다." data-en="Freezes enemies and charging bosses solid inside the zone for 4 full seconds.">범위 안의 적과 가속 돌진 중인 보스를 4초 동안 그 자리에 완전히 정지시킵니다.</p>
+          </div>
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="연쇄 번개" data-en="Chain Lightning">연쇄 번개</span>
+              <span class="spell-cost">5 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="놓은 자리에서 가장 가까운 적부터 시작해 주변 최대 5마리에게 번개가 연쇄됩니다." data-en="Arcs high-voltage lightning across up to 5 nearby enemies from the drop point.">놓은 자리에서 가장 가까운 적부터 시작해 주변 최대 5마리에게 번개가 연쇄됩니다.</p>
+          </div>
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="아군 범위 레벨업" data-en="Area Level Up">아군 범위 레벨업</span>
+              <span class="spell-cost">10 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="범위 안에 배치된 저레벨 아군 Dot들의 레벨을 머지 없이 즉시 1단계씩 끌어올립니다." data-en="Instantly promotes placed low-level Dots inside the circle by +1 level.">범위 안에 배치된 저레벨 아군 Dot들의 레벨을 머지 없이 즉시 1단계씩 끌어올립니다.</p>
+          </div>
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="코인 비" data-en="Coin Rain">코인 비</span>
+              <span class="spell-cost">3 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="투입 비용의 두 배에 달하는 전투 코인을 즉시 획득해 초반 방어선 구축을 앞당깁니다." data-en="Instantly doubles your coin investment to accelerate early Dot deployments.">투입 비용의 두 배에 달하는 전투 코인을 즉시 획득해 초반 방어선 구축을 앞당깁니다.</p>
+          </div>
+          <div class="spell-item">
+            <div class="spell-top">
+              <span class="spell-name" data-ko="코어 회복" data-en="Core Repair">코어 회복</span>
+              <span class="spell-cost">10 Coin</span>
+            </div>
+            <p class="spell-desc" data-ko="손실된 코어 체력의 25%를 즉시 복구해 무한 웨이브 장기전에서의 생존력을 높입니다." data-en="Restores 25% of max core health to sustain deep endless-lap pushes.">손실된 코어 체력의 25%를 즉시 복구해 무한 웨이브 장기전에서의 생존력을 높입니다.</p>
           </div>
         </div>
-        <div class="two-col" style="margin-top:0;">
-          <figure class="gallery-item" style="margin:0;">
-            <img src="../assets/img/dotdot_lobby.jpg" alt="DOTDOT Lobby UI" loading="lazy" />
-            <figcaption class="gallery-caption" data-ko="미니멀한 로비와 시작 레벨 업그레이드 UI" data-en="Minimal Lobby &amp; Start Level Upgrade UI">미니멀한 로비와 시작 레벨 업그레이드 UI</figcaption>
-          </figure>
-          <figure class="gallery-item" style="margin:0;">
-            <img src="../assets/img/dotdot_ingame.jpg" alt="DOTDOT In-Game UI" loading="lazy" />
-            <figcaption class="gallery-caption" data-ko="직관적인 드래그 머지 튜토리얼 · 인게임 HUD · 결과 화면" data-en="Drag-and-Merge Tutorial, In-Game HUD &amp; Result">직관적인 드래그 머지 튜토리얼 · 인게임 HUD · 결과 화면</figcaption>
-          </figure>
+
+        <div class="feature-rows">
+          <div class="feature-row">
+            <div class="feature-media">
+              <img src="./assets/screens/ingame_spell.jpg" alt="DOTDOT 메테오 영역 주문 발동 화면" loading="lazy" data-zoom />
+            </div>
+            <div class="feature-copy">
+              <span class="feature-step">DRAG &amp; CAST</span>
+              <h3 data-ko="실시간 범위 원으로 정확하게 노리는 주문 연출" data-en="Tactile area previews right under your cursor">실시간 범위 원으로 정확하게 노리는 주문 연출</h3>
+              <p data-ko="전체 화면 버튼만 누르던 단순 스킬에서 벗어나, 전장 위 어디에 주문을 떨어뜨릴지 직접 조준하는 손맛을 살렸습니다. 일시정지나 배속 상태에서도 게임 시간과 정확히 동기화되어 원하는 순간을 놓치지 않습니다." data-en="Instead of global one-tap buttons, you aim spells directly onto the grid. Visual timers sync cleanly with game speed and pause states for precise tactical execution.">전체 화면 버튼만 누르던 단순 스킬에서 벗어나, 전장 위 어디에 주문을 떨어뜨릴지 직접 조준하는 손맛을 살렸습니다. 일시정지나 배속 상태에서도 게임 시간과 정확히 동기화되어 원하는 순간을 놓치지 않습니다.</p>
+            </div>
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-media">
+              <img src="./assets/screens/boss_growth.jpg" alt="DOTDOT 보스 격파 후 Dot 성장 카드 선택 화면" loading="lazy" data-zoom />
+            </div>
+            <div class="feature-copy">
+              <span class="feature-step">BOSS REWARD</span>
+              <h3 data-ko="보스를 넘길 때마다 깊어지는 이번 판만의 빌드" data-en="Shape a unique build after every boss wave">보스를 넘길 때마다 깊어지는 이번 판만의 빌드</h3>
+              <p data-ko="보스 웨이브를 돌파하면 3장의 Dot 성장 카드가 제시됩니다. 현재 전장에 깔린 주력 Dot의 피해량과 특성을 최대 5회까지 중첩 강화하거나 과감히 넘기며, 직후 확장되는 새 지도에 맞춘 빌드를 완성할 수 있습니다." data-en="Clearing a boss wave presents three Dot growth cards. Stack damage and trait upgrades up to five times on your carry Dots right before the map expands.">보스 웨이브를 돌파하면 3장의 Dot 성장 카드가 제시됩니다. 현재 전장에 깔린 주력 Dot의 피해량과 특성을 최대 5회까지 중첩 강화하거나 과감히 넘기며, 직후 확장되는 새 지도에 맞춘 빌드를 완성할 수 있습니다.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 6. 56 Endless Stages & Meta Progression (Spacious Alternating Rows) -->
+    <section class="section" id="stages">
       <div class="container">
-        <div class="contact-banner">
-          <div>
-            <h2 data-ko="문의 및 정책 안내" data-en="Support &amp; Legal">문의 및 정책 안내</h2>
-            <p data-ko="DOTDOT 플레이 문의, 버그 제보, Steam 버전 소식 문의는 이메일로 연락해 주세요." data-en="For support, bug reports, or Steam edition inquiries, contact us anytime.">DOTDOT 플레이 문의, 버그 제보, Steam 버전 소식 문의는 이메일로 연락해 주세요.</p>
+        <div class="section-head">
+          <span class="kicker">05 · BEYOND THE BOARD</span>
+          <h2 class="section-title" data-ko="목표 웨이브를 넘겨도 판은 멈추지 않습니다" data-en="56 maps that keep going past the goal wave">목표 웨이브를 넘겨도 판은 멈추지 않습니다</h2>
+          <p class="section-desc" data-ko="56개 스테이지는 각기 다른 지형과 길의 길이를 가집니다. 목표 웨이브를 버텨 다음 스테이지를 해금한 뒤에도 체력이 다할 때까지 바퀴(Lap)마다 강해지는 무한 기록 경쟁이 이어집니다." data-en="All 56 stages feature distinct road lengths and slot layouts. Passing the goal wave unlocks the next stage immediately while your run continues into endless scaling laps.">56개 스테이지는 각기 다른 지형과 길의 길이를 가집니다. 목표 웨이브를 버텨 다음 스테이지를 해금한 뒤에도 체력이 다할 때까지 바퀴(Lap)마다 강해지는 무한 기록 경쟁이 이어집니다.</p>
+        </div>
+
+        <div class="stage-strip" aria-label="대표 스테이지 지형 미리보기">
+          <div class="stage-tile">
+            <img src="./assets/stages/stage01.png" alt="Stage 01 지형" loading="lazy" />
+            <span>STAGE 01</span>
+            <small data-ko="마름모 · 입문" data-en="Diamond · Intro">마름모 · 입문</small>
           </div>
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <button class="btn btn-primary" type="button" data-copy-email="giuliano0313@gmail.com">giuliano0313@gmail.com</button>
-            <a class="btn btn-secondary" href="../Personal%20InformationUseTermsAndConditions.html" data-ko="개인정보처리방침" data-en="Privacy Policy">개인정보처리방침</a>
+          <div class="stage-tile">
+            <img src="./assets/stages/stage08.png" alt="Stage 08 지형" loading="lazy" />
+            <span>STAGE 08</span>
+            <small data-ko="갈림길 방어" data-en="Split Route">갈림길 방어</small>
+          </div>
+          <div class="stage-tile">
+            <img src="./assets/stages/stage16.png" alt="Stage 16 지형" loading="lazy" />
+            <span>STAGE 16</span>
+            <small data-ko="교차 회랑" data-en="Cross Corridor">교차 회랑</small>
+          </div>
+          <div class="stage-tile">
+            <img src="./assets/stages/stage28.png" alt="Stage 28 지형" loading="lazy" />
+            <span>STAGE 28</span>
+            <small data-ko="좁은 병목" data-en="Chokepoint">좁은 병목</small>
+          </div>
+          <div class="stage-tile">
+            <img src="./assets/stages/stage42.png" alt="Stage 42 지형" loading="lazy" />
+            <span>STAGE 42</span>
+            <small data-ko="복합 다중로" data-en="Multi-Lane">복합 다중로</small>
+          </div>
+          <div class="stage-tile">
+            <img src="./assets/stages/stage56.png" alt="Stage 56 지형" loading="lazy" />
+            <span>STAGE 56</span>
+            <small data-ko="최종 전장" data-en="Final Arena">최종 전장</small>
+          </div>
+        </div>
+
+        <div class="feature-rows">
+          <div class="feature-row">
+            <div class="feature-media">
+              <img src="./assets/screens/lobby_stages.jpg" alt="DOTDOT 로비 및 스테이지 선택 화면" loading="lazy" data-zoom />
+            </div>
+            <div class="feature-copy">
+              <span class="feature-step">CAMPAIGN &amp; MODES</span>
+              <h3 data-ko="기본 · 도전 · 무한 모드와 동·은·금 웨이브 메달" data-en="Normal, Challenge &amp; Endless modes with wave medals">기본 · 도전 · 무한 모드와 동·은·금 웨이브 메달</h3>
+              <p data-ko="길이 길수록 공격할 시간은 늘지만 Dot을 놓을 자리는 줄어듭니다. 열린 스테이지는 적 수와 레벨이 강화된 ‘도전 모드’로 다시 공략할 수 있으며, 도달 웨이브 배수에 따라 동·은·금 등급이 기록됩니다. 취향에 따라 주간·야간 전장 테마도 자유롭게 전환할 수 있습니다." data-en="Longer roads grant more firing time but fewer placement slots. Replay unlocked maps in Challenge Mode, chase Bronze/Silver/Gold wave medals, and toggle between Day and Night board themes.">길이 길수록 공격할 시간은 늘지만 Dot을 놓을 자리는 줄어듭니다. 열린 스테이지는 적 수와 레벨이 강화된 ‘도전 모드’로 다시 공략할 수 있으며, 도달 웨이브 배수에 따라 동·은·금 등급이 기록됩니다. 취향에 따라 주간·야간 전장 테마도 자유롭게 전환할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-media">
+              <img src="./assets/screens/research_tree.jpg" alt="DOTDOT 60노드 영구 연구 트리 화면" loading="lazy" data-zoom />
+            </div>
+            <div class="feature-copy">
+              <span class="feature-step">60-NODE RESEARCH TREE</span>
+              <h3 data-ko="공격 · 방어 · 자원 · 성장 · 지원 5대 영구 연구" data-en="Five permanent research branches across 60 nodes">공격 · 방어 · 자원 · 성장 · 지원 5대 영구 연구</h3>
+              <p data-ko="플레이만으로 획득하는 다이아몬드를 투자해 5개 분야 총 60개 노드로 뻗어 나가는 연구 트리를 개방하세요. 시작 코인과 처치 보상부터 Dot 기본 사거리, 주문 배율, 코어 복구력까지 내 플레이 스타일에 맞춰 영구 성장시킬 수 있습니다." data-en="Invest gameplay-earned diamonds across 60 nodes in five branches — permanently enhancing starting coins, Dot range, spell potency, and core durability.">플레이만으로 획득하는 다이아몬드를 투자해 5개 분야 총 60개 노드로 뻗어 나가는 연구 트리를 개방하세요. 시작 코인과 처치 보상부터 Dot 기본 사거리, 주문 배율, 코어 복구력까지 내 플레이 스타일에 맞춰 영구 성장시킬 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-media">
+              <img src="./assets/screens/daily_challenge.jpg" alt="DOTDOT 기간 도전 및 퀘스트 화면" loading="lazy" data-zoom />
+            </div>
+            <div class="feature-copy">
+              <span class="feature-step">TIMED CHALLENGES</span>
+              <h3 data-ko="매일·매주 새로운 해법을 묻는 기간 도전" data-en="Daily, Weekly, and Boss trials that test mastery">매일·매주 새로운 해법을 묻는 기간 도전</h3>
+              <p data-ko="오늘의 도전, 주간 도전, 보호막 보스 격파 등 주기적으로 갱신되는 특수 조건 스테이지와 업적 시스템이 준비되어 있습니다. 평소 자주 쓰지 않던 Dot 조합을 실험하며 새로운 전술적 재미를 발견해 보세요." data-en="Take on rotating Daily, Weekly, and Boss trials alongside unit mastery achievements designed to reward creative Dot lineups.">오늘의 도전, 주간 도전, 보호막 보스 격파 등 주기적으로 갱신되는 특수 조건 스테이지와 업적 시스템이 준비되어 있습니다. 평소 자주 쓰지 않던 Dot 조합을 실험하며 새로운 전술적 재미를 발견해 보세요.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Official YouTube Channel (@dotdot4728) -->
+    <section class="section section-white" id="youtube">
+      <div class="container">
+        <div class="yt-layout">
+          <div class="yt-story">
+            <span class="yt-handle">▶ OFFICIAL YOUTUBE · @dotdot4728</span>
+            <h3 data-ko="모바일 프로토타입에서<br>Steam 전략 디펜스로" data-html data-en="From Mobile Prototype<br>to Steam Tactical Defense">모바일 프로토타입에서<br>Steam 전략 디펜스로</h3>
+            <p data-ko="2021년 1인 개발로 시작해 간결한 도형 캐릭터와 드래그 머지의 손맛을 검증한 DOTDOT은, 현재 가로형 삼각 격자 전장 · 14종 Dot · 6종 영역 주문 · 56개 무한 확장 스테이지를 갖춘 Steam PC 유료 패키지 버전으로 새롭게 완성되고 있습니다." data-en="Started in 2021 as a minimalist merge-defense prototype, DOTDOT has been completely re-engineered for widescreen PC play with an 11×9 triangle grid, 14 Dots, 6 drag-to-cast spells, 56 growing stages, and zero ads or microtransactions.">2021년 1인 개발로 시작해 간결한 도형 캐릭터와 드래그 머지의 손맛을 검증한 DOTDOT은, 현재 가로형 삼각 격자 전장 · 14종 Dot · 6종 영역 주문 · 56개 무한 확장 스테이지를 갖춘 Steam PC 유료 패키지 버전으로 새롭게 완성되고 있습니다.</p>
+
+            <div class="yt-roadmap-list">
+              <strong data-ko="Steam Edition 개발 현황 (Windows · macOS)" data-en="Steam Edition Status (Windows · macOS)">Steam Edition 개발 현황 (Windows · macOS)</strong>
+              <span data-ko="• Unity 6 기반 Windows / macOS 네이티브 빌드 및 520+ 자동화 테스트 검증" data-en="• Native Windows &amp; macOS builds on Unity 6 backed by 520+ automated tests">• Unity 6 기반 Windows / macOS 네이티브 빌드 및 520+ 자동화 테스트 검증</span>
+              <span data-ko="• 한국어 · 영어 완벽 지원 및 단일 포인트 컬러 기반 고가독성 UI 토큰 적용" data-en="• Full Korean &amp; English support with high-contrast single-accent UI tokens">• 한국어 · 영어 완벽 지원 및 단일 포인트 컬러 기반 고가독성 UI 토큰 적용</span>
+              <span data-ko="• 신규 와이드 인게임 트레일러가 @dotdot4728 채널에 순차 공개될 예정입니다." data-en="• New widescreen Steam gameplay trailers will premiere on @dotdot4728.">• 신규 와이드 인게임 트레일러가 @dotdot4728 채널에 순차 공개될 예정입니다.</span>
+            </div>
+
+            <div>
+              <a class="btn btn-primary" href="https://www.youtube.com/@dotdot4728" target="_blank" rel="noopener"
+                 data-ko="YouTube @dotdot4728 채널 방문 ↗" data-en="Visit YouTube @dotdot4728 ↗">YouTube @dotdot4728 채널 방문 ↗</a>
+            </div>
+          </div>
+
+          <div class="shorts-pair">
+            <div class="short-phone">
+              <div class="short-frame">
+                <iframe src="https://www.youtube.com/embed/SHS8Ldtrna4?rel=0" title="DOTDOT Gameplay Short #1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="short-meta">
+                <span data-ko="오리지널 플레이 Clip #01" data-en="Original Gameplay Clip #01">오리지널 플레이 Clip #01</span>
+                <a href="https://www.youtube.com/shorts/SHS8Ldtrna4" target="_blank" rel="noopener">Shorts ↗</a>
+              </div>
+            </div>
+
+            <div class="short-phone">
+              <div class="short-frame">
+                <iframe src="https://www.youtube.com/embed/Dwg6RhvTv8E?rel=0" title="DOTDOT Gameplay Short #2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="short-meta">
+                <span data-ko="오리지널 플레이 Clip #02" data-en="Original Gameplay Clip #02">오리지널 플레이 Clip #02</span>
+                <a href="https://www.youtube.com/shorts/Dwg6RhvTv8E" target="_blank" rel="noopener">Shorts ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Support & Contact -->
+    <section class="support-section">
+      <div class="container">
+        <div class="support-card">
+          <div>
+            <h2 data-ko="문의 및 개발자 정보" data-en="Inquiries &amp; Developer">문의 및 개발자 정보</h2>
+            <p data-ko="1인 기획 · UI/UX 디자인 · Unity C# 개발: 한정수 (giihan) — Steam 출시 소식 및 협업 문의는 이메일로 편하게 연락 주세요." data-en="Solo Design, UI/UX &amp; Unity C# Development by Jungsoo Han (giihan). Reach out anytime via email.">1인 기획 · UI/UX 디자인 · Unity C# 개발: 한정수 (giihan) — Steam 출시 소식 및 협업 문의는 이메일로 편하게 연락 주세요.</p>
+          </div>
+          <div class="support-actions">
+            <button class="btn btn-primary" id="copy-email-btn" type="button" data-email="giuliano0313@gmail.com">giuliano0313@gmail.com</button>
+            <a class="btn btn-soft" href="../Portfolio/" data-ko="개발자 포트폴리오" data-en="Developer Portfolio">개발자 포트폴리오</a>
+            <a class="btn btn-outline" href="../Personal%20InformationUseTermsAndConditions.html" data-ko="개인정보처리방침" data-en="Privacy Policy">개인정보처리방침</a>
           </div>
         </div>
       </div>
@@ -151,16 +495,184 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 giihan. DOTDOT : Stop the germs!</div>
+      <div>© 2021–2026 giihan (한정수). DOTDOT Official Page.</div>
       <div class="footer-links">
         <a href="../">Home</a>
         <a href="../Portfolio/">Portfolio</a>
         <a href="../Games/">Games</a>
+        <a href="https://www.youtube.com/@dotdot4728" target="_blank" rel="noopener">YouTube</a>
         <a href="../Personal%20InformationUseTermsAndConditions.html">Privacy Policy</a>
       </div>
     </div>
   </footer>
 
-  <script src="../assets/js/site.js"></script>
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lb-close" type="button" aria-label="닫기">×</button>
+    <img id="lb-img" src="" alt="DOTDOT 화면 확대 보기" />
+    <div class="lightbox-caption" id="lb-caption"></div>
+  </div>
+
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite">이메일 주소가 복사되었습니다.</div>
+
+  <script>
+    const DOTS_DATA = [
+      { id: "00", en: "Ji", kr: "지", cat: "single", roleKo: "단일 공격", roleEn: "Single Strike", cost: 2, range: 300, descKo: "가장 기본이 되는 공격수. 저렴한 비용으로 초반 방어선과 빠른 머지의 중심이 됩니다.", descEn: "Core low-cost striker anchoring early lanes and fast merges." },
+      { id: "01", en: "Sang", kr: "상", cat: "control", roleKo: "개별 둔화", roleEn: "Single Slow", cost: 3, range: 450, descKo: "공격력 대신 긴 사거리로 빠른 적 하나의 발을 묶어 아군 사거리 안에 머물게 합니다.", descEn: "Long-range single-target slow keeping fast runners inside kill zones." },
+      { id: "07", en: "Ta", kr: "타", cat: "single", roleKo: "초고속 연사", roleEn: "Rapid Fire", cost: 5, range: 260, descKo: "사거리는 짧지만 쉬지 않고 탄환을 퍼부어 길목의 단단한 탱커를 깎아냅니다.", descEn: "Short-range gatling unit shredding tanky enemies with nonstop shots." },
+      { id: "02", en: "E", kr: "이", cat: "splash", roleKo: "다중 범위", roleEn: "Splash Burst", cost: 10, range: 500, descKo: "착탄 지점 주변의 적 무리를 한 번에 타격하며, 둔화된 적에게 추가 피해를 입힙니다.", descEn: "Area-burst artillery dealing bonus damage to slowed targets." },
+      { id: "03", en: "Ha", kr: "하", cat: "control", roleKo: "범위 둔화", roleEn: "Area Slow", cost: 10, range: 550, descKo: "넓은 반경 안의 적들을 지속적으로 느리게 만들어 광역 딜러와의 시너지를 극대화합니다.", descEn: "Continuous wide-area slow field setting up splash combos." },
+      { id: "04", en: "Ddo", kr: "또", cat: "support", roleKo: "단일 증폭", roleEn: "Focus Link", cost: 10, range: 550, descKo: "하나의 표적에 광선을 연결해 시간이 지날수록 증폭되는 집중 피해를 쏟아붓습니다.", descEn: "Locks a continuous beam onto priority threats, ramping damage over time." },
+      { id: "06", en: "Ttul", kr: "뚫", cat: "single", roleKo: "직선 관통", roleEn: "Armor Pierce", cost: 10, range: 420, descKo: "한 발로 최대 3마리를 꿰뚫으며 장갑 적의 방어력을 무시하는 대장갑 핵심 유닛입니다.", descEn: "Pierces through up to 3 enemies in a line and bypasses enemy armor." },
+      { id: "10", en: "Gyeok", kr: "격", cat: "single", roleKo: "초장거리 저격", roleEn: "Long Sniper", cost: 15, range: 900, descKo: "전장 어디든 닿는 압도적인 사거리(900)와 한 방 화력으로 후방 치유형을 먼저 끊어냅니다.", descEn: "Extreme 900-range sniper eliminating backline healers before they mend." },
+      { id: "12", en: "Sa", kr: "사", cat: "support", roleKo: "다중 사슬 증폭", roleEn: "Chain Link", cost: 15, range: 500, descKo: "최대 3마리의 적을 동시에 사슬로 묶어 지속 증폭 피해를 입히는 상위 연결형 유닛입니다.", descEn: "Tethers up to 3 enemies simultaneously with amplifying link damage." },
+      { id: "05", en: "Yooo", kr: "요", cat: "support", roleKo: "아군 버프 (1칸)", roleEn: "1-Tile Aura", cost: 20, range: 212, descKo: "직접 공격하지 않지만 인접한 1칸 주변 동료들의 레벨을 자신의 레벨만큼 끌어올립니다.", descEn: "Boosts adjacent allies' effective levels to match its own merge tier." },
+      { id: "08", en: "Kwang", kr: "쾅", cat: "splash", roleKo: "중량 폭탄", roleEn: "Heavy Bomb", cost: 20, range: 480, descKo: "공격 간격은 느리지만 묵직한 한 방 폭발로 밀집한 웨이브와 분열 적을 단숨에 정리합니다.", descEn: "Slow, high-impact explosive shell built to wipe dense and splitting waves." },
+      { id: "09", en: "Dok", kr: "독", cat: "splash", roleKo: "지속 독 장판", roleEn: "Poison Zone", cost: 20, range: 400, descKo: "길 위에 독 지대를 깔아 그 위를 지나는 적과 주기적 보호막 보스의 체력을 꾸준히 깎습니다.", descEn: "Coats the road in poison, reliably wearing down shielded bosses." },
+      { id: "11", en: "Bing", kr: "빙", cat: "control", roleKo: "범위 빙결", roleEn: "Freeze Zone", cost: 25, range: 480, descKo: "강력한 냉기 지대로 범위 내 적들을 느리게 하고 주기적으로 완전히 얼려 전선을 고착시킵니다.", descEn: "Chills an entire zone and periodically freezes enemies solid." },
+      { id: "13", en: "Seong", kr: "성", cat: "support", roleKo: "광역 버프 (2칸)", roleEn: "2-Tile Aura", cost: 30, range: 430, descKo: "2칸 반경의 넓은 아군 진영 전체를 강화하는 후반 최종 지휘형 서포터 Dot입니다.", descEn: "Wide 2-ring command aura elevating an entire defensive formation." }
+    ];
+
+    let currentLang = "ko";
+    let currentFilter = "all";
+
+    const dotsGrid = document.getElementById("dots-grid");
+    const roleClassMap = {
+      single: "role-single",
+      splash: "role-splash",
+      control: "role-control",
+      support: "role-support"
+    };
+
+    function renderDots() {
+      const isKo = currentLang === "ko";
+      dotsGrid.innerHTML = DOTS_DATA.map((d) => {
+        const hidden = currentFilter !== "all" && d.cat !== currentFilter ? " hidden" : "";
+        return `
+          <article class="dot-card" data-cat="${d.cat}"${hidden}>
+            <div class="dot-card-top">
+              <span class="role-pill ${roleClassMap[d.cat]}">${isKo ? d.roleKo : d.roleEn}</span>
+              <span class="cost-pill"><span class="coin-dot" aria-hidden="true"></span>${d.cost}</span>
+            </div>
+            <div class="dot-avatar-wrap">
+              <img src="./assets/dots/dot_${d.id}.png" alt="${d.en} (${d.kr})" loading="lazy" />
+            </div>
+            <div>
+              <div class="dot-name-row">
+                <h3>${d.en}</h3>
+                <span class="dot-kr">${d.kr}</span>
+              </div>
+              <p class="dot-desc">${isKo ? d.descKo : d.descEn}</p>
+            </div>
+            <div class="dot-meta">
+              <span>${isKo ? "사거리" : "Range"} ${d.range}</span>
+              <span>#${d.id}</span>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    // Filter buttons
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        renderDots();
+      });
+    });
+
+    // Hero Interactive Screen Tabs
+    const heroShot = document.getElementById("hero-shot");
+    const heroCap = document.getElementById("hero-shot-caption");
+    const stageTabs = Array.from(document.querySelectorAll(".stage-tab"));
+
+    function updateHeroTab(tab) {
+      stageTabs.forEach((t) => t.classList.remove("active"));
+      tab.classList.add("active");
+      heroShot.src = tab.dataset.shot;
+      heroCap.innerHTML = currentLang === "ko" ? tab.dataset.capKo : tab.dataset.capEn;
+    }
+
+    stageTabs.forEach((tab) => {
+      tab.addEventListener("click", () => updateHeroTab(tab));
+    });
+
+    // Language Toggle (KO / EN)
+    const langBtn = document.getElementById("lang-toggle");
+    langBtn.addEventListener("click", () => {
+      currentLang = currentLang === "ko" ? "en" : "ko";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dataset.lang = currentLang;
+      langBtn.textContent = currentLang === "ko" ? "EN" : "KO";
+
+      document.querySelectorAll("[data-ko]").forEach((el) => {
+        const val = currentLang === "ko" ? el.dataset.ko : el.dataset.en;
+        if (!val) return;
+        if (el.hasAttribute("data-html")) el.innerHTML = val;
+        else el.textContent = val;
+      });
+
+      const activeTab = document.querySelector(".stage-tab.active");
+      if (activeTab) {
+        heroCap.innerHTML = currentLang === "ko" ? activeTab.dataset.capKo : activeTab.dataset.capEn;
+      }
+      renderDots();
+    });
+
+    // Lightbox for screenshots
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCap = document.getElementById("lb-caption");
+
+    document.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => {
+        lbImg.src = img.src;
+        const row = img.closest(".feature-row");
+        if (row) {
+          const h3 = row.querySelector("h3");
+          lbCap.textContent = h3 ? h3.innerText.trim() : img.alt;
+        } else {
+          lbCap.textContent = heroCap.innerText;
+        }
+        lb.classList.add("open");
+        lb.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    function closeLb() {
+      lb.classList.remove("open");
+      lb.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("lb-close").addEventListener("click", closeLb);
+    lb.addEventListener("click", (e) => {
+      if (e.target === lb) closeLb();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lb.classList.contains("open")) closeLb();
+    });
+
+    // Copy email toast
+    const copyBtn = document.getElementById("copy-email-btn");
+    const toast = document.getElementById("copy-toast");
+    copyBtn.addEventListener("click", async () => {
+      const email = copyBtn.dataset.email;
+      try {
+        await navigator.clipboard.writeText(email);
+        toast.textContent = currentLang === "ko"
+          ? `이메일 주소(${email})가 복사되었습니다.`
+          : `Copied ${email} to clipboard.`;
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2200);
+      } catch (_) {
+        window.location.href = `mailto:${email}`;
+      }
+    });
+
+    renderDots();
+  </script>
 </body>
 </html>
